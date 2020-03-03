@@ -45,7 +45,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ## Props
 Name | Type | Default | Description
 --- | --- | --- | ---
-`className` | `string`| `gx-font-family-selector` | Modifies the main class of the element
+`className` | `string`| `` | Modifies the main class of the element
 `font` | `string`| `inherit` | Main font for the element
 `onClick` | `function`| `''` | A function that receives the value of the input.
 
