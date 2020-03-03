@@ -5,7 +5,7 @@ Include Gutenberg Extra styles options on Inspector Control for the Block.
 `'/src/components/block-styles'`
 
 ## Usage
-Renders border options on Inspector Control:
+Renders Gutenberg Extra options on Inspector Control:
 ```jsx
 const {
     InspectorControls,
