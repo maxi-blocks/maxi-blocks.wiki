@@ -14,8 +14,8 @@ Settings Icons: `icons-settings.js`
 
 1. Import with 
 
-`import iconsBlocks from '../../components/icons/icons-blocks.js';
- import iconsSettings from '../../components/icons/icons-settings.js';`
+`import iconsBlocks from '../../components/icons/icons-blocks.js';`
+ `import iconsSettings from '../../components/icons/icons-settings.js';`
 
 2. Use:
 
