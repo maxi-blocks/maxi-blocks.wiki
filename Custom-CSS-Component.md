@@ -5,7 +5,7 @@ Include custom CSS options on Inspector Control for the Block.
 `'/src/components/custom-css'`
 
 ## Usage
-Renders border options on Inspector Control:
+Renders custom CSS options on Inspector Control:
 ```jsx
 const {
     InspectorControls,
