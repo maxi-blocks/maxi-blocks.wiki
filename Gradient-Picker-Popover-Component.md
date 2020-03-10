@@ -45,7 +45,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
 	            <GradientPickerPopover
 			palette={defaultPalette}
 			onPaletteChange={ ( value ) => {
-			props.setAttributes({defaultPalette: value});
+			        props.setAttributes({defaultPalette: value});
 				let colors = [];
 				Object.values(value).map(key =>
 					colors.push(key.color)
