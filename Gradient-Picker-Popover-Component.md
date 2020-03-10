@@ -67,8 +67,4 @@ registerBlockType( 'gutenberg-extra/example-block', {
 Name | Type | Default | Description
 --- | --- | --- | ---
 `backgroundGradient` | `string` | `""` | Returns a style string such as: colors joined with semicolon (,)
-`defaultPalette` | `array` | ``` 
-        [
-            { offset: '0.00', color: 'rgb(238, 55, 11)' },
-            { offset: '1.00', color: 'rgb(126, 32, 34)' }
-        ]``` | Returns a default color array 
+`defaultPalette` | `array` | `[ { offset: '0.00', color: 'rgb(238, 55, 11)' }, { offset: '1.00', color: 'rgb(126, 32, 34)' } ]` | Returns a default color array 
