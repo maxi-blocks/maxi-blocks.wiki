@@ -1,0 +1,87 @@
+# Block border
+Include responsive inputs on Inspector Control for the Block. 
+
+## Files path
+`'/src/components/dimension-control/index'`
+
+## Usage
+Renders border options on Inspector Control:
+```jsx
+const {
+    InspectorControls,
+} = wp.blockEditor;
+const { registerBlockType } = wp.blocks;
+
+#Attributes [Default attributes: margin and padding]
+import { dimensionsControlAttributesPadding } from '../components/dimension-control/attributes';
+import { dimensionsControlAttributesMargin } from '../components/dimension-control/attributes';
+
+#Component
+import { BlockBorder } from '../components/block-border/index';
+
+registerBlockType( 'gutenberg-extra/example-block', {
+	title: __('Example block', 'gutenberg-extra'),
+	icon: icon,
+	category: 'gutenberg-extra-blocks',
+	supports: { 
+        align: true,
+    },
+	attributes: {
+		...dimensionsControlAttributesPadding
+	},
+	edit: (props) => {
+	    return (
+	        <InspectorControls>
+	           <DimensionsControl
+                        value={props.attributes.padding}
+                        onChange={value => setAttributes({props.attributes.padding: value})}
+                    />
+	        </InspectorControls>
+	    )
+	}
+	save: () => {
+	    return null;
+	}
+} );
+```
+
+## Main prop: value
+Value should content a class with next structure:
+```jsx
+{
+  "label": "example",
+  "unit": "px",
+  "max": "1000",
+  "desktop": {
+    "valueTop": 0,
+    "valueRight": 0,
+    "valueBottom": 0,
+    "valueLeft": 0,
+    "sync": true
+  },
+  "tablet": {
+    "valueTop": 0,
+    "valueRight": 0,
+    "valueBottom": 0,
+    "valueLeft": 0,
+    "sync": true
+  },
+  "mobile": {
+    "valueTop": 0,
+    "valueRight": 0,
+    "valueBottom": 0,
+    "valueLeft": 0,
+    "sync": true
+  }
+}
+```
+
+All properties are necessary on the object. Properties beginning with 'value' inside `desktop`, `tablet` and `mobile` will be displayed as CSS, so they should have the proper CSS name. Ex: 'valueTop' on padding execution would be 'padding-top'.
+
+## Props
+All required
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`value` | `string` | `''` | Stringified object that contains all the information for the attribute
+`onChange` | `function` | `''` | Function that returns the new stringified input value
