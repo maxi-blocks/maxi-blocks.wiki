@@ -98,3 +98,6 @@ const saveAndSend = () => {
 
 saveAndSend();
 ```
+
+# Examples and reference
+Recommend checking the sources and `Dimension Control` component source
