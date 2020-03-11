@@ -41,26 +41,10 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ```
 
 ## Props
-!!! this table is unfinished
 
 Name | Type | Default | Description
 --- | --- | --- | ---
 `blockBorderColor` | `string`| `''` | Returns an hex of the color border
 `borderType` | `string`| `none` | Returns one of the next options: `None`,`Dotted`,`Dashed`,`Solid`,`Double`,`Groove`,`Ridge`,`Inset`,`Outset`.
-`borderRadius` | `number` | 0 | Return a general radius for all corners
-`borderRadiusBottomRight` | `number` | 0 | Return a radius for the bottom right corner
-`borderRadiusBottomLeft` | `number` | 0 | Return a radius for the bottom left corner
-`borderRadiusTopLeft` | `number` | 0 | Return a radius for the top left corner
-`borderRadiusTopRight` | `number` | 0 | Return a radius for the top right corner
-`borderRadiusSize` | `number` | 0 | ???
-`borderRadiusBottomRightTablet` | `number` | 0 | Return a radius for the bottom right corner on tablet device
-`borderRadiusBottomLeftTablet` | `number` | 0 | Return a radius for the bottom left corner on tablet device
-`borderRadiusTopLeftTablet` | `number` | 0 | Return a radius for the top left corner on tablet device
-`borderRadiusTopRightTablet` | `number` | 0 | Return a radius for the top right corner on tablet device
-`borderRadiusBottomRightMobile` | `number` | 0 | Return a radius for the bottom right corner on mobile devices
-`borderRadiusBottomLeftMobile` | `number` | 0 | Return a radius for the bottom left corner on mobile devices
-`borderRadiusTopLeftMobile` | `number` | 0 | Return a radius for the top left corner on mobile devices
-`borderRadiusTopRightMobile` | `number` | 0 | Return a radius for the top right corner on mobile devices
-`borderRadiusSyncUnits` | `number` | 0 | ???
-`borderRadiusSyncUnitsTablet` | `number` | 0 | ???
-`borderRadiusSyncUnitsMobile` | `number` | 0 | ???
+`borderRadius` | 'string` | `'{"label":"Border radius","unit":"px","max":"1000","desktop":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"tablet":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"mobile":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true}}'` | Stringified object that contains all the information for the attribute
+`borderWidth` | 'string` | `'{"label":"Border width","unit":"px","max":"1000","desktop":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"tablet":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"mobile":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true}}'` | Stringified object that contains all the information for the attribute
