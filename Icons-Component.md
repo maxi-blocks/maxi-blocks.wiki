@@ -24,7 +24,7 @@ Settings Icons: `icons-settings.js`
 
 ## Notes
 
-**Important**: the SVG code for some icons can be broken, you can ask @elzadh to check if you notice something weird.
+**Important**: the SVG code for some icons can be broken, you can ask @elzadj to check if you notice something weird.
 
 
 
