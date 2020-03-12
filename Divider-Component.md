@@ -43,3 +43,5 @@ Name | Type | Default | Description
 `dividerColor` | `string` | none | Defines the color of the divider
 `dividerHeightUnit` | `string` | `px` | Defines the height unit of divider, such as: `px`, `vw`, `em`, `%`
 `dividerOrder` | `number` | 0 | Defines the position of the divider using flexbox `order` attribute
+`dividerThicknessUnit` | `string` | `px` | Defines the thickness unit of the divider
+`dividerThickness` | `number` | 1 | Defines the thickness of the divider
