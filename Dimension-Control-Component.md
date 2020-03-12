@@ -36,6 +36,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
 	           <DimensionsControl
                         value={props.attributes.padding}
                         onChange={value => setAttributes({props.attributes.padding: value})}
+                        target="some-element"
                     />
 	        </InspectorControls>
 	    )
