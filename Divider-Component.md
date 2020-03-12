@@ -45,3 +45,5 @@ Name | Type | Default | Description
 `dividerOrder` | `number` | 0 | Defines the position of the divider using flexbox `order` attribute
 `dividerThicknessUnit` | `string` | `px` | Defines the thickness unit of the divider
 `dividerThickness` | `number` | 1 | Defines the thickness of the divider
+`isHidden` | `boolean` | `false` | Defines whether the divider is displayed or not
+`dividerAlignment` | `string` | `auto` | Defines the divider alignment such as `left`, `center` or `right` uses `margin` property
