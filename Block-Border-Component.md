@@ -17,41 +17,41 @@ import { blockBorderAttributes } from '../components/block-border/index';
 import { BlockBorder } from '../components/block-border/index';
 
 registerBlockType( 'gutenberg-extra/example-block', {
-	title: __('Example block', 'gutenberg-extra'),
-	icon: icon,
-	category: 'gutenberg-extra-blocks',
-	supports: { 
+    title: __('Example block', 'gutenberg-extra'),
+    icon: icon,
+    category: 'gutenberg-extra-blocks',
+    supports: { 
         align: true,
     },
-	attributes: {
-		...blockBorderAttributes
-	},
-	edit: (props) => {
-	    return (
-	        <InspectorControls>
-	            <BlockBorder 
-	            	{...props}
-	            	colorTitle = __('Some title', 'gutenberg-extra'),
-                    	borderColor = props.attributes.borderColor,
-                    	colorLabel = __('Some label', 'gutenberg-extra'),
-                    	borderTypeLabel = __("Some label", 'gutenberg-extra')",
-                    	borderTypeClassName = "some-class",
-                    	borderType = props.attributes.borderType,
-                    	borderTypeOptions = [
-                        	{ label: 'Option 1', value: 'option1' },
-                        	{ label: 'Option 2', value: 'option2' },
-                    	],
-                    	borderRadius = props.attributes.borderRadius,
-                    	borderWidth = props.attributes.borderWidth,
-                    	borderRadiusTarget = 'some-subelement-class',
-                    	borderWidthTarget = 'some-subelement-class',
-	            />
-	        </InspectorControls>
-	    )
-	}
-	save: () => {
-	    return null;
-	}
+    attributes: {
+        ...blockBorderAttributes
+    },
+    edit: (props) => {
+        return (
+            <InspectorControls>
+                <BlockBorder 
+                    {...props}
+                    colorTitle = __('Some title', 'gutenberg-extra'),
+                    borderColor = props.attributes.borderColor,
+                    colorLabel = __('Some label', 'gutenberg-extra'),
+                    borderTypeLabel = __("Some label", 'gutenberg-extra')",
+                    borderTypeClassName = "some-class",
+                    borderType = props.attributes.borderType,
+                    borderTypeOptions = [
+                        { label: 'Option 1', value: 'option1' },
+                        { label: 'Option 2', value: 'option2' },
+                    ],
+                    borderRadius = props.attributes.borderRadius,
+                    borderWidth = props.attributes.borderWidth,
+                    borderRadiusTarget = 'some-subelement-class',
+                    borderWidthTarget = 'some-subelement-class',
+                />
+            </InspectorControls>
+        )
+    }
+    save: () => {
+        return null;
+    }
 } );
 ```
 
@@ -85,27 +85,27 @@ import { blockBorderAttributes } from '../components/block-border/index';
 import { BlockBorder } from '../components/block-border/index';
 
 registerBlockType( 'gutenberg-extra/example-block', {
-	title: __('Example block', 'gutenberg-extra'),
-	icon: icon,
-	category: 'gutenberg-extra-blocks',
-	supports: { 
+    title: __('Example block', 'gutenberg-extra'),
+    icon: icon,
+    category: 'gutenberg-extra-blocks',
+    supports: { 
         align: true,
     },
-	attributes: {
-		...blockBorderAttributes
-	},
-	edit: (props) => {
-	    return (
-	        <InspectorControls>
-	            <BlockBorder 
-	            	{...props}
-	            />
-	        </InspectorControls>
-	    )
-	}
-	save: () => {
-	    return null;
-	}
+    attributes: {
+        ...blockBorderAttributes
+    },
+    edit: (props) => {
+        return (
+            <InspectorControls>
+                <BlockBorder 
+                    {...props}
+                />
+            </InspectorControls>
+        )
+    }
+    save: () => {
+        return null;
+    }
 } );
 ```
 In this case the block will use the default attributes loaded from the attributes source. 
@@ -121,47 +121,47 @@ import { blockBorderAttributes } from '../components/block-border/index';
 import { BlockBorder } from '../components/block-border/index';
 
 registerBlockType( 'gutenberg-extra/example-block', {
-	title: __('Example block', 'gutenberg-extra'),
-	icon: icon,
-	category: 'gutenberg-extra-blocks',
-	supports: { 
+    title: __('Example block', 'gutenberg-extra'),
+    icon: icon,
+    category: 'gutenberg-extra-blocks',
+    supports: { 
         align: true,
     },
-	attributes: {
-		borderColorExample: {
-        		type: 'string',
-        		default: "",
-    		},
-    		borderTypeExample: {
-        		type: 'string',
-        		default: 'none',
-    		},
-		borderRadiusExample: {
-        		type: 'string',
-        		default: '{"label":"Border radius","unit":"px","max":"1000","desktop":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"tablet":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"mobile":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true}}'
-    		},
-    		borderWidthExample: {
-        		type: 'string',
-        		default: '{"label":"Border width","unit":"px","max":"1000","desktop":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"tablet":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"mobile":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true}}'
-    		}
-	},
-	edit: (props) => {
-	    return (
-	        <InspectorControls>
-	            <BlockBorder 
-			borderColor={props.attributes.borderColorExample}
-			borderType={props.attributes.borderTypeExample}
-			borderRadius={props.attributes.borderRadiusExample}
-			borderWidth={props.attributes.borderWidthExample}
-			borderRadiusTarget="subelement-class"
-			borderWidthTarget="subelement-class"
-	            	setAttributes={props.setAttributes}
-	            />
-	        </InspectorControls>
-	    )
-	}
+    attributes: {
+        borderColorExample: {
+            type: 'string',
+                default: "",
+            },
+        borderTypeExample: {
+            type: 'string',
+            default: 'none',
+        },
+        borderRadiusExample: {
+            type: 'string',
+            default: '{"label":"Border radius","unit":"px","max":"1000","desktop":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"tablet":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"mobile":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true}}'
+		},
+        borderWidthExample: {
+            type: 'string',
+            default: '{"label":"Border width","unit":"px","max":"1000","desktop":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"tablet":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"mobile":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true}}'
+		}
+    },
+    edit: (props) => {
+        return (
+            <InspectorControls>
+                <BlockBorder 
+                    borderColor={props.attributes.borderColorExample}
+                    borderType={props.attributes.borderTypeExample}
+                    borderRadius={props.attributes.borderRadiusExample}
+                    borderWidth={props.attributes.borderWidthExample}
+                    borderRadiusTarget="subelement-class"
+                    borderWidthTarget="subelement-class"
+                    setAttributes={props.setAttributes}
+                />
+            </InspectorControls>
+        )
+    }
 	save: () => {
-	    return null;
+        return null;
 	}
 } );
 ```
