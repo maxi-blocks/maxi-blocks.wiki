@@ -47,3 +47,4 @@ Name | Type | Default | Description
 `dividerThickness` | `number` | 1 | Defines the thickness of the divider
 `isHidden` | `boolean` | `false` | Defines whether the divider is displayed or not
 `dividerAlignment` | `string` | `auto` | Defines the divider alignment such as `left`, `center` or `right` uses `margin` property
+`isRounded` | `boolean` | `false` | Defines whether the divider should have rounded corners or not. It uses `border-radius` property.
