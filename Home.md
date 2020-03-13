@@ -1,3 +1,23 @@
 Welcome to the gutenberg-extra wiki for developers!
 
 The list of topics is on the right ----->
+
+---------------------------------------------------
+Component | Status | Last update | Issues | Comments
+--- | --- | --- | --- | ---
+[`Block Border`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component) | `OK` | 12/03/20 | - | -
+[`Block Style`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Style-Component) | `OK` | 12/03/20 | - | -
+[`Custom CSS`](https://github.com/yeahcan/gutenberg-extra/wiki/Custom-CSS-Component) | `OK` | 12/03/20 | - | -
+[`Dimension Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Dimension-Control-Component) | `OK` | 13/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/26) / [2](https://github.com/yeahcan/gutenberg-extra/issues/27) | -
+[`Divider`](https://github.com/yeahcan/gutenberg-extra/wiki/Divider-Component) | `?` | ? | - | -
+[`Font Family Selector`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Family-Selector-Component) | `OK` |  13/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/24) | -
+[`Font Level`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Level-Component) | `OK` | 12/03/20 | - | -
+[`Font Popover`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Popover-Component) | `Deprecated` | 12/03/20 | - | Use Typography component instead
+[`Gradient Picker`](https://github.com/yeahcan/gutenberg-extra/wiki/Gradient-Picker-Popover-Component) | `?` | ? | [1](https://github.com/yeahcan/gutenberg-extra/issues/22) | -
+[`Hover Animation`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `OK` | 12/03/20 | - | -
+[`Icons`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `?` | ? | - | -
+[`Image Position`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `OK` | 12/03/20 | - | -
+[`Link Options`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 12/03/20 | - | -
+[`Size Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 12/03/20 | - | -
+[`Typography`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-component) | `OK` | 13/03/20 | - | -
+`Padding and Margin` | `Deprecated` | - | - | -
