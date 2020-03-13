@@ -8,9 +8,8 @@ This component creates its own `<style>` element on the HTML skeleton, so its st
 ## Usage
 Renders border options on Inspector Control:
 ```jsx
-const {
-    InspectorControls,
-} = wp.blockEditor;
+const { __ } = wp.i18n;
+const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Attributes [Default attributes: margin and padding]
@@ -21,29 +20,29 @@ import { dimensionsControlAttributesMargin } from '../components/dimension-contr
 import { BlockBorder } from '../components/block-border/index';
 
 registerBlockType( 'gutenberg-extra/example-block', {
-	title: __('Example block', 'gutenberg-extra'),
-	icon: icon,
-	category: 'gutenberg-extra-blocks',
-	supports: { 
+    title: __('Example block', 'gutenberg-extra'),
+    icon: icon,
+    category: 'gutenberg-extra-blocks',
+    supports: { 
         align: true,
     },
-	attributes: {
+    attributes: {
 		...dimensionsControlAttributesPadding
-	},
-	edit: (props) => {
-	    return (
-	        <InspectorControls>
-	           <DimensionsControl
-                        value={props.attributes.padding}
-                        onChange={value => setAttributes({props.attributes.padding: value})}
-                        target="some-element"
-                    />
-	        </InspectorControls>
-	    )
-	}
-	save: () => {
-	    return null;
-	}
+    },
+    edit: (props) => {
+        return (
+            <InspectorControls>
+                <DimensionsControl
+                    value={props.attributes.padding}
+                    onChange={value => props.setAttributes({props.attributes.padding: value})}
+                    target="some-element"
+                />
+            </InspectorControls>
+        )
+    }
+    save: () => {
+        return null;
+    }
 } );
 ```
 
@@ -51,30 +50,30 @@ registerBlockType( 'gutenberg-extra/example-block', {
 Value should content a class with next structure:
 ```jsx
 {
-  "label": "example",
-  "unit": "px",
-  "max": "1000",
-  "desktop": {
-    "valueTop": 0,
-    "valueRight": 0,
-    "valueBottom": 0,
-    "valueLeft": 0,
-    "sync": true
-  },
-  "tablet": {
-    "valueTop": 0,
-    "valueRight": 0,
-    "valueBottom": 0,
-    "valueLeft": 0,
-    "sync": true
-  },
-  "mobile": {
-    "valueTop": 0,
-    "valueRight": 0,
-    "valueBottom": 0,
-    "valueLeft": 0,
-    "sync": true
-  }
+    "label": "example",
+    "unit": "px",
+    "max": "1000",
+    "desktop": {
+        "valueTop": 0,
+        "valueRight": 0,
+        "valueBottom": 0,
+        "valueLeft": 0,
+        "sync": true
+    },
+        "tablet": {
+        "valueTop": 0,
+        "valueRight": 0,
+        "valueBottom": 0,
+        "valueLeft": 0,
+        "sync": true
+    },
+        "mobile": {
+        "valueTop": 0,
+        "valueRight": 0,
+        "valueBottom": 0,
+        "valueLeft": 0,
+        "sync": true
+    }
 }
 ```
 
