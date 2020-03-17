@@ -5,7 +5,7 @@ The list of topics is on the right ----->
 ---------------------------------------------------
 Component | Status | Last update | Issues | Comments
 --- | --- | --- | --- | ---
-[`Block Border`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component) | `OK` | 12/03/20 | - | -
+[`Block Border`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component) | `OK` | 12/03/20 | - | Uses Dimension Control component
 [`Block Style`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Style-Component) | `OK` | 12/03/20 | - | -
 [`Custom CSS`](https://github.com/yeahcan/gutenberg-extra/wiki/Custom-CSS-Component) | `OK` | 12/03/20 | - | -
 [`Dimension Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Dimension-Control-Component) | `OK` | 16/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/26) / [2](https://github.com/yeahcan/gutenberg-extra/issues/27) | -
@@ -19,5 +19,5 @@ Component | Status | Last update | Issues | Comments
 [`Image Position`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `OK` | 12/03/20 | - | -
 [`Link Options`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 12/03/20 | - | -
 [`Size Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 12/03/20 | - | -
-[`Typography`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-component) | `OK` | 16/03/20 | - | -
+[`Typography`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-component) | `OK` | 16/03/20 | - | Uses Font Family Selector
 `Padding and Margin` | `Deprecated` | - | - | -
