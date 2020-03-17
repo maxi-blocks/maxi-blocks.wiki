@@ -52,7 +52,8 @@ Value should content a class with next structure:
 {
     "label": "example",
     "unit": "px",
-    "max": "1000",
+    "min": "none", // Write "none" if you want to allow infinite negative values or don't add if you want 0
+    "max": 1000, // Don't add if you want infinite value
     "desktop": {
         "valueTop": 0,
         "valueRight": 0,
