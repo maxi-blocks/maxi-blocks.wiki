@@ -3,7 +3,7 @@ Include responsive inputs on Inspector Control for the Block.
 This component creates its own `<style>` element on the HTML skeleton, so its styles doesn't need to be attached on the block.
 
 ## Files path
-`'/src/components/dimension-control/index'`
+`'/src/components/dimensions-control/index'`
 
 ## Usage
 Renders border options on Inspector Control:
@@ -13,11 +13,11 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Attributes [Default attributes: margin and padding]
-import { dimensionsControlAttributesPadding } from '../components/dimension-control/attributes';
-import { dimensionsControlAttributesMargin } from '../components/dimension-control/attributes';
+import { dimensionsControlAttributesPadding } from '../components/dimensions-control/attributes';
+import { dimensionsControlAttributesMargin } from '../components/dimensions-control/attributes';
 
 #Component
-import { BlockBorder } from '../components/block-border/index';
+import { DimensionsControl } from '../components/dimensions-control/index';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
