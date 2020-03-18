@@ -1,5 +1,5 @@
 # Link Options
-Include link options on Inspector Control for the Block.
+Include link options on Inspector Control and link element for the Block.
 
 ## Files path
 `'/src/components/link-options'`
@@ -14,7 +14,10 @@ const { registerBlockType } = wp.blocks;
 #Attributes
 import { linkOptionsAttributes } from '../components/size-control/index';
 #Component
-import { LinkOptions } from '../components/size-control/index';
+import { 
+    LinkOptions 
+    Link
+} from '../components/size-control/index';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
@@ -30,17 +33,24 @@ registerBlockType( 'gutenberg-extra/example-block', {
         },
     },
     edit: (props) => {
-        /** IMPORTANT: linkOptions is a stringified Object saved as String, so it needs to be parse before using it. Same on the Save part of the block **/
-        const linkOptions = JSON.parse(props.attributes.linkOptions)
-        return (
-                <LinkOptions
-                    label={__("Some title", 'gutenberg-extra')}
-                    value={props.attributes.link}
-                    onChangeLink={value => props.setAttributes({ props.attributes.link: value })}
-                    linkOptions={props.attributes.linkOptions}
-                    onChangeOptions={value => { props.setAttributes({ props.attributes.linkOptions: value }); }}
-                />
-        )
+        return [
+                <InspectorControls>
+                    <LinkOptions
+                        label={__("Some title", 'gutenberg-extra')}
+                        value={props.attributes.link}
+                        onChangeLink={value => props.setAttributes({ props.attributes.link: value })}
+                        linkOptions={props.attributes.linkOptions}
+                        onChangeOptions={value => { props.setAttributes({ props.attributes.linkOptions: value }); }}
+                    />
+                </InspectorControls>,
+                <Link
+                    value={linkTitle}
+                    linkOptions={linkOptions}
+                    className="some-class"
+                >
+                    <SomeBlocks/>
+                <Link />
+        ]
     }
     save: () => {
         return null;
@@ -49,6 +59,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ```
 
 ## Props
+For `<LinkOptions>`:
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 `label` | `string` | `none` | Y | Defines the label to show on the element
@@ -56,6 +67,13 @@ Name | Type | Default | Required | Description
 `onChangeLink` | `function` | `none` | Y | A function that receives the value of the link input
 `linkOptions` | `string` | `'{"opensInNewWindow":false,"addNofollow":false,"addNoopener":false,"addNoreferrer":false,"addSponsored":false,"addUgc":false}'` | Y | Stringified object as a string that return all the options for the link such as: `openinnewwindow`, `nofollow`, `noreferrer`, `sponsored` and udg`.
 `onChangeOptions` | `function` | `none` | Y | A function that receives stringified object value of the different link options
+
+For `<Link>`:
+Name | Type | Default | Required | Description
+--- | --- | --- | --- | ---
+`value` | `string` | `''` | Y | Defines the URL to use on the element
+`linkOptions` | `string` | `'{"opensInNewWindow":false,"addNofollow":false,"addNoopener":false,"addNoreferrer":false,"addSponsored":false,"addUgc":false}'` | Y | Stringified object as a string that return all the options for the link such as: `openinnewwindow`, `nofollow`, `noreferrer`, `sponsored` and udg`.
+`<Link>` component accepts extra properties; just add the name of the property and the value. I.e.: className="some-class".
 
 # Block properties or multiple elements
 This block has default attributes ready for being used on case of being used in the general block or just once in the block. The way it would look on code would be is on the previos and first example
