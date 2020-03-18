@@ -17,7 +17,8 @@ Component | Status | Last update | Issues | Comments
 [`Hover Animation`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `OK` | 12/03/20 | - | -
 [`Icons`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `?` | ? | - | -
 [`Image Position`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `OK` | 12/03/20 | - | -
-[`Link Options`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 12/03/20 | - | -
+[`Link Options`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | -
+[`Link`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | -
 [`Size Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 12/03/20 | - | -
 [`Typography`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-component) | `OK` | 16/03/20 | - | Uses Font Family Selector
 `Padding and Margin` | `Deprecated` | - | - | -
