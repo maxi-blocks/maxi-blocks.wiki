@@ -44,8 +44,8 @@ registerBlockType( 'gutenberg-extra/example-block', {
                     />
                 </InspectorControls>,
                 <Link
-                    value={linkTitle}
-                    linkOptions={linkOptions}
+                    value={props.attributes.link}
+                    linkOptions={props.attributes.linkOptions}
                     className="some-class"
                 >
                     <SomeBlocks/>
