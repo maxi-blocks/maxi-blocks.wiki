@@ -31,20 +31,20 @@ registerBlockType( 'gutenberg-extra/example-block', {
             <InspectorControls>
                 <BlockBorder 
                     {...props}
-                    colorTitle = __('Some title', 'gutenberg-extra'),
-                    borderColor = props.attributes.borderColor,
-                    colorLabel = __('Some label', 'gutenberg-extra'),
-                    borderTypeLabel = __("Some label", 'gutenberg-extra')",
-                    borderTypeClassName = "some-class",
-                    borderType = props.attributes.borderType,
-                    borderTypeOptions = [
+                    colorTitle = {__('Some title', 'gutenberg-extra')}
+                    borderColor = {props.attributes.borderColor}
+                    colorLabel = {__('Some label', 'gutenberg-extra')}
+                    borderTypeLabel = {__("Some label", 'gutenberg-extra')}
+                    borderTypeClassName = "some-class"
+                    borderType = {props.attributes.borderType}
+                    borderTypeOptions = {[
                         { label: 'Option 1', value: 'option1' },
                         { label: 'Option 2', value: 'option2' },
-                    ],
-                    borderRadius = props.attributes.borderRadius,
-                    borderWidth = props.attributes.borderWidth,
-                    borderRadiusTarget = 'some-subelement-class',
-                    borderWidthTarget = 'some-subelement-class',
+                    ]}
+                    borderRadius = {props.attributes.borderRadius}
+                    borderWidth = {props.attributes.borderWidth}
+                    borderRadiusTarget = 'some-subelement-class'
+                    borderWidthTarget = 'some-subelement-class'
                 />
             </InspectorControls>
         )
