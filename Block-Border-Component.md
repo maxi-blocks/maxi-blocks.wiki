@@ -69,7 +69,7 @@ Name | Type | Default | Required | Description
 `borderRadius` | 'string` | `'{"label":"Border radius","unit":"px","max":"1000","desktop":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"tablet":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"mobile":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true}}'` | Y | Stringified object that contains all the information for the attribute
 `borderWidth` | 'string` | `'{"label":"Border width","unit":"px","max":"1000","desktop":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"tablet":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"mobile":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true}}'` | Y | Stringified object that contains all the information for the attribute
 `borderRadiusTarget` | `string` | `''` | N | In case to reach with border-radius property on the scope a subelement of the block
-`borderRadiusWidth` | `string` | `''` | N | In case to reach with border-width property on the scope a subelement of the block
+`borderWidthTarget` | `string` | `''` | N | In case to reach with border-width property on the scope a subelement of the block
 
 # Block properties or subelement block properties
 This block has default attributes ready for being used on case of being used in the general block. The way it would look on code would be:
