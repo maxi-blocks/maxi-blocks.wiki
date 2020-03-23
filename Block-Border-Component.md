@@ -61,15 +61,21 @@ Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 `colorTitle` | `string` | `'Color Settings'` | N | Color input title
 `borderColor` | `string`| `''` | Y | Returns an hex of the color border
+`onChangeBorderColor` | `function` | `undefined` | N(*) | Retrieve input value to be saved
 `colorLabel` | `string` | `Border Colour` | N | Color input label
 `borderTypeLabel` | `string` | `Border Type` | N | Border type input label
 `borderTypeClassName` | `string` | `gx-border-type` | N | Border type selector class name
 `borderType` | `string` | `none` | Y | Block property with saved value
+`onChangeBorderType` | `function` | `undefined` | N(*) | Retrieve input value to be saved
 `borderTypeOptions` | `array` | `[{ label: 'None', value: 'none' },{ label: 'Dotted', value: 'dotted' },{ label: 'Dashed', value: 'dashed' },{ label: 'Solid', value: 'solid' },{ label: 'Double', value: 'double' },{ label: 'Groove', value: 'groove' },{ label: 'Ridge', value: 'ridge' },{ label: 'Inset', value: 'inset' },{ label: 'Outset', value: 'outset' },]` | N | Selector that in default returns one of the next options: `None`,`Dotted`,`Dashed`,`Solid`,`Double`,`Groove`,`Ridge`,`Inset`,`Outset`.
-`borderRadius` | 'string` | `'{"label":"Border radius","unit":"px","max":"1000","desktop":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"tablet":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"mobile":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true}}'` | Y | Stringified object that contains all the information for the attribute
-`borderWidth` | 'string` | `'{"label":"Border width","unit":"px","max":"1000","desktop":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"tablet":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"mobile":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true}}'` | Y | Stringified object that contains all the information for the attribute
+`borderRadius` | `string` | `'{"label":"Border radius","unit":"px","max":"1000","desktop":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"tablet":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true},"mobile":{"border-top-left-radius":0,"border-top-right-radius":0,"border-bottom-right-radius":0,"border-bottom-left-radius":0,"sync":true}}'` | Y | Stringified object that contains all the information for the attribute
+`onChangeBorderRadius` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`borderWidth` | `string` | `'{"label":"Border width","unit":"px","max":"1000","desktop":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"tablet":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true},"mobile":{"border-top-width":0,"border-right-width":0,"border-bottom-width":0,"border-left-width":0,"sync":true}}'` | Y | Stringified object that contains all the information for the attribute
+`onChangeBorderWidth` | `function` | `undefined` | N(*) | Retrieve input value to be saved
 `borderRadiusTarget` | `string` | `''` | N | In case to reach with border-radius property on the scope a subelement of the block
 `borderWidthTarget` | `string` | `''` | N | In case to reach with border-width property on the scope a subelement of the block
+
+(*) if ALL these functions are established as props, 'props.setAttributes' is not necessary. In case that one of these props is not set, 'props.setAttributes' is necessary.
 
 # Block properties or subelement block properties
 This block has default attributes ready for being used on case of being used in the general block. The way it would look on code would be:
