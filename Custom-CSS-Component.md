@@ -41,8 +41,11 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ```
 
 ## Props
-Name | Type | Default | Description
---- | --- | --- | ---
-`extraClassName` | `string`| `''` | Returns extra classes for the element
-`extraStyles` | `string`| `''` | Returns inline styles for the element
+Name | Type | Default | Required | Description
+--- | --- | --- | --- | ---
+`extraClassName` | `string`| `''` | Y | Returns extra classes for the element
+`onChangeExtraClassName` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`extraStyles` | `string`| `''` | Y | Returns inline styles for the element
+`onChangeExtraStyles` | `function` | `undefined` | N(*) | Retrieve input value to be saved
 
+(*) if ALL these functions are established as props, 'props.setAttributes' is not necessary. In case that one of these props is not set, 'props.setAttributes' is necessary.
