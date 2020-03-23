@@ -61,11 +61,15 @@ Name | Type | Default | Required | Description
 `hoverAnimationLabel` | `string` | `Hover Animation` | N | Selector input label
 `hoverAnimationClassName` | `string` | `gx-hover-animation` | N | Selector input class name
 `hoverAnimation` | `string`| `none` | Y | Block property with saved value
+`onChangeHoverAnimation` | `function` | `undefined` | N(*) | Retrieve input value to be saved
 `hoverAnimationOptions` | `array` | `[{ label: __('None', 'gutenberg-extra'), value: 'none' },{ label: __('Other', 'gutenberg-extra'), value: 'other' },]` | N | Input selector with default options such as: `None` and `Other`
 `animationDurationLabel` | `string` | `Animation Duration` | N | Selector input label
 `animationDurationClassName` | `string` | `gx-hover-animation-duration` | N | Selector input class name
 `hoverAnimationDuration` | `string` | `normal` | Y | Block property with saved value
+`onChangeHoverAnimationDuration` | `function` | `undefined` | N(*) | Retrieve input value to be saved
 `animationDurationOptions` | `array` | `[{ label: __('Shorter', 'gutenberg-extra'), value: 'shorter' },{ label: __('Short', 'gutenberg-extra'), value: 'short' },{ label: __('Normal', 'gutenberg-extra'), value: 'normal' },{ label: __('Long', 'gutenberg-extra'), value: 'long' },{ label: __('Longer', 'gutenberg-extra'), value: 'longer' },]` | N | Input selector with default options such as: `Shorter`, `Short`, `Normal`, `Long` and `Longer`
+
+(*) if ALL these functions are established as props, 'props.setAttributes' is not necessary. In case that one of these props is not set, 'props.setAttributes' is necessary.
 
 # Block properties or subelement block properties
 This block has default attributes ready for being used on case of being used in the general block. The way it would look on code would be:
