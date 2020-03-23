@@ -8,7 +8,7 @@ Component | Status | Last update | Issues | Comments
 [`Alignment`](https://github.com/yeahcan/gutenberg-extra/wiki/Alignment-Component) | `OK` | 22/03/20 | - | -
 [`Block Border`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component) | `OK` | 22/03/20 | - | Uses Dimension Control component
 [`Block Style`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Style-Component) | `OK` | 12/03/20 | - | -
-[`Custom CSS`](https://github.com/yeahcan/gutenberg-extra/wiki/Custom-CSS-Component) | `OK` | 12/03/20 | - | -
+[`Custom CSS`](https://github.com/yeahcan/gutenberg-extra/wiki/Custom-CSS-Component) | `OK` | 23/03/20 | - | -
 [`Dimensions Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Dimensions-Control-Component) | `OK` | 17/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/26) / [2](https://github.com/yeahcan/gutenberg-extra/issues/27) | -
 [`Divider`](https://github.com/yeahcan/gutenberg-extra/wiki/Divider-Component) | `?` | ? | - | -
 [`Font Family Selector`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Family-Selector-Component) | `OK` |  16/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/24) | -
