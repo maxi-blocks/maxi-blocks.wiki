@@ -19,6 +19,7 @@ Component | Status | Last update | Issues | Comments
 [`Hover Animation`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `OK` | 23/03/20 | - | -
 [`Icons`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `?` | ? | - | -
 [`Image Position`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `OK` | 12/03/20 | - | -
+[`Image Settings`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Settings-Component) | `OK` | 23/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/31) | Uses Block Border, Alignment Control, Mini Size Control, Popover Control and Box Shadow 
 [`Link Options`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | Uses Checkbox
 [`Link`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | -
 [`Mini Size Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Mini-Size-Control-Component) | `OK` | 22/03/20 | - | -
