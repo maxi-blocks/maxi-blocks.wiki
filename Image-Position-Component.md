@@ -54,7 +54,10 @@ Name | Type | Default | Required | Description
 `label` | `string` | `Image Position` | N | Selector input label
 `alternativeClassName` | `string` | `gx-image-position` | N | Selector input class name
 `value` | `string` | `top` | Y | Block property with saved value
+`onChange` | `function` | `undefined` | N(*) | Retrieve input value to be saved
 `options` | `array` | `[{ label: __('Before', 'gutenbgerg-extra'), value: 'top' },{ label: __('After', 'gutenbgerg-extra'), value: 'bottom' },{ label: __('Left', 'gutenbgerg-extra'), value: 'left' },{ label: __('Right', 'gutenbgerg-extra'), value: 'right' },]` | N | Selector options, in default with options such as: `Top`, `After`, `Left` and `Right`
+
+(*) if ALL these functions are established as props, 'props.setAttributes' is not necessary. In case that one of these props is not set, 'props.setAttributes' is necessary.
 
 # Block properties or subelement block properties
 This block has default attributes ready for being used on case of being used in the general block or if it's just one element affected by this properties. The way it would look on code would be:
