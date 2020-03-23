@@ -54,20 +54,34 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ```
 
 ## Props
-Name | Type | Default | Description
---- | --- | --- | ---
-`maxWidthUnit` | `string`| `px` | Defines the unit to use on max-width
-`maxWidth` | `number`| `''` | Defines the max-width size
-`WidthUnit` | `string`| `px` | Defines the unit to use on width
-`Width` | `number`| `''` | Defines the width size
-`minWidthUnit` | `string`| `px` | Defines the unit to use on min-width
-`minWidth` | `number`| `''` | Defines the min-width size
-`maxHeightUnit` | `string`| `px` | Defines the unit to use on max-height
-`maxHeight` | `number`| `''` | Defines the max-height size
-`HeightUnit` | `string`| `px` | Defines the unit to use on height
-`Height` | `number`| `''` | Defines the height size
-`minHeightUnit` | `string`| `px` | Defines the unit to use on min-height
-`minHeight` | `number`| `''` | Defines the min-height size
+Name | Type | Default | Required | Description
+--- | --- | --- | --- | ---
+`maxWidthUnit` | `string`| `px` | Y | Defines the unit to use on max-width
+`onChangemaxWidthUnit` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`maxWidth` | `number`| `''` | Y | Defines the max-width size
+`onChangemaxWidth` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`WidthUnit` | `string`| `px` | Y | Defines the unit to use on width
+`onChangeWidthUnit` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`Width` | `number`| `''` | Y | Defines the width size
+`onChangeWidth` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`minWidthUnit` | `string`| `px` | Y | Defines the unit to use on min-width
+`onChangeminWidthUnit` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`minWidth` | `number`| `''` | Y | Defines the min-width size
+`onChangeminWidth` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`maxHeightUnit` | `string`| `px` | Y | Defines the unit to use on max-height
+`onChangemaxHeightUnit` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`maxHeight` | `number`| `''` | Y | Defines the max-height size
+`onChangemaxHeight` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`HeightUnit` | `string`| `px` | Y | Defines the unit to use on height
+`onChangeHeightUnit` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`Height` | `number`| `''` | Y | Defines the height size
+`onChangeHeight` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`minHeightUnit` | `string`| `px` | Y | Defines the unit to use on min-height
+`onChangeminHeightUnit` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+`minHeight` | `number`| `''` | Y | Defines the min-height size
+`onChangeminHeight` | `function` | `undefined` | N(*) | Retrieve input value to be saved
+
+(*) if ALL these functions are established as props, 'props.setAttributes' is not necessary. In case that one of these props is not set, 'props.setAttributes' is necessary.
 
 # Block properties or subelement block properties
 This block has default attributes ready for being used on case of being necessary in the general block or just once in the block. The way it would look on code would be:
