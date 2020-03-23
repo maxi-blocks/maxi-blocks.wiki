@@ -5,7 +5,7 @@ Include options for block width and height on Inspector Control for the Block.
 `'/src/components/size-control'`
 
 ## Usage
-Renders a selector with image position options on Inspector Control:
+Renders options for block width and height on Inspector Control:
 ```jsx
 const { __ } = wp.i18n;
 const { InspectorControls } = wp.blockEditor;
