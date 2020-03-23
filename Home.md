@@ -7,20 +7,20 @@ Component | Status | Last update | Issues | Comments
 --- | --- | --- | --- | ---
 [`Alignment`](https://github.com/yeahcan/gutenberg-extra/wiki/Alignment-Component) | `OK` | 22/03/20 | - | -
 [`Block Border`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component) | `OK` | 22/03/20 | - | Uses Dimension Control component
-[`Block Style`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Style-Component) | `OK` | 12/03/20 | - | -
+[`Block Style`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Style-Component) | `OK` | 23/03/20 | - | -
 [`Custom CSS`](https://github.com/yeahcan/gutenberg-extra/wiki/Custom-CSS-Component) | `OK` | 23/03/20 | - | -
-[`Dimensions Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Dimensions-Control-Component) | `OK` | 17/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/26) / [2](https://github.com/yeahcan/gutenberg-extra/issues/27) | -
+[`Dimensions Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Dimensions-Control-Component) | `OK` | 22/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/27) | -
 [`Divider`](https://github.com/yeahcan/gutenberg-extra/wiki/Divider-Component) | `?` | ? | - | -
 [`Font Family Selector`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Family-Selector-Component) | `OK` |  16/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/24) | -
 [`Font Level`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Level-Component) | `OK` | 12/03/20 | - | -
 [`Font Popover`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Popover-Component) | `Deprecated` | 12/03/20 | - | Use Typography component instead
 [`Gradient Picker`](https://github.com/yeahcan/gutenberg-extra/wiki/Gradient-Picker-Popover-Component) | `?` | ? | [1](https://github.com/yeahcan/gutenberg-extra/issues/22) | -
-[`Hover Animation`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `OK` | 12/03/20 | - | -
+[`Hover Animation`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `OK` | 23/03/20 | - | -
 [`Icons`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `?` | ? | - | -
 [`Image Position`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `OK` | 12/03/20 | - | -
 [`Link Options`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | Uses Checkbox
 [`Link`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | -
-[`Size Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 12/03/20 | - | -
+[`Size Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 22/03/20 | - | Use Mini Size Control component
 [`Typography`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-component) | `OK` | 16/03/20 | - | Uses Font Family Selector
 [`Checkbox`](https://github.com/yeahcan/gutenberg-extra/wiki/Checkbox-Component) | `OK` | 18/03/20 | - | -
 `Padding and Margin` | `Deprecated` | - | - | -
