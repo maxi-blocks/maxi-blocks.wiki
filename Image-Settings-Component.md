@@ -1,5 +1,5 @@
-# Image Settings
-Include image settings on Inspector Control for the Block.
+# Image Settings, Image Uploader and Image
+Include __image settings__ on Inspector Control, __image uploader__ for the editor and __image__ element for the frontend.
 
 ## Files path
 `'/src/components/image-settings'`
@@ -14,7 +14,11 @@ const { registerBlockType } = wp.blocks;
 #Attributes
 import { imageSettingsAttributes } from '../components/image-settings/';
 #Component
-import { ImageSettings } from '../components/image-settings/';
+import { 
+    ImageSettings,
+    ImageUpload,
+    Image
+} from '../components/image-settings/';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
@@ -24,76 +28,253 @@ registerBlockType( 'gutenberg-extra/example-block', {
         align: true,
     },
     attributes: {
-        ...imageSettingsAttributes
+        ...imageSettingsAttributes,
+        mediaID: {
+            type: 'number',
+        }
     },
     edit: (props) => {
-        return (
+        return [
             <InspectorControls>
                 <ImageSettings
                     imageSettings={props.attributes.imageSettings}
                     onChange={value => props.setAttributes({ props.attributes.imageSettings: value })}
-                    target="gx-image-box-image"
-                    {...props}
+                    target="some-class"
+                    mediaID={props.attributes.mediaID}
                 />
-            </InspectorControls>
-        )
+            </InspectorControls>,
+                <ImageUpload 
+                    className="some-class"
+                    imageSettings={props.attributes.imageSettings}
+                    mediaID={props.attributes.mediaID}
+                    onSelect={someFunction}
+                />
+        ]
     }
-    save: () => {
-        return null;
+    save: props => {
+        return (
+            <Image 
+                className="some-class"
+                imageSettings={props.attributes.imageSettings}
+                mediaID={props.attributes.mediaID}
+            />
+        );
     }
 } );
+```
+
+## Main prop: imageSettings
+Value should content a class with next structure:
+```
+{
+    "label": "Image Settings",
+    "id": "",
+    "size": "",
+    "imageSize": {
+        "options": {},
+        "widthUnit": "px",
+        "width": "",
+        "heightUnit": "px",
+        "height": ""
+    },
+    "alt": "",
+    "alignment": "",
+    "captionType": "none",
+    "caption": "none",
+    "captionTypography": {
+        "label": "Caption",
+        "font": "Default",
+        "options": {},
+        "desktop": {
+            "font-sizeUnit": "px",
+            "font-size": 0,
+            "line-heightUnit": "px",
+            "line-height": 0,
+            "letter-spacingUnit": "px",
+            "letter-spacing": 0,
+            "font-weight": 400,
+            "text-transform": "none",
+            "font-style": "normal",
+            "text-decoration": "none"
+        },
+        "tablet": {
+            "font-sizeUnit": "px",
+            "font-size": 0,
+            "line-heightUnit": "px",
+            "line-height": 0,
+            "letter-spacingUnit": "px",
+            "letter-spacing": 0,
+            "font-weight": 400,
+            "text-transform": "none",
+            "font-style": "normal",
+            "text-decoration": "none"
+        },
+        "mobile": {
+            "font-sizeUnit": "px",
+            "font-size": 0,
+            "line-heightUnit": "px",
+            "line-height": 0,
+            "letter-spacingUnit": "px",
+            "letter-spacing": 0,
+            "font-weight": 400,
+            "text-transform": "none",
+            "font-style": "normal",
+            "text-decoration": "none"
+        }
+    },
+    "sizeSettings": {
+        "maxWidthUnit": "px",
+        "maxWidth": "",
+        "widthUnit": "px",
+        "width": ""
+    },
+    "normal": {
+        "opacity": "",
+        "backgroundColor": "",
+        "boxShadow": {
+            "label": "Box Shadow",
+            "shadowColor": "",
+            "shadowHorizontal": "0",
+            "shadowVertical": "0",
+            "shadowBlur": "0",
+            "shadowSpread": "0"
+        },
+        "borderSettings": {
+            "borderColor": "",
+            "borderType": "",
+            "borderRadius": {
+                "label": "Border radius",
+                "unit": "px",
+                "max": "1000",
+                "desktop": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                },
+                "tablet": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                },
+                "mobile": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                }
+            },
+            "borderWidth": {
+                "label": "Border width",
+                "unit": "px",
+                "max": "1000",
+                "desktop": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                },
+                "tablet": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                },
+                "mobile": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                }
+            }
+        }
+    },
+    "hover": {
+        "opacity": "",
+        "backgroundColor": "",
+        "boxShadow": {
+            "label": "Box Shadow",
+            "shadowColor": "",
+            "shadowHorizontal": "0",
+            "shadowVertical": "0",
+            "shadowBlur": "0",
+            "shadowSpread": "0"
+        },
+        "borderSettings": {
+            "borderColor": "",
+            "borderType": "",
+            "borderRadius": {
+                "label": "Border radius",
+                "unit": "px",
+                "max": "1000",
+                "desktop": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                },
+                "tablet": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                },
+                "mobile": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                }
+            },
+            "borderWidth": {
+                "label": "Border width",
+                "unit": "px",
+                "max": "1000",
+                "desktop": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                },
+                "tablet": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                },
+                "mobile": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                }
+            }
+        }
+    }
+}
 ```
 
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-imageSize | `string` | `none` | Y | Block property with saved value
-onChangeImageSize | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageAlignment | `string` | `none` | Y | Block property with saved value
-onChangeImageAlignment | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageCaption | `string` | `none` | Y | Block property with saved value
-onChangeImageCaption | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageCustomCaption | `string` | `none` | Y | Block property with saved value
-onChangeImageCustomCaption | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageMaxWidthUnit | `string` | `none` | Y | Block property with saved value
-onChangeImageMaxWidthUnit | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageMaxWidth | `string` | `none` | Y | Block property with saved value
-onChangeImageMaxWidth | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageWidthUnit | `string` | `none` | Y | Block property with saved value
-onChangeImageWidthUnit | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageWidth | `string` | `none` | Y | Block property with saved value
-onChangeImageWidth | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageOpacity | `string` | `none` | Y | Block property with saved value
-onChangeImageOpacity | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBackgroundColor | `string` | `none` | Y | Block property with saved value
-onChangeImageBackgroundColor | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBoxShadow | `string` | `none` | Y | Block property with saved value
-onChangeImageBoxShadow | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBorderColor | `string` | `none` | Y | Block property with saved value
-onChangeImageBorderColor | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBorderType | `string` | `none` | Y | Block property with saved value
-onChangeImageBorderType | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBorderRadius | `string` | `none` | Y | Block property with saved value
-onChangeImageBorderRadius | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBorderWidth | `string` | `none` | Y | Block property with saved value
-onChangeImageBorderWidth | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageOpacityHover | `string` | `none` | Y | Block property with saved value
-onChangeImageOpacityHover | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBackgroundColorHover | `string` | `none` | Y | Block property with saved value
-onChangeImageBackgroundColorHover | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBoxShadowHover | `string` | `none` | Y | Block property with saved value
-onChangeImageBoxShadowHover | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBorderColorHover | `string` | `none` | Y | Block property with saved value
-onChangeImageBorderColorHover | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBorderTypeHover | `string` | `none` | Y | Block property with saved value
-onChangeImageBorderTypeHover | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBorderRadiusHover | `string` | `none` | Y | Block property with saved value
-onChangeImageBorderRadiusHover | `function` | `undefined` | N(*) | Retrieve input value to be saved
-imageBorderWidthHover | `string` | `none` | Y | Block property with saved value
-onChangeImageBorderWidthHover | `function` | `undefined` | N(*) | Retrieve input value to be saved
-target | `string` | `''` | Y | Necessary to reach element with BorderRadius and BorderWidth
-
-(*) if ALL these functions are established as props, 'props.setAttributes' is not necessary. In case that one of these props is not set, 'props.setAttributes' is necessary.
+imageSettings | `string` | `none` | Y | Stringified object property with saved value
+onChange | `function` | `none` | Y | Retrieve stringified object value to be saved
+target | `string` | `''` | Y | Necessary to reach element targeted
+mediaID | `number` | `none` | Y | Image identification
 
 ## Some considerations
-1. Both properties 'borderRadius' and 'borderWidth' retrieve automatically their styles on a <style> element. For more info: [+](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component)
+1. ImageUpload and Image depenend on ImageSettings. ImageSettings can be used alone.
+2. All the styles are retrieved automatically.
