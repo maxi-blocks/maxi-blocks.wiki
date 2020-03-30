@@ -50,7 +50,6 @@ Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 `label` | `string`| `none` | Y | Gives a label
 `className` | `string` | `''` | N | Retrieve class
-`buttonText` | `string` | `''` | N | Retrieve button text
 `classNamePopover` | `string` | `'gx-popover'` | N | Retrieve class for the popover popup
 `content` | `object` | `none` | Y | Retrieves the content to show in the popup
 `icon` | `SVG` | `iconSettings.advance` | N | Button icon
