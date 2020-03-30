@@ -10,6 +10,7 @@ Component | Status | Last update | Issues | Comments
 [`Block Style`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Style-Component) | `OK` | 23/03/20 | - | -
 [`Box Shadow`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Component) | `OK` | 26/03/20 | - | -
 [`Checkbox`](https://github.com/yeahcan/gutenberg-extra/wiki/Checkbox-Component) | `OK` | 18/03/20 | - | -
+[`ColorControl`](https://github.com/yeahcan/gutenberg-extra/wiki/ColorControl-Component) | `Prototype` | 30/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/41) | - 
 [`Custom CSS`](https://github.com/yeahcan/gutenberg-extra/wiki/Custom-CSS-Component) | `OK` | 23/03/20 | - | -
 [`Dimensions Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Dimensions-Control-Component) | `OK` | 26/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/27) | -
 [`Divider`](https://github.com/yeahcan/gutenberg-extra/wiki/Divider-Component) | `?` | ? | - | -
