@@ -19,12 +19,12 @@ Component | Status | Last update | Issues | Comments
 [`Gradient Picker`](https://github.com/yeahcan/gutenberg-extra/wiki/Gradient-Picker-Popover-Component) | `?` | ? | [1](https://github.com/yeahcan/gutenberg-extra/issues/22) | -
 [`Hover Animation`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `OK` | 23/03/20 | - | -
 [`Icons`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `?` | ? | - | -
-[`Image Position`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `OK` | 12/03/20 | - | -
-[`Image Settings`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Settings-Component) | `Beta` | 23/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/31) | Uses Block Border, Alignment Control, Mini Size Control, Popover Control, ColorControl and Box Shadow 
+[`Image Position`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `OK` | 23/03/20 | - | -
+[`Image Settings`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Settings-Component) | `Beta` | 29/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/31) | Uses Block Border, Alignment Control, Mini Size Control, Popover Control, ColorControl and Box Shadow 
 [`Link Options`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | Uses Checkbox
 [`Link`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | -
 [`Mini Size Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Mini-Size-Control-Component) | `OK` | 22/03/20 | - | -
-[`Popover Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Popover-Component) | `OK` | - | -
+[`Popover Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Popover-Component) | `OK` | 23/03/20 | -
 [`Size Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 22/03/20 | - | Use Mini Size Control component
 [`Typography`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-component) | `OK` | 22/03/20 | - | Uses Font Family Selector and Popover
 `Padding and Margin` | `Deprecated` | - | - | -
