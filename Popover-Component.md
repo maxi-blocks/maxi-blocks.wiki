@@ -32,6 +32,9 @@ registerBlockType( 'gutenberg-extra/example-block', {
                             Some content
                         </h1>
                     }
+                    icon={someSVG}
+                    showReset
+                    onReset={someFunction}
                 />
             </InspectorControls>
         )
@@ -49,4 +52,9 @@ Name | Type | Default | Required | Description
 `className` | `string` | `''` | N | Retrieve class
 `buttonText` | `string` | `''` | N | Retrieve button text
 `classNamePopover` | `string` | `'gx-popover'` | N | Retrieve class for the popover popup
-`content` | `object`| `none` | Y | Retrieves the content to show in the popup
+`content` | `object` | `none` | Y | Retrieves the content to show in the popup
+`icon` | `SVG` | `iconSettings.advance` | N | Button icon
+`showReset` | `boolean` | `undefined` | N | Displays reset button
+`onReset` | `function` | `none` | N(*) | Action on reset button click
+
+(*) onReset function is necessary if `showReset` is active.
