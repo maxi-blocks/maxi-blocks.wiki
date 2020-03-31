@@ -103,7 +103,7 @@ Name | Type | Default | Required | Description
 `fontOptions` | `string` | `none` | Y | Stringified object that contains all the information for the attribute
 `onChange` | `function` | `none` | Y | Function that returns the new stringified input value
 `target` | `string` | `''` | N | Class name of the object inside the block that component options should affect
-`className` | `string` | `''` | N | Label and button wrapper class name
+`className` | `string` | `gx-popover-control` | N | Label and button wrapper class name
 `classNamePopover` | `string` | `'gx-popover gx-fontpopover'` | N | Popover class name
 `buttonText` | `string` | `'Typography'` | N | Button text (hidden)
 
