@@ -1,0 +1,425 @@
+# Button Styles, Button Editor and Button Saver
+Include __button styles__ on Inspector Control, __button editor__ for the editor and __button saver__ element for the frontend.
+
+## Files path
+`'/src/components/button-styles'`
+
+## Usage
+Renders popover control on Inspector Control:
+```jsx
+const { __ } = wp.i18n;
+const { InspectorControls } = wp.blockEditor;
+const { registerBlockType } = wp.blocks;
+
+#Attributes
+import { buttonStylesAttributes } from '../components/button-styles/';
+#Component
+import { 
+    ButtonStyles,
+    ButtonUEditor,
+    ButtonSaver
+} from '../components/button-styles/';
+
+registerBlockType( 'gutenberg-extra/example-block', {
+    title: __('Example block', 'gutenberg-extra'),
+    icon: icon,
+    category: 'gutenberg-extra-blocks',
+    supports: { 
+        align: true,
+    },
+    attributes: {
+        ...buttonStylesAttributes,
+    },
+    edit: (props) => {
+        return [
+            <InspectorControls>
+                <ButtonStyles
+                    className="some-class"
+                    buttonSettings={props.attributes.buttonStyles}
+                    onChange={value => props.setAttributes({buttonStyles: value})
+                    target="some-class-target"
+                />
+            </InspectorControls>,
+                <ButtonEditor
+                    className="some-class"
+                    buttonSettings={props.attributes.buttonStyles}
+                    onChange={value => props.setAttributes({buttonStyles: value})}
+                />
+        ]
+    }
+    save: props => {
+        return (
+            <ButtonSaver
+                className="some-class"
+                buttonSettings={props.attributes.buttonStyles}
+            />
+        );
+    }
+} );
+```
+
+## Main prop: imageSettings
+Value should content a class with next structure:
+```
+{
+    "label": "Button Styles",
+    "buttonText": "",
+    "linkOptions": {},
+    "alignment": "",
+    "size": {
+        "label": "Size",
+        "general": {
+            "max-widthUnit": "px",
+            "max-width": "",
+            "widthUnit": "px",
+            "width": "",
+            "min-widthUnit": "px",
+            "min-width": "",
+            "max-heightUnit": "px",
+            "max-height": "",
+            "heightUnit": "px",
+            "height": "",
+            "minHeightUnit": "px",
+            "minHeight": ""
+        }
+    },
+    "normal": {
+        "color": "",
+        "backgroundColor": "",
+        "boxShadow": {
+            "label": "Box Shadow",
+            "shadowColor": "",
+            "shadowHorizontal": "0",
+            "shadowVertical": "0",
+            "shadowBlur": "0",
+            "shadowSpread": "0"
+        },
+        "typography": {
+            "label": "Typography",
+            "font": "Default",
+            "options": {},
+            "desktop": {
+                "font-sizeUnit": "px",
+                "font-size": 0,
+                "line-heightUnit": "px",
+                "line-height": 0,
+                "letter-spacingUnit": "px",
+                "letter-spacing": 0,
+                "font-weight": 400,
+                "text-transform": "none",
+                "font-style": "normal",
+                "text-decoration": "none"
+            },
+            "tablet": {
+                "font-sizeUnit": "px",
+                "font-size": 0,
+                "line-heightUnit": "px",
+                "line-height": 0,
+                "letter-spacingUnit": "px",
+                "letter-spacing": 0,
+                "font-weight": 400,
+                "text-transform": "none",
+                "font-style": "normal",
+                "text-decoration": "none"
+            },
+            "mobile": {
+                "font-sizeUnit": "px",
+                "font-size": 0,
+                "line-heightUnit": "px",
+                "line-height": 0,
+                "letter-spacingUnit": "px",
+                "letter-spacing": 0,
+                "font-weight": 400,
+                "text-transform": "none",
+                "font-style": "normal",
+                "text-decoration": "none"
+            }
+        },
+        "borderSettings": {
+            "borderColor": "",
+            "borderType": "",
+            "borderRadius": {
+                "label": "Border radius",
+                "unit": "px",
+                "max": "1000",
+                "desktop": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                },
+                "tablet": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                },
+                "mobile": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                }
+            },
+            "borderWidth": {
+                "label": "Border width",
+                "unit": "px",
+                "max": "1000",
+                "desktop": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                },
+                "tablet": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                },
+                "mobile": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                }
+            }
+        },
+        "padding": {
+            "label": "Padding",
+            "unit": "px",
+            "desktop": {
+                "padding-top": 0,
+                "padding-right": 0,
+                "padding-bottom": 0,
+                "padding-left": 0,
+                "sync": true
+            },
+            "tablet": {
+                "padding-top": 0,
+                "padding-right": 0,
+                "padding-bottom": 0,
+                "padding-left": 0,
+                "sync": true
+            },
+            "mobile": {
+                "padding-top": 0,
+                "padding-right": 0,
+                "padding-bottom": 0,
+                "padding-left": 0,
+                "sync": true
+            }
+        },
+        "margin": {
+            "label": "Margin",
+            "min": "none",
+            "unit": "px",
+            "desktop": {
+                "margin-top": 0,
+                "margin-right": 0,
+                "margin-bottom": 0,
+                "margin-left": 0,
+                "sync": true
+            },
+            "tablet": {
+                "margin-top": 0,
+                "margin-right": 0,
+                "margin-bottom": 0,
+                "margin-left": 0,
+                "sync": true
+            },
+            "mobile": {
+                "margin-top": 0,
+                "margin-right": 0,
+                "margin-bottom": 0,
+                "margin-left": 0,
+                "sync": true
+            }
+        },
+        "opacity": ""
+    },
+    "hover": {
+        "color": "",
+        "backgroundColor": "",
+        "boxShadow": {
+            "label": "Box Shadow",
+            "shadowColor": "",
+            "shadowHorizontal": "0",
+            "shadowVertical": "0",
+            "shadowBlur": "0",
+            "shadowSpread": "0"
+        },
+        "typography": {
+            "label": "Typography",
+            "font": "Default",
+            "options": {},
+            "desktop": {
+                "font-sizeUnit": "px",
+                "font-size": 0,
+                "line-heightUnit": "px",
+                "line-height": 0,
+                "letter-spacingUnit": "px",
+                "letter-spacing": 0,
+                "font-weight": 400,
+                "text-transform": "none",
+                "font-style": "normal",
+                "text-decoration": "none"
+            },
+            "tablet": {
+                "font-sizeUnit": "px",
+                "font-size": 0,
+                "line-heightUnit": "px",
+                "line-height": 0,
+                "letter-spacingUnit": "px",
+                "letter-spacing": 0,
+                "font-weight": 400,
+                "text-transform": "none",
+                "font-style": "normal",
+                "text-decoration": "none"
+            },
+            "mobile": {
+                "font-sizeUnit": "px",
+                "font-size": 0,
+                "line-heightUnit": "px",
+                "line-height": 0,
+                "letter-spacingUnit": "px",
+                "letter-spacing": 0,
+                "font-weight": 400,
+                "text-transform": "none",
+                "font-style": "normal",
+                "text-decoration": "none"
+            }
+        },
+        "borderSettings": {
+            "borderColor": "",
+            "borderType": "",
+            "borderRadius": {
+                "label": "Border radius",
+                "unit": "px",
+                "max": "1000",
+                "desktop": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                },
+                "tablet": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                },
+                "mobile": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                }
+            },
+            "borderWidth": {
+                "label": "Border width",
+                "unit": "px",
+                "max": "1000",
+                "desktop": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                },
+                "tablet": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                },
+                "mobile": {
+                    "border-top-width": 0,
+                    "border-right-width": 0,
+                    "border-bottom-width": 0,
+                    "border-left-width": 0,
+                    "sync": true
+                }
+            }
+        },
+        "padding": {
+            "label": "Padding",
+            "unit": "px",
+            "desktop": {
+                "padding-top": 0,
+                "padding-right": 0,
+                "padding-bottom": 0,
+                "padding-left": 0,
+                "sync": true
+            },
+            "tablet": {
+                "padding-top": 0,
+                "padding-right": 0,
+                "padding-bottom": 0,
+                "padding-left": 0,
+                "sync": true
+            },
+            "mobile": {
+                "padding-top": 0,
+                "padding-right": 0,
+                "padding-bottom": 0,
+                "padding-left": 0,
+                "sync": true
+            }
+        },
+        "margin": {
+            "label": "Margin",
+            "min": "none",
+            "unit": "px",
+            "desktop": {
+                "margin-top": 0,
+                "margin-right": 0,
+                "margin-bottom": 0,
+                "margin-left": 0,
+                "sync": true
+            },
+            "tablet": {
+                "margin-top": 0,
+                "margin-right": 0,
+                "margin-bottom": 0,
+                "margin-left": 0,
+                "sync": true
+            },
+            "mobile": {
+                "margin-top": 0,
+                "margin-right": 0,
+                "margin-bottom": 0,
+                "margin-left": 0,
+                "sync": true
+            }
+        },
+        "opacity": ""
+    }
+}
+```
+
+## Props
+Name | Type | Default | Required | Description
+--- | --- | --- | --- | ---
+className(1) | `string` | `gx-buttonstyles-control` | N | Element class name
+className(2) | `string` | `gx-buttonstyles-button` | N | Element class name
+buttonSettings | `string` | `none` | Y | Stringified object property with saved value
+onChange | `function` | `none` | Y | Retrieve stringified object value to be saved
+target | `string` | `gx-buttonstyles-button` | N | Necessary to reach element targeted
+
+(1) => on ButtonStyles component
+(2) => on ButtonEditor and ButtonSaver component
+
+## Some considerations
+1. ButtonEditor and ButtonSaver depenend on ButtonStyles. ButtonStyles can be used alone.
+2. All the styles are retrieved automatically.
