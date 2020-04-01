@@ -55,6 +55,9 @@ Value should content a class with next structure:
     "label": "Typography",
     "font": "default",
     "options": {},
+    "general": {
+        "color": ""
+    },
     "desktop": {
         "font-sizeUnit": "px",
         "font-size": 0,
