@@ -9,6 +9,7 @@ Component | Status | Last update | Issues | Comments
 [`Block Border`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component) | `OK` | 29/03/20 | - | Uses Dimension Control component
 [`Block Style`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Style-Component) | `OK` | 23/03/20 | - | -
 [`Box Shadow`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Component) | `OK` | 26/03/20 | - | -
+[`Button Styles`](https://github.com/yeahcan/gutenberg-extra/wiki/Button-Styles-Component) | `Beta` | 1/4/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/43) | Uses AlignmentControl, SizeControl, ColorControl, PopoverControl, BoxShadow, Typography, BlockBorder, DimensionControl and LinkedButton
 [`Checkbox`](https://github.com/yeahcan/gutenberg-extra/wiki/Checkbox-Component) | `OK` | 18/03/20 | - | -
 [`ColorControl`](https://github.com/yeahcan/gutenberg-extra/wiki/ColorControl-Component) | `Prototype` | 30/03/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/41) | - 
 [`Custom CSS`](https://github.com/yeahcan/gutenberg-extra/wiki/Custom-CSS-Component) | `OK` | 23/03/20 | - | -
