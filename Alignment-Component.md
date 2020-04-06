@@ -49,3 +49,7 @@ Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 `value` | `string` | `none` | Y | Block property with saved value
 `onChange` | `function` | `none` | Y | A function that receives the value of the input on headers level
+`disableLeft` | `boolean` | `false` | N | Disables left button
+`disableCenter` | `boolean` | `false` | N | Disables center button
+`disableRight` | `boolean` | `false` | N | Disables right button
+`disableJustify` | `boolean` | `false` | N | Disables justify button
