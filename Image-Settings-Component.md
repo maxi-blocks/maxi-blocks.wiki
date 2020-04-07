@@ -84,6 +84,9 @@ Value should content a class with next structure:
         "label": "Caption",
         "font": "Default",
         "options": {},
+        "general": {
+            "color": ""
+        },
         "desktop": {
             "font-sizeUnit": "px",
             "font-size": 0,
