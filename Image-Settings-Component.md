@@ -135,6 +135,7 @@ Value should content a class with next structure:
         "boxShadow": {
             "label": "Box Shadow",
             "shadowColor": "",
+            "shadowGradient": "",
             "shadowHorizontal": "0",
             "shadowVertical": "0",
             "shadowBlur": "0",
@@ -205,6 +206,7 @@ Value should content a class with next structure:
         "boxShadow": {
             "label": "Box Shadow",
             "shadowColor": "",
+            "shadowGradient": "",
             "shadowHorizontal": "0",
             "shadowVertical": "0",
             "shadowBlur": "0",
