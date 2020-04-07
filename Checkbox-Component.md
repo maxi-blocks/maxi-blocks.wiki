@@ -1,5 +1,5 @@
 # Checkbox
-Include custom checkboz on Inspector Control for the Block.
+Include custom checkbox on Inspector Control for the Block.
 
 ## Files path
 `'/src/components/checkbox'`
@@ -55,4 +55,5 @@ Name | Type | Default | Required | Description
 `className` | `string` | `"gutenberg-extra-checkbox-container"` | N | Defines the class to show on the element
 `checked` | `boolean` | `none` | Y | Defines the state of the element
 `label` | `string` | `none` | Y | Defines the label to show on the element
+`value` | `string` | `''` | Y | Defines the URL to use on the element
 `onChange` | `function` | `none` | Y | A function that receives the value of the link input
