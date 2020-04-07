@@ -23,7 +23,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
     },
     attributes: {
         someAttribute: {
-            type: boolean,
+            type: 'boolean',
             default: true
         }
     },
