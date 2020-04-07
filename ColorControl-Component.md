@@ -1,5 +1,4 @@
-__This components is just a prototype, please follow #41 in order to contribute__
-# Box Shadow
+# ColorControl Component
 Include color options on Inspector Control for the Block.
 
 ## Files path
@@ -25,6 +24,13 @@ registerBlockType( 'gutenberg-extra/example-block', {
     attributes: {
         color: {
             type: 'string'
+        },
+        gradient: {
+            type: 'string'
+        },
+        gradientAboveBackground: {
+            type: 'boolean',
+            deafult: false
         }
     },
     edit: (props) => {
@@ -33,7 +39,13 @@ registerBlockType( 'gutenberg-extra/example-block', {
                 <ColorControl
                     label={__('Some label', 'gutenberg-extra')}
                     color={props.attributes.color}
-                    onChange={value => props.setAttributes({props.attributes.color: value})}
+                    onColorChange={value => props.setAttributes({props.attributes.color: value})}
+                    colorIcon={someSVGIcon}
+                    gradient={props.attributes.gradient}
+                    onGradientChange={value => props.setAttributes({ props.attributes.gradient: value })}
+                    gradientAboveBackground={props.attributes.gradientAboveBackground}
+                    onGradientAboveBackgroundChange={value => props.setAttributes({ props.attributes.gradientAboveBackground: value })}
+                    gradientIcon={someSVGIcon}
                 />
             </InspectorControls>
         )
@@ -49,4 +61,10 @@ Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 label | `string` | `none` | Y | Component title to show on the block
 color | `string` | `none` | Y | Block property saved value (RGBA)
-onChange | `function` | `undefined` | Y | Retrieve input value to be saved
+onColorChange | `function` | `none` | Y | Retrieve input value to be saved
+colorIcon | `svg` | `iconsSettings.colorWheel` | N | Change the icon on color popover button
+gradient | `string` | `none` | Y | Block property saved value (linear-gradient)
+onGradientChange | `function` | `undefined` | Y | Retrieve input value to be saved
+gradientIcon | `svg` | `---` | Y | Change the icon on gradient popover button
+gradientAboveBackground | `boolean` | `false` | Y | Block property saved value
+onGradientAboveBackgroundChange | `function` | `none` | Y | Retrieve input value to be saved
