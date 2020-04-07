@@ -68,13 +68,12 @@ Value should content a class with next structure:
 ```
 {
     "label": "Image Settings",
-    "id": "",
     "size": "",
     "imageSize": {
         "options": {},
-        "widthUnit": "px",
+        "widthUnit": "%",
         "width": "",
-        "heightUnit": "px",
+        "heightUnit": "%",
         "height": ""
     },
     "alt": "",
@@ -123,14 +122,16 @@ Value should content a class with next structure:
         }
     },
     "sizeSettings": {
-        "maxWidthUnit": "px",
+        "maxWidthUnit": "%",
         "maxWidth": "",
-        "widthUnit": "px",
+        "widthUnit": "%",
         "width": ""
     },
     "normal": {
         "opacity": "",
         "backgroundColor": "",
+        "backgroundGradient": "",
+        "backgroundGradientAboveBackground": false,
         "boxShadow": {
             "label": "Box Shadow",
             "shadowColor": "",
@@ -199,6 +200,8 @@ Value should content a class with next structure:
     "hover": {
         "opacity": "",
         "backgroundColor": "",
+        "backgroundGradient": "",
+        "backgroundGradientAboveBackground": false,
         "boxShadow": {
             "label": "Box Shadow",
             "shadowColor": "",
