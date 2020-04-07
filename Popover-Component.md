@@ -63,7 +63,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 `label` | `string`| `none` | Y | Gives a label
-`className` | `string` | `''` | N | Retrieve class
+`className` | `string` | `gx-popover-control` | N | Retrieve class
 `showReset` | `boolean` | `undefined` | N | Displays reset button
 `onReset` | `function` | `none` | N(*) | Action on reset button click
 `popovers` | `array` | `none` | Y | Array that contains, as objects, each one of the popovers to open. Each object contains the next 3 things props: `content`, `icon` and `classNamePopover`.
