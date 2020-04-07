@@ -24,7 +24,7 @@ Component | Status | Last update | Issues | Comments
 [`Image Position`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `OK` | 23/03/20 | - | -
 [`Image Settings`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Settings-Component) | `OK` | 07/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/31) | Uses Block Border, Alignment Control, Mini Size Control, Popover Control, ColorControl and Box Shadow 
 [`Link Options`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | Uses Checkbox
-[`Linked Button`](https://github.com/yeahcan/gutenberg-extra/wiki/Linked-Button-Component) | `OK` | 07/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/39) | -
+[`Linked Button`](https://github.com/yeahcan/gutenberg-extra/wiki/Linked-Button-Component) | `OK` | 07/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/39) | Uses PopoverControl
 [`Link`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | -
 [`Mini Size Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Mini-Size-Control-Component) | `OK` | 22/03/20 | - | -
 [`Popover Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Popover-Component) | `OK` | 07/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/38)
