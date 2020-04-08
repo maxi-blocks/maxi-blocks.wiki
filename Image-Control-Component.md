@@ -48,8 +48,8 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-label | `string` | `Background` | N | Retrieve a label for the component
-className | `string` | `gx-background-control` | N | Retrieve a class for the component
+label | `string` | `none` | N | Retrieve a label for the component
+className | `string` | `gx-mediauploader-control` | N | Retrieve a class for the component
 mediaID | `number` | `none` | Y | Selected image ID
 onSelect | `function` | `undefined` | Y | Retrieve input value to be saved as object with different values
 onRemove | `function` | `undefined` | Y | Retrieve removing action
