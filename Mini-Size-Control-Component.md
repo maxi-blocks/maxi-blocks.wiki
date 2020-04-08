@@ -53,6 +53,6 @@ registerBlockType( 'gutenberg-extra/example-block', {
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 `unit` | `string`| `none` | Y | Defines the unit to use
-`onChangemaxUnit` | `function` | `undefined` | Y | Retrieve input value to be saved
+`onChangeUnit` | `function` | `undefined` | Y | Retrieve input value to be saved
 `value` | `number`| `''` | Y | Defines the value of the size
 `onChangeValue` | `function` | `undefined` | Y | Retrieve input value to be saved
