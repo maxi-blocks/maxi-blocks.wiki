@@ -10,7 +10,7 @@ Component | Status | Last update | Issues | Comments
 [`Block Border`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component) | `OK` | 07/04/20 | - | Uses Dimension Control component
 [`Block Style`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Style-Component) | `OK` | 23/03/20 | - | -
 [`Box Shadow`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Component) | `OK` | 07/04/20 | - | -
-[`Button Styles`](https://github.com/yeahcan/gutenberg-extra/wiki/Button-Styles-Component) | `Beta` | 1/4/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/43) | Uses AlignmentControl, SizeControl, ColorControl, PopoverControl, BoxShadow, Typography, BlockBorder, DimensionControl and LinkedButton
+[`Button Styles`](https://github.com/yeahcan/gutenberg-extra/wiki/Button-Styles-Component) | `Beta` | 09/4/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/43) | Uses AlignmentControl, SizeControl, ColorControl, PopoverControl, BoxShadow, Typography, BlockBorder, DimensionControl and LinkedButton
 [`Checkbox`](https://github.com/yeahcan/gutenberg-extra/wiki/Checkbox-Component) | `OK` | 18/03/20 | - | -
 [`ColorControl`](https://github.com/yeahcan/gutenberg-extra/wiki/ColorControl-Component) | `Beta` | 07/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/41) | Uses Checkbox
 [`Custom CSS`](https://github.com/yeahcan/gutenberg-extra/wiki/Custom-CSS-Component) | `OK` | 23/03/20 | - | -
@@ -24,7 +24,7 @@ Component | Status | Last update | Issues | Comments
 [`Icons`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `?` | ? | - | -
 [`Image Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Control-Component) | `OK` | 08/04/20 | - | -
 [`Image Position`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `OK` | 23/03/20 | - | -
-[`Image Settings`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Settings-Component) | `OK` | 07/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/31) | Uses Block Border, Alignment Control, Mini Size Control, Popover Control, ColorControl and Box Shadow 
+[`Image Settings`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Settings-Component) | `OK` | 09/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/31) | Uses Block Border, Alignment Control, Mini Size Control, Popover Control, ColorControl and Box Shadow 
 [`Link Options`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | Uses Checkbox
 [`Linked Button`](https://github.com/yeahcan/gutenberg-extra/wiki/Linked-Button-Component) | `OK` | 07/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/39) | Uses PopoverControl
 [`Link`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | -
