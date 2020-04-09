@@ -6,7 +6,7 @@ The list of topics is on the right ----->
 Component | Status | Last update | Issues | Comments
 --- | --- | --- | --- | ---
 [`Alignment`](https://github.com/yeahcan/gutenberg-extra/wiki/Alignment-Component) | `OK` | 06/04/20 | - | -
-[`Background Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Background-Control-Component) | `Beta` | 08/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/40) | Uses Popover, ColorControl, ImageControl and MiniSizeControl
+[`Background Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Background-Control-Component) | `Prototype` | 08/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/40) | Uses Popover, ColorControl, ImageControl and MiniSizeControl
 [`Block Border`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component) | `OK` | 07/04/20 | - | Uses Dimension Control component
 [`Block Style`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Style-Component) | `OK` | 23/03/20 | - | -
 [`Box Shadow`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Component) | `OK` | 07/04/20 | - | -
