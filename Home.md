@@ -6,6 +6,7 @@ The list of topics is on the right ----->
 Component | Status | Last update | Issues | Comments
 --- | --- | --- | --- | ---
 [`Alignment`](https://github.com/yeahcan/gutenberg-extra/wiki/Alignment-Component) | `OK` | 06/04/20 | - | -
+[`Background Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Background-Control-Component) | `Beta` | 08/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/40) | Uses Popover, ColorControl, ImageControl and MiniSizeControl
 [`Block Border`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component) | `OK` | 07/04/20 | - | Uses Dimension Control component
 [`Block Style`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Style-Component) | `OK` | 23/03/20 | - | -
 [`Box Shadow`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Component) | `OK` | 07/04/20 | - | -
@@ -21,6 +22,7 @@ Component | Status | Last update | Issues | Comments
 [`Gradient Picker`](https://github.com/yeahcan/gutenberg-extra/wiki/Gradient-Picker-Popover-Component) | `?` | ? | [1](https://github.com/yeahcan/gutenberg-extra/issues/22) | -
 [`Hover Animation`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `OK` | 23/03/20 | - | -
 [`Icons`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `?` | ? | - | -
+[`Image Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Control-Component) | `OK` | 08/04/20 | - | -
 [`Image Position`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `OK` | 23/03/20 | - | -
 [`Image Settings`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Settings-Component) | `OK` | 07/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/31) | Uses Block Border, Alignment Control, Mini Size Control, Popover Control, ColorControl and Box Shadow 
 [`Link Options`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | Uses Checkbox
