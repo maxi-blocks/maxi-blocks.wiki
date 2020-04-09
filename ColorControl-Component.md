@@ -67,7 +67,7 @@ colorIcon | `svg` | `iconsSettings.colorWheel` | N | Change the icon on color po
 disableGradient | `boolean` | `false` | Display/hive gradient
 gradient | `string` | `none` | Y | Block property saved value (linear-gradient)
 onGradientChange | `function` | `undefined` | Y | Retrieve input value to be saved
-gradientIcon | `svg` | `---` | Y | Change the icon on gradient popover button
+gradientIcon | `svg` | `iconsSettings.gradient` | Y | Change the icon on gradient popover button
 disableGradientAboveBackground | `boolean` | `false` | Display/hive gradientAboveBackground
 gradientAboveBackground | `boolean` | `false` | Y | Block property saved value
 onGradientAboveBackgroundChange | `function` | `none` | Y | Retrieve input value to be saved
