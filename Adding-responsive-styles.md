@@ -31,33 +31,59 @@ save.js =>
 For allowing a new block to content a `uniqueID` attribute is necessary to add it on {Source 2}.
 
 ## Adding a new responsive CSS property on a block/component
-For a new responsive CSS property, first should be registered as a new meta on {Source 1}. Secondly, the block/component should retrieve and save the meta with the next structure stringified object:
+The block/component should retrieve and save the meta with the next structure stringified object:
 ```jsx
 {
-  "label": "example",
-  "desktop": {
-    "valueTop": 0,
-    "valueRight": 0,
-    "valueBottom": 0,
-    "valueLeft": 0,
-  },
-  "tablet": {
-    "valueTop": 0,
-    "valueRight": 0,
-    "valueBottom": 0,
-    "valueLeft": 0,
-  },
-  "mobile": {
-    "valueTop": 0,
-    "valueRight": 0,
-    "valueBottom": 0,
-    "valueLeft": 0,
-  }
+    "label": "example",
+    "general": {
+        "someValue": "",
+    },
+    "desktop": {
+        "someValue": "",
+    },
+      "tablet": {
+        "someValue": "",
+    },
+    "mobile": {
+        "someValue": "",
+    }
 }
 ```
-All properties are necessary on the object. Properties beginning with 'value' inside `desktop`, `tablet` and `mobile` will be displayed as CSS, so they should have the proper CSS name. Ex: 'valueTop' on padding execution would be 'padding-top'.
-This object will be used, as the uniqueID and the old value of the meta, as this example:
+The objects inside with names `general`, `desktop`, `tablet` and `mobile` will display the styles on each device. General will be add to desktop.
+In general, properties beginning with 'someValue' will be displayed as CSS, so they should have the proper CSS name. Ex: 'valueTop' on padding execution would be 'padding-top'. 
+If the element has different units for different values, should have the same name with 'Unit' at the end, and should be first on the object:
+```jsx
+{
+    'widthUnit': 'px',
+    'width': 0
+}
+```
+Find an example on: [ButtonStyles](https://github.com/yeahcan/gutenberg-extra/wiki/Button-Styles-Component#main-prop-buttonsettings)
+If the element has just one unit for all the values, should have a key with the value on the first depth:
+```jsx
+{
+    "label": "example",
+    "unit": "px",
+    "general": {
+        "someValue": "",
+    },
+    "desktop": {
+        "someValue": "",
+    },
+      "tablet": {
+        "someValue": "",
+    },
+    "mobile": {
+        "someValue": "",
+    }
+}
+```
+Find an example on: [Dimension Control](https://github.com/yeahcan/gutenberg-extra/wiki/Dimensions-Control-Component#main-prop-value)
 
+Sometimes the object can be create artificially. Find an example on: [ButtonStyles](https://github.com/yeahcan/gutenberg-extra/blob/42ebb6a31569b70d799e40ab9af0118613f6b57b/src/components/button-styles/index.js#L103)
+
+This object will be used by `ResponsiveStylesResolver`, as `uniqueID` (and some times target prop) and old meta, to retrieve an update meta and be sended to save to the registred post-meta {source 1}.
+This is an example:
 ```jsx
 {...}
 /**
@@ -95,9 +121,12 @@ const saveAndSend = () => {
 	});
 	new BackEndResponsiveStyles(getMeta());
 }
-
-saveAndSend();
 ```
 
 # Examples and reference
-Recommend checking the sources and `Dimension Control` component source
+Find some examples and references on next components:
+1. [BackgroundControl](https://github.com/yeahcan/gutenberg-extra/wiki/Background-Control-Component)
+2. [BoxShadow](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Component)
+3. [ButtonStyle](https://github.com/yeahcan/gutenberg-extra/wiki/Button-Styles-Component)
+4. [ImageSettings](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Settings-Component)
+5. [Typography](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-component)
