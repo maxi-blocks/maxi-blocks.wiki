@@ -117,11 +117,10 @@ All properties are necessary on the object.
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 `fontOptions` | `string` | `none` | Y | Stringified object that contains all the information for the attribute
+`defaultColor` | `string` | `'#9b9b9b'` | Default color in case font color is reset
 `onChange` | `function` | `none` | Y | Function that returns the new stringified input value
-`target` | `string` | `''` | N | Class name of the object inside the block that component options should affect
 `className` | `string` | `gx-popover-control` | N | Label and button wrapper class name
-`classNamePopover` | `string` | `'gx-popover gx-fontpopover'` | N | Popover class name
-`buttonText` | `string` | `'Typography'` | N | Button text (hidden)
+`target` | `string` | `''` | N | Class name of the object inside the block that component options should affect
 
 # Block properties or subelement block properties
 In case of wanting to use the component once or for the general block, use the default attributes showed on the example. For more than one use on the same block or for subelements, use a new attribute cloning the original one (important to change the `label` field).
