@@ -96,7 +96,7 @@ Value should content a class with next structure:
             "shadowSpread": "0"
         },
         "typography": {
-            "label": "Typography",
+            "label": "Button Text",
             "font": "Default",
             "options": {},
             "desktop": {
