@@ -52,6 +52,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
+`label` | `string` | `none` | Y | Defines the label for component
 `unit` | `string`| `none` | Y | Defines the unit to use
 `onChangeUnit` | `function` | `undefined` | Y | Retrieve input value to be saved
 `value` | `number`| `''` | Y | Defines the value of the size
