@@ -12,7 +12,8 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import BackgroundControl from '../components/background-control/';
+//import BackgroundControl from '../components/background-control/';
+import BackgroundControlTest from '../components/background-control/test';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
@@ -31,8 +32,6 @@ registerBlockType( 'gutenberg-extra/example-block', {
         return (
             <InspectorControls>
                 <BackgroundControl
-                    label={__('Some label', 'gutenberg-extra')}
-                    className="some-class"
                     backgroundOptions={props.attributes.backgroundControlExample}
                     onChange={value => props.setAttributes({ props.attributes.backgroundControlExample: value })}
                     target="some-target"
@@ -89,7 +88,6 @@ Value should content a class with next structure:
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-label | `string` | `Background` | N | Retrieve a label for the component
 className | `string` | `gx-background-control` | N | Retrieve a class for the component
 backgroundOptions | `string` | `none` | Y | Block property with stringified object saved value
 onChange | `function` | `undefined` | Y | Retrieve input value to be saved
