@@ -43,7 +43,8 @@ registerBlockType( 'gutenberg-extra/example-block', {
                             uudid: 'some-uudid',
                             content: (
                                 <h1>Here the content</h1>
-                            )
+                            ),
+                            icon: some-svg
                         }
                     ]}
             </InspectorControls>
@@ -62,7 +63,7 @@ className | `string` | `gx-style-tab-setting gx-accordion` | N | Retrieve a clas
 allowMultipleExpanded | `boolean` | `true` | N | Allow more than one accordion to be open at the same time
 allowZeroExpanded | `boolean` | `true` | N | Allow to have no accordion open
 preExpanded | `array` | `none` | N | Allows an array that contains one or more 'uudid' of items to make them be open directly
-items | `array` | `none` | Y | Contains an object for each accordion. This object has the next attributes: label, className, uudid and content.
+items | `array` | `none` | Y | Contains an object for each accordion. This object has the next attributes: label, className, uudid, icon and content.
 
 ## Some considerations
 1. This component is based on [react-accesible-accordion](https://github.com/springload/react-accessible-accordion)
