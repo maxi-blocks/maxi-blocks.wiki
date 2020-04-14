@@ -57,3 +57,4 @@ Name | Type | Default | Required | Description
 `onChangeUnit` | `function` | `undefined` | Y | Retrieve input value to be saved
 `value` | `number`| `''` | Y | Defines the value of the size
 `onChangeValue` | `function` | `undefined` | Y | Retrieve input value to be saved
+`minMaxSettings` | `object` | `{'px': {min: 0,max: 999},'em': {min: 0,max: 999},'vw': {min: 0,max: 999},'%': {min: 0,max: 999}}` | N | Sets the range min and max values for every measure value
