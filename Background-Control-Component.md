@@ -81,7 +81,6 @@ Value should content a class with next structure:
         "gradient": "",
         "gradientAboveBackground": false
     },
-    "blendMode": "normal"
 }
 ```
 
