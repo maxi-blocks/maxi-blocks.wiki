@@ -49,7 +49,6 @@ registerBlockType( 'gutenberg-extra/example-block', {
 {
     "label": "Box Shadow",
     "shadowColor": "",
-    "shadowGradient": "",
     "shadowHorizontal": "0",
     "shadowVertical": "0",
     "shadowBlur": "0",
