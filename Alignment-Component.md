@@ -24,7 +24,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
     attributes: {
         alignmentExample: {
             type: 'string',
-            default: 'alignLeft'
+            default: 'left'
         }
     },
     edit: (props) => {
@@ -47,7 +47,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
 
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-`value` | `string` | `none` | Y | Block property with saved value
+`value` | `string` | `none` | Y | Block property with saved value. Values are: left, center, right and justify
 `onChange` | `function` | `none` | Y | A function that receives the value of the input on headers level
 `disableLeft` | `boolean` | `false` | N | Disables left button
 `disableCenter` | `boolean` | `false` | N | Disables center button
