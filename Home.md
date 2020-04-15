@@ -12,7 +12,7 @@ Component | Status | Last update | Issues/Project | Comments
 [`Background Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Background-Control-Component) | `Prototype` | 14/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/2) | Uses Popover, ColorControl, ImageControl and MiniSizeControl
 [`Block Border`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component) | `OK` | 07/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/10) | Uses Dimension Control component
 [`Block Style`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Style-Component) | `OK` | 23/03/20 | - | -
-[`Box Shadow`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Component) | `OK` | 07/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/7) | -
+[`Box Shadow`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Component) | `OK` | 15/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/7) | -
 [`Button Styles`](https://github.com/yeahcan/gutenberg-extra/wiki/Button-Styles-Component) | `Beta` | 09/4/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/4) | Uses AlignmentControl, SizeControl, ColorControl, PopoverControl, BoxShadow, Typography, BlockBorder, DimensionControl and LinkedButton
 [`Checkbox`](https://github.com/yeahcan/gutenberg-extra/wiki/Checkbox-Component) | `OK` | 18/03/20 | - | -
 [`ColorControl`](https://github.com/yeahcan/gutenberg-extra/wiki/ColorControl-Component) | `Beta` | 14/04/20 | - | Uses Checkbox
