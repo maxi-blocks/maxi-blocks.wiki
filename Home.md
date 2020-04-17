@@ -26,6 +26,7 @@ Component | Status | Last update | Issues/Project | Comments
 [`Hover Animation`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `OK` | 23/03/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/8) | -
 [`Icons`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `?` | ? | - | -
 [`Image Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Control-Component) | `OK` | 08/04/20 | - | -
+[`Image Crop`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Crop-Component) | `OK` | 17/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/5) | -
 [`Image Position`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `OK` | 23/03/20 | - | -
 [`Image Settings`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Settings-Component) | `OK` | 09/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/6)| Uses Block Border, Alignment Control, Mini Size Control, Popover Control, ColorControl and Box Shadow 
 [`Link Options`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Component) | `OK` | 18/03/20 | - | Uses Checkbox
