@@ -50,6 +50,7 @@ Here's an example of typography popover component.
 
 ## Checkboxes
 If you want to use Gutenberg Extra styled Checkboxes you can assign this class `gutenberg-extra-checkbox-input`
+
 ![image](https://user-images.githubusercontent.com/34035420/79864477-98f4fe00-83ea-11ea-9bdd-02d793cc621e.png)
 
 ## Inputs
