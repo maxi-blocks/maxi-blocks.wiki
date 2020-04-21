@@ -24,7 +24,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
     edit: (props) => {
         return (
             <InspectorControls>
-                AccordionControl
+                <AccordionControl
                     allowMultipleExpanded={false}
                     allowZeroExpanded={true}
                     preExpanded={['some-uudid']}
@@ -47,6 +47,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
                             icon: some-svg
                         }
                     ]}
+                />
             </InspectorControls>
         )
     }
