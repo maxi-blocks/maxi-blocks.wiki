@@ -1,8 +1,8 @@
-# Font Level
+# Font Level control
 Include a selector with headers options on Inspector Control for the Block.
 
 ## Files path
-`'/src/components/font-level'`
+`'/src/components/font-level-control'`
 
 ## Usage
 Renders a selector with headers options on Inspector Control:
@@ -13,7 +13,7 @@ const {
 const { registerBlockType } = wp.blocks;
 
 #Component
-import { FontLevel } from '../components/font-level/index';
+import FontLevelControl from '../components/font-level-control';
 
 registerBlockType( 'gutenberg-extra/example-block', {
 	title: __('Example block', 'gutenberg-extra'),
@@ -34,14 +34,10 @@ registerBlockType( 'gutenberg-extra/example-block', {
 	            <FontLevel
                     label={__('Title level', 'gutenberg-extra')}
                     className="some-class"
-                    options={
-                        [
-                            { label: 'Option 1', value: 'option1' },
-                            { label: 'Option 2', value: 'option2' },
-                        ]
-                    }
+                    disableP
                     value={props.attributes.titleLevel}
                     onChange={value => props.setAttributes({ props.attributes.titleLevel: value })}
+                    fontOptions={props.attributes.someFontOptions}
 	            />
 	        </InspectorControls>
 	    )
@@ -57,6 +53,7 @@ Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 `label` | `string`| `''` | Y | Modifies the main label of the element
 `className` | `string` | `gx-title-level` | N | Selector input class name
-`options` | `array` | `[{ label: 'H1', value: 'h1' },{ label: 'H2', value: 'h2' },{ label: 'H3', value: 'h3' },{ label: 'H4', value: 'h4' },{ label: 'H5', value: 'h5' },{ label: 'H6', value: 'h6' },]` | N | Selector that, by default, returns a value such as: `H1`, `H2`, `H3`, `H4`, `H5`and `H6`
 `value` | `string` | `''` | Y | Block property with saved value
 `onChange` | `function`| `''` | Y | A function that receives the value of the input on headers level
+`disableP, disableH1...` | `boolean` | `false` | N | Disable some font level from the options
+`fontOptions` | `string` | `none` | N | In case the object targeted is under the scope of TypographyControl, this option make them compatible and to don't lose the changes done
