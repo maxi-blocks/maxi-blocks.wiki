@@ -65,6 +65,7 @@ allowMultipleExpanded | `boolean` | `true` | N | Allow more than one accordion t
 allowZeroExpanded | `boolean` | `true` | N | Allow to have no accordion open
 preExpanded | `array` | `none` | N | Allows an array that contains one or more 'uudid' of items to make them be open directly
 items | `array` | `none` | Y | Contains an object for each accordion. This object has the next attributes: label, className, uudid, icon and content.
+isPrimary/isSecondary | `boolean` | `false` | N | Retrieve a new class for different levels of deep on the accordion. Classes are 'is-primary' and 'is-secondary' respectivily.
 
 ## Some considerations
 1. This component is based on [react-accesible-accordion](https://github.com/springload/react-accessible-accordion)
