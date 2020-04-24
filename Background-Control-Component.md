@@ -12,8 +12,7 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-//import BackgroundControl from '../components/background-control/';
-import BackgroundControlTest from '../components/background-control/test';
+import BackgroundControl from '../components/background-control/';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
@@ -51,36 +50,38 @@ Value should content a class with next structure:
 {
     "label": "Background",
     "backgroundOptions": [
-        {
-            "imageOptions": {
-                "mediaID": "",
-                "mediaURL": ""
-            },
-            "sizeOptions": {
-                "size": "auto",
-                "widthUnit": "%",
-                "width": 100,
-                "heightUnit": "%",
-                "height": 100
-            },
-            "repeat": "repeat",
-            "positionOptions": {
-                "position": "center center",
-                "widthUnit": "%",
-                "width": 0,
-                "heightUnit": "%",
-                "height": 0
-            },
-            "origin": "padding-box",
-            "clip": "border-box",
-            "attachment": "scroll"
-        }
+      {
+        "imageOptions": {
+          "mediaID": "",
+          "mediaURL": ""
+        },
+        "sizeSettings": {
+          "size": "cover",
+          "widthUnit": "%",
+          "width": 100,
+          "heightUnit": "%",
+          "height": 100
+        },
+        "repeat": "no-repeat",
+        "positionOptions": {
+          "position": "center center",
+          "widthUnit": "%",
+          "width": 0,
+          "heightUnit": "%",
+          "height": 0
+        },
+        "origin": "padding-box",
+        "clip": "border-box",
+        "attachment": "scroll"
+      }
     ],
     "colorOptions": {
-        "color": "",
-        "gradient": "",
-        "gradientAboveBackground": false
-    },
+      "color": "",
+      "defultColor": "",
+      "gradient": "",
+      "defaultGradient": "",
+      "gradientAboveBackground": false
+    }
 }
 ```
 
