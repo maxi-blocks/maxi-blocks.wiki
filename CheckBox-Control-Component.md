@@ -1,8 +1,8 @@
-# Checkbox
+# CheckBox Control
 Include custom checkbox on Inspector Control for the Block.
 
 ## Files path
-`'/src/components/checkbox'`
+`'/src/components/checkbox-control'`
 
 ## Usage
 Renders different options for linking on Inspector Control:
@@ -12,7 +12,7 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import { checkbox } from '../components/checkbox/index';
+import CheckBoxControl from '../components/checkbox-control';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
@@ -30,7 +30,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
     edit: (props) => {
         return [
                 <InspectorControls>
-                    <Checkbox
+                    <CheckBoxControl
                         label={__('Some label', 'gutenberg-extra')}
                         id='some-id'
                         checked={props.attributes.someAttribute}
