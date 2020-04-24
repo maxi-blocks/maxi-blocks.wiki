@@ -12,7 +12,7 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import { BlockBorder } from '../components/block-border/index';
+import BlockBorder from '../components/block-border/index';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
