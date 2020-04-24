@@ -7,7 +7,7 @@ The list of topics is on the right ----->
 ---------------------------------------------------
 Component | Status | Last update | Issues/Project | Comments
 --- | --- | --- | --- | ---
-[`Accordion Control`](https://github.com/yeahcan/gutenberg-extra/wiki/AccordionControl-Component) | `Beta` | 14/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/14) | -
+[`AccordionControl`](https://github.com/yeahcan/gutenberg-extra/wiki/AccordionControl-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/14) | -
 [`Alignment`](https://github.com/yeahcan/gutenberg-extra/wiki/Alignment-Component) | `OK` | 06/04/20 | - | -
 [`Background Control`](https://github.com/yeahcan/gutenberg-extra/wiki/Background-Control-Component) | `Prototype` | 14/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/2) | Uses Popover, ColorControl, ImageControl and MiniSizeControl
 [`Block Border`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Border-Component) | `OK` | 07/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/10) | Uses Dimension Control component
