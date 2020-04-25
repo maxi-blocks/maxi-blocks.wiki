@@ -12,7 +12,7 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import { SizeControl } from '../components/size-control/index';
+import FullSizeControl from '../components/full-size-control';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
