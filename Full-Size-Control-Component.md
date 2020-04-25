@@ -12,7 +12,7 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import FullSizeControl from '../components/full-size-control';
+import FullSizeControl } from '../components/size-control/index';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
@@ -30,7 +30,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
     edit: (props) => {
         return (
             <InspectorControls>
-                <SizeControl 
+                <FullSizeControl 
                     sizeSettings={props.attributes.size}
                     onChange={value => props.setAttributes({ props.attributes.size: value })}
                 />
