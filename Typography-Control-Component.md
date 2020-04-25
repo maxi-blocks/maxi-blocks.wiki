@@ -1,9 +1,8 @@
-# Typography
+# Typography Control
 Include a popover with font style options on Inspector Control for the Block. 
-This component creates its own `<style>` element on the HTML skeleton, so its styles doesn't need to be attached on the block.
 
 ## Files path
-`'/src/components/typography/'`
+`'/src/components/typography-control/'`
 
 ## Usage
 Renders font options on Inspector Control:
@@ -12,11 +11,8 @@ const { __ } = wp.i18n;
 const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
-#Attributes
-import { typographyAttributes } from '../components/typography/index';
-
 #Component
-import Typography from '../components/typography/index';
+import TypographyControl from '../components/typography-control';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
@@ -26,7 +22,10 @@ registerBlockType( 'gutenberg-extra/example-block', {
         align: true,
     },
     attributes: {
-        ...typographyAttributes
+        fontOptions: {
+            type: 'string',
+            default: JSON.stringify(/* See main prop: fontOptions */)
+        }
     },
     edit: (props) => {
         return (
@@ -36,8 +35,6 @@ registerBlockType( 'gutenberg-extra/example-block', {
                     onChange={value => setAttributes({props.attributes.fontOptions: value})}
                     target="some-element"
                     className="some-class"
-                    classNamePopover="some-class"
-                    buttonText="Some Text"
                 />
             </InspectorControls>
         )
@@ -50,7 +47,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
 
 ## Main prop: fontOptions
 Value should content a class with next structure:
-```jsx
+````
 {
     "label": "Typography",
     "font": "Roboto",
@@ -67,9 +64,11 @@ Value should content a class with next structure:
         "700italic": "http://fonts.gstatic.com/s/roboto/v20/KFOjCnqEu92Fr1Mu51TzBhc9AMX6lJBP.ttf",
         "900": "http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmYUtvAx05IsDqlA.ttf",
         "900italic": "http://fonts.gstatic.com/s/roboto/v20/KFOjCnqEu92Fr1Mu51TLBBc9AMX6lJBP.ttf"
-      },
+    },
     "general": {
-        "color": "#9b9b9b"
+        "color": "#9b9b9b",
+        "text-shadow": "none",
+        "text-align": "left"
     },
     "desktop": {
         "font-sizeUnit": "px",
@@ -97,7 +96,7 @@ Value should content a class with next structure:
     },
     "mobile": {
         "font-sizeUnit": "px",
-        "font-size": 26,
+        "font-size": 16,
         "line-heightUnit": "px",
         "line-height": 26,
         "letter-spacingUnit": "px",
@@ -108,9 +107,7 @@ Value should content a class with next structure:
         "text-decoration": "none"
     }
 }
-```
-
-All properties are necessary on the object.
+````
 
 ## Props
 
@@ -122,5 +119,5 @@ Name | Type | Default | Required | Description
 `className` | `string` | `gx-popover-control` | N | Label and button wrapper class name
 `target` | `string` | `''` | N | Class name of the object inside the block that component options should affect
 
-# Block properties or subelement block properties
-In case of wanting to use the component once or for the general block, use the default attributes showed on the example. For more than one use on the same block or for subelements, use a new attribute cloning the original one (important to change the `label` field).
+## Some considerations
+1. This component retrieve automatically its style on a <style> element.
