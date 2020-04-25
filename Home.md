@@ -33,14 +33,14 @@ Component | Status | Last update | Issues/Project | Comments
 [`PopoverControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Popover-Control-Component) | `OK` | 24/04/20 | - | -
 [`TypographyControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/1) | Uses FontFamilySelector, TextShadowControl and PopoverControl
 
-/********/
+-----------------------
 Other components without documentation:
 1. TextShadowControl
 2. DeviceSelectorControl
 3. NormalHoverControl
 In case of documentation need, ask by issue.
 
-/********/
+-----------------------
 Deprecated
 [`Font Popover`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Popover-Component) | `Deprecated` | 12/03/20 | - | Use Typography component instead
 [`Gradient Picker`](https://github.com/yeahcan/gutenberg-extra/wiki/Gradient-Picker-Popover-Component) | `Deprecated` | ? | - | Use ColorControl instead
