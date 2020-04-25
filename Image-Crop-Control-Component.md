@@ -1,8 +1,8 @@
-# Image Crop
+# Image Crop Control
 Include an image crop panel on components inside Inspector Control for the Block.
 
 ## Files path
-`'/src/components/image-crop'`
+`'/src/components/image-crop-control'`
 
 ## Usage
 Renders image crop options on Inspector Control:
@@ -12,7 +12,7 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import { ImageCrop } from '../components/image-crop';
+import ImageCropControl from '../components/image-crop-control';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
@@ -27,7 +27,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
         },
         cropOptions: {
             type: 'string',
-            default: '{"image":{"source_url":"","width":"","height":""},"crop":{"unit":"","x":"","y":"","width":"","height":"","scale":""}}'
+            default: JSON.stringify(/* See main props: cropOptions */)
         }
     },
     edit: (props) => {
