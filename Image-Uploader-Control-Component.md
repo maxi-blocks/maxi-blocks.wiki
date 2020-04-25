@@ -56,7 +56,7 @@ Name | Type | Default | Required | Description
 `onOpen` | `function` | `undefined` | Y | Retrieve an action on opening the modal for uploading an image
 `onClose` | `function` | `undefined` | Y | Retrieve and action on closing the modal for uploading an image
 `placeholder` | `string` | `'Set image'` | N | Placeholder text to show on the component
-`extendSelector` | `object` | `none` | N | 
+`extendSelector` | `object` | `none` | N | Extends content on uploader
 
 
 ... needs to be finish
