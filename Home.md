@@ -5,6 +5,8 @@ Welcome to the gutenberg-extra wiki for developers!
 The list of topics is on the right ----->
 
 ---------------------------------------------------
+Active Components
+
 Component | Status | Last update | Issues/Project | Comments
 --- | --- | --- | --- | ---
 [`AccordionControl`](https://github.com/yeahcan/gutenberg-extra/wiki/AccordionControl-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/14) | -
@@ -34,14 +36,28 @@ Component | Status | Last update | Issues/Project | Comments
 [`TypographyControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/1) | Uses FontFamilySelector, TextShadowControl and PopoverControl
 
 -----------------------
-Other components without documentation:
+Non-documented Components
+
 1. TextShadowControl
 2. DeviceSelectorControl
 3. NormalHoverControl
+
 In case of documentation need, ask by issue.
 
 -----------------------
-Deprecated
+Re-exporting Files
+
+Refer importing from:
+- Components: `./src/components.js` (*)
+- Icons: `./src/icons.js`
+
+(*) Importing on components using this re-exporting file will end on error. On components import from it's native folder.
+
+-----------------------
+Deprecated Components
+
+Component | Status | Last update | Issues/Project | Comments
+--- | --- | --- | --- | ---
 [`Font Popover`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Popover-Component) | `Deprecated` | 12/03/20 | - | Use Typography component instead
 [`Gradient Picker`](https://github.com/yeahcan/gutenberg-extra/wiki/Gradient-Picker-Popover-Component) | `Deprecated` | ? | - | Use ColorControl instead
 [`Icons`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `?` | ? | - | -
