@@ -28,7 +28,10 @@ registerBlockType( 'gutenberg-extra/example-block', {
         align: true,
     },
     attributes: {
-        ...imageSettingsAttributes,
+        imageSettings: {
+            type: 'string',
+            default: JSON.strngify(/* See main props: imageSettings */)
+        }
         mediaID: {
             type: 'number',
         }
@@ -65,16 +68,16 @@ registerBlockType( 'gutenberg-extra/example-block', {
 
 ## Main prop: imageSettings
 Value should content a class with next structure:
-```
+````
 {
     "label": "Image Settings",
     "size": "",
     "imageSize": {
         "options": {},
         "widthUnit": "%",
-        "width": "",
+        "width": 0,
         "heightUnit": "%",
-        "height": ""
+        "height": 0
     },
     "alt": "",
     "alignment": "",
@@ -96,7 +99,7 @@ Value should content a class with next structure:
             "700italic": "http://fonts.gstatic.com/s/roboto/v20/KFOjCnqEu92Fr1Mu51TzBhc9AMX6lJBP.ttf",
             "900": "http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmYUtvAx05IsDqlA.ttf",
             "900italic": "http://fonts.gstatic.com/s/roboto/v20/KFOjCnqEu92Fr1Mu51TLBBc9AMX6lJBP.ttf"
-          },
+        },
         "general": {
             "color": "#9b9b9b"
         },
@@ -139,31 +142,34 @@ Value should content a class with next structure:
     },
     "sizeSettings": {
         "maxWidthUnit": "%",
-        "maxWidth": "",
+        "maxWidth": 0,
         "widthUnit": "%",
-        "width": ""
+        "width": 0
     },
     "normal": {
-        "opacity": "",
+        "opacity": 100,
         "backgroundColor": "",
+        "defaultBackgroundColor": "",
         "backgroundGradient": "",
+        "defaultBackgroundGradient": "",
         "backgroundGradientAboveBackground": false,
         "boxShadow": {
             "label": "Box Shadow",
-            "shadowColor": "",
+            "shadowColor": "#ffffff",
+            "defaultShadowColor": "#ffffff",
             "shadowGradient": "",
-            "shadowHorizontal": "0",
-            "shadowVertical": "0",
-            "shadowBlur": "0",
-            "shadowSpread": "0"
+            "shadowHorizontal": 0,
+            "shadowVertical": 0,
+            "shadowBlur": 0,
+            "shadowSpread": 0
         },
         "borderSettings": {
             "borderColor": "",
-            "borderType": "",
+            "borderType": "solid",
             "borderRadius": {
                 "label": "Border radius",
                 "unit": "px",
-                "max": "1000",
+                "max": 1000,
                 "desktop": {
                     "border-top-left-radius": 0,
                     "border-top-right-radius": 0,
@@ -189,7 +195,7 @@ Value should content a class with next structure:
             "borderWidth": {
                 "label": "Border width",
                 "unit": "px",
-                "max": "1000",
+                "max": 1000,
                 "desktop": {
                     "border-top-width": 0,
                     "border-right-width": 0,
@@ -215,52 +221,33 @@ Value should content a class with next structure:
         }
     },
     "hover": {
-        "opacity": "",
+        "opacity": 100,
         "backgroundColor": "",
+        "defaultBackgroundColor": "",
         "backgroundGradient": "",
+        "defaultBackgroundGradient": "",
         "backgroundGradientAboveBackground": false,
         "boxShadow": {
             "label": "Box Shadow",
-            "shadowColor": "",
+            "shadowColor": "#ffffff",
+            "defaultShadowColor": "#ffffff",
             "shadowGradient": "",
-            "shadowHorizontal": "0",
-            "shadowVertical": "0",
-            "shadowBlur": "0",
-            "shadowSpread": "0"
+            "shadowHorizontal": 0,
+            "shadowVertical": 0,
+            "shadowBlur": 0,
+            "shadowSpread": 0
         },
         "borderSettings": {
-            "borderColor": "",
-            "borderType": "",
-            "borderRadius": {
-                "label": "Border radius",
-                "unit": "px",
-                "max": "1000",
-                "desktop": {
-                    "border-top-left-radius": 0,
-                    "border-top-right-radius": 0,
-                    "border-bottom-right-radius": 0,
-                    "border-bottom-left-radius": 0,
-                    "sync": true
-                },
-                "tablet": {
-                    "border-top-left-radius": 0,
-                    "border-top-right-radius": 0,
-                    "border-bottom-right-radius": 0,
-                    "border-bottom-left-radius": 0,
-                    "sync": true
-                },
-                "mobile": {
-                    "border-top-left-radius": 0,
-                    "border-top-right-radius": 0,
-                    "border-bottom-right-radius": 0,
-                    "border-bottom-left-radius": 0,
-                    "sync": true
-                }
+            "label": "Border",
+            "defaultBorderColor": "#ffffff",
+            "general": {
+                "border-color": "#ffffff",
+                "border-style": "solid"
             },
             "borderWidth": {
                 "label": "Border width",
                 "unit": "px",
-                "max": "1000",
+                "max": 1000,
                 "desktop": {
                     "border-top-width": 0,
                     "border-right-width": 0,
@@ -280,13 +267,39 @@ Value should content a class with next structure:
                     "border-right-width": 0,
                     "border-bottom-width": 0,
                     "border-left-width": 0,
+                    "sync": true
+                }
+            },
+            "borderRadius": {
+                "label": "Border radius",
+                "unit": "px",
+                "max": 1000,
+                "desktop": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                },
+                "tablet": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
+                    "sync": true
+                },
+                "mobile": {
+                    "border-top-left-radius": 0,
+                    "border-top-right-radius": 0,
+                    "border-bottom-right-radius": 0,
+                    "border-bottom-left-radius": 0,
                     "sync": true
                 }
             }
         }
     }
 }
-```
+````
 
 ## Props
 Name | Type | Default | Required | Description
