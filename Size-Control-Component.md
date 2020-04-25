@@ -1,8 +1,8 @@
-# Mini Size
-Include options for one concrete size on Inspector Control for the Block.
+# Size Control
+Include options for size on Inspector Control for the Block.
 
 ## Files path
-`'/src/components/mini-size-control'`
+`'/src/components/size-control'`
 
 ## Usage
 Renders options for one concrete size on Inspector Control:
@@ -12,7 +12,7 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import { MiniSizeControl } from '../components/mini-size-control/';
+import SizeControl from '../components/size-control/';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
@@ -33,7 +33,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
     edit: (props) => {
         return (
             <InspectorControls>
-                <MiniSizeControl 
+                <SizeControl 
                     label={__("Example", 'gutenberg-extra')}
                     unit={props.attributes.sizeExampleUnit}
                     onChangeUnit={value => props.setAttributes({props.attributes.sizeExampleUnit: value})}
