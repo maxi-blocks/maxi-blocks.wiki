@@ -1,4 +1,4 @@
-# Alignment
+# Alignment Control
 Include alignment options on Inspector Control for the Block.
 
 ## Files path
@@ -12,7 +12,7 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import { AlignmentControl } from '../components/alignment-control';
+import AlignmentControl from '../components/alignment-control';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
