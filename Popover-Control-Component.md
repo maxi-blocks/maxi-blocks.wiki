@@ -1,8 +1,8 @@
-# Popover
+# Popover Control
 Include popover control on Inspector Control for the Block.
 
 ## Files path
-`'/src/components/popover'`
+`'/src/components/popover-control'`
 
 ## Usage
 Renders popover control on Inspector Control:
@@ -12,7 +12,7 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import { PopoverControl } from '../components/popover/';
+import PopoverControl from '../components/popover-control/';
 
 registerBlockType( 'gutenberg-extra/example-block', {
     title: __('Example block', 'gutenberg-extra'),
