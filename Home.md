@@ -1,6 +1,7 @@
 Welcome to the Maxi Blocks wiki for developers!
 
 [All PSD for development](https://drive.google.com/drive/u/2/folders/1MRfGqsLtkflmnSttY4eFmfmq6D_ty2aS) => Last update: 25/05/2020
+[Decomposed sidebar on components](https://drive.google.com/open?id=1MZ5tWBfno9_Xn0DqPEu5a6ApWj3kgUAh)
 
 The list of topics is on the right ----->
 
