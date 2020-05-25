@@ -1,3 +1,5 @@
+_**This document may contain old instructions**_
+
 # Default CSS Classes
 
 Here's a simple guide on what the new Gutenberg Extra classes do and how to use them.
