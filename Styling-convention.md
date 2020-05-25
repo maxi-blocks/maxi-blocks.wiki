@@ -1,4 +1,3 @@
-# Styling convention
 This document pretends to group all the conventions to follow in Maxi Blocks developing.
 
 ## BEM methodology
