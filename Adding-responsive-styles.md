@@ -1,3 +1,5 @@
+**_This document may show old and non updated information_**
+
 # General
 The way Gutenberg Extra retrieves the responsive style in both backend and frontend can be described in a simple definition: saves an object on a specific metafield of the post with the information, and then is retrieved by PHP as a `<style>` on the HTML.
 
