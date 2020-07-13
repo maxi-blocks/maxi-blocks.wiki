@@ -1,13 +1,18 @@
-Welcome to the Maxi Blocks wiki for developers!
+## Welcome to the Maxi Blocks wiki for developers!
 
-[All PSD for development](https://drive.google.com/drive/u/2/folders/1MRfGqsLtkflmnSttY4eFmfmq6D_ty2aS) => Last update: 25/05/2020
-
-[Decomposed sidebar on components](https://drive.google.com/open?id=1MZ5tWBfno9_Xn0DqPEu5a6ApWj3kgUAh)
-
-The list of topics is on the right ----->
+- [All PSD for development](https://drive.google.com/drive/u/2/folders/1MRfGqsLtkflmnSttY4eFmfmq6D_ty2aS)
+- [Decomposed sidebar on components](https://drive.google.com/open?id=1MZ5tWBfno9_Xn0DqPEu5a6ApWj3kgUAh)
 
 ---------------------------------------------------
-Active Components
+### Documentation
+
+- [Styling convention](https://github.com/yeahcan/maxi-blocks/wiki/Styling-convention)
+- [Global Styles](https://github.com/yeahcan/maxi-blocks/wiki/Global-Styles)
+- [Blocks and MaxiBlocks Component](https://github.com/yeahcan/maxi-blocks/wiki/Blocks-and-MaxiBlock-component)
+- [Responsive and Breakpoints](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints)
+
+---------------------------------------------------
+### Active Components
 
 Component | Status | Last update | Issues/Project | Comments
 --- | --- | --- | --- | ---
