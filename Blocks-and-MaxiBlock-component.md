@@ -22,3 +22,14 @@ On `./src/extensions/attributes/index.js` we found the common attributes for eve
 4. For generating this new meta object, is used different methods. The most important one for creating blocks is the getter `getObject` that expects an object with targets as keys and settings for styling as values. This object are used as argument for the class 'ResponsiveStylesResolver' that returns a updated meta object with old and new properties, and will be used as an argument for saving and displaying on the method `saveAndDisplayMeta`.
 5. `saveMetaForPublished` saves the definitive styles when the post is published or updated, and doesn't overtakes the ones for previewing.
 6. Last, `removeStyle` method removes the from meta object for styling the elements unmounted.
+
+## Structuring
+Blocks are normally divided into this files:
+- {blockName}.js: contains the 
+- attributes.js: contains all the attributes of the block; some times loads some specific attributes from data.js
+- data.js (optional): contains the specific object attributes for the block.
+- edit.js: contains the editor part of the block and is where MaxiBlock component is used
+- inspector.js: contains the InspectorControl and all the sidebar settings options
+- save.js: contains the save part of the block
+- editor.scss (optional): contains the styles that affects only backend
+- style.scss (optional): contains the styles that affects both backend and frontend
