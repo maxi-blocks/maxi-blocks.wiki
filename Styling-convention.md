@@ -23,3 +23,15 @@ Depending the property, will be displayed different measures:
 - Border-radius: px, %
 - Width: px, %, vw
 - Padding / Margin: px, %, vw
+
+## Structuring
+Styles structure follow this rules:
+- editor.scss: this files just affect on backend
+- style.scss: this files affect both backend and frontend
+
+All common styles are set on './src/css' and follow this organization:
+- editor.scss: contains all 'imports', general settings, editor settings, etc... for just backend
+- inserter-card.scss: styles for BlockCard and BlockInserter
+- library-button-modal.scss: styles for library button
+- native-components.scss: styles that affect to Gutenberg native components inside MaxiBlocks components
+- style.scss: common styles that affect frontend
