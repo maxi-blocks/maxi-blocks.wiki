@@ -12,6 +12,20 @@
 - [Responsive and Breakpoints](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints)
 - [Styling API](https://github.com/yeahcan/maxi-blocks/wiki/Styling-API)
 - [Plugin structure](https://github.com/yeahcan/maxi-blocks/wiki/Plugin-structure)
+- [Creating a Block or a Component](https://github.com/yeahcan/maxi-blocks/wiki/Creating-a-Block-or-a-Component)
+
+---------------------------------------------------
+### Active Blocks
+
+Block | Status | Last update | Issues/Project | Comments
+--- | --- | --- | --- | ---
+[`Container Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/31) | -
+[`Row Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/23) | -
+[`Column Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/23) | -
+[`Divider Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/21) | -
+[`Button Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/20) | -
+[`Text Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/19) | -
+[`Image Maxi`]() | `OK` | 14/07/20 | [Project[(https://github.com/yeahcan/maxi-blocks/projects/18) | -
 
 ---------------------------------------------------
 ### Active Components
