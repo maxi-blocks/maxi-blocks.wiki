@@ -96,4 +96,43 @@ The file `./src/extensions/styles/defaults.js` contains all the default objects 
 ##### 1.3. Handlers
 Sometimes, as it happens with BackgroundControl, the object provided can't return the exact object as it has been presented on 1.1. In this case is necessary to use a handler to help ourselves to generate this specific object, and for that we use the helpers that can be find on `./src/extensions/styles/utils.js`.
 
-
+#### 2. Block object
+As is explained in the step 4 of [Life cycle on MaxiBlock Component of Block and MaxiBlock component article](https://github.com/yeahcan/maxi-blocks/wiki/Blocks-and-MaxiBlock-component#life-cycle-on-maxiblock-component), the block retrieves the object that will be used by `ResponsiveStylesResolver` using the getter `getObject`. 
+##### 2.1. Structure
+All this objects share same structure:
+````
+{
+    maxi-text-block: { (*1)
+        size: { (*2)
+            label: 'Name of the object',
+            unit: 'px',
+            general: {
+                'max-widthUnit': 'px',
+                'max-width': 0 
+            },
+            xl: {
+                'max-widthUnit': '',
+                'max-width': ''
+            },
+            l: {
+                'max-widthUnit': '',
+                'max-width': ''
+            },
+            m: {
+                'max-widthUnit': '',
+                'max-width': ''
+            },
+            s: {
+                'max-widthUnit': '',
+                'max-width': ''
+            },
+            xs: {
+                'max-widthUnit': '',
+                'max-width': ''
+            }
+        }
+    }
+}
+*1: key should be target to attempt. First part should be a class without the dot, and can be as long as need.
+*2: component object
+````
