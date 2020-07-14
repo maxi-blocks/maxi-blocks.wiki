@@ -25,7 +25,7 @@ Block | Status | Last update | Issues/Project | Comments
 [`Divider Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/21) | -
 [`Button Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/20) | -
 [`Text Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/19) | -
-[`Image Maxi`]() | `OK` | 14/07/20 | [Project[(https://github.com/yeahcan/maxi-blocks/projects/18) | -
+[`Image Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/18) | -
 
 ---------------------------------------------------
 ### Active Components
