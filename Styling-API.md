@@ -48,3 +48,52 @@ As commented on the point num. 3 of [Life cycle on MaxiBlock Component](https://
 
 ## Styles on frontend
 In case of frontend, the plugin uses a similar class than `BackEndResponsiveStyles` but in PHP language and with real '@media'. This class can be found `./src/includes/classes/class-responsive-frontend-block-styles.php` and is the responsable to generate a '<style>' element on the head when frontend and to load the fonts.
+
+## Other important objects
+When using the class `ResponsiveStylesResolver` for creating the meta object that is used after for creating stylings, is required an object with precise structure. At same time, this object also contains an object for every component used that needs to follow an specific structure. Let's show and analyse this two objects:
+#### 1. Component object
+Some components needs huge attributes for settings. For example, TypographyControl needs 15 attributes for each of the 6 responsive stages: this generate the necessity for 90 attributes. This insane quantity of attributes repeats on other components as BorderControl or FullSizeControl, and can finally result on blocks with hundred, if not thousands, of attributes. The way to solve this situation and to make a standard process that helps also with styling is to create objects that are stringified on saving and parsed when using them.
+##### 1.1. Structure
+All this objects share same structure:
+````
+{
+    label: 'Name of the object',
+    unit: 'px', (*1)
+    general: {
+        'max-widthUnit': 'px', (*2)
+        'max-width': 0 (*3)
+    },
+    xl: {
+        'max-widthUnit': '', (*4)
+        'max-width': ''
+    },
+    l: {
+        'max-widthUnit': '',
+        'max-width': ''
+    },
+    m: {
+        'max-widthUnit': '',
+        'max-width': ''
+    },
+    s: {
+        'max-widthUnit': '',
+        'max-width': ''
+    },
+    xs: {
+        'max-widthUnit': '',
+        'max-width': '' (*5)
+    }
+}
+*1: optional in case all the components shares just one point for unit. Is the case of BorderControl. (review issue #258)
+*2: in case of needing an option for the unit of some property, there are two conditions: first, in terms of order, unit should go before the value as in the example; second, unit should have same name than value's key with word 'Unit' following it (would look like `${propertyName}Unit`).
+*3: unless we use a [handler](#handlers), object properties should have the name we expect to show in CSS. Also, objects doesn't accept '-' as part of their keys, so sometimes we have to use "'" for naming.
+*4: normally, for responsive elements, is necessary to leave them empty. In case of setting a value, would be given to that element on that concrete responsive stage.
+*5: all responsive stage objects should contain all properties. If not, component may break.
+````
+Normally, all components that uses an object as attribute contains an 'object.json' file on its own folder. For more information about these objectes, please refer to real examples on the plugin.
+##### 1.2. Defaults
+The file `./src/extensions/styles/defaults.js` contains all the default objects for components. In case of need a different object with default properties, use `data.js` on the specific folder of the block as is recommended on [Blocks and MaxiBlock component - structuring section] (https://github.com/yeahcan/maxi-blocks/wiki/Blocks-and-MaxiBlock-component#structuring)
+##### 1.3. Handlers
+Sometimes, as it happens with BackgroundControl, the object provided can't return the exact object as it has been presented on 1.1. In this case is necessary to use a handler to help ourselves to generate this specific object, and for that we use the helpers that can be find on `./src/extensions/styles/utils.js`.
+
+
