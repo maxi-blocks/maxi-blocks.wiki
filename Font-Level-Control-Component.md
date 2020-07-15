@@ -1,5 +1,5 @@
 # Font Level control
-Include a selector with headers options on Inspector Control for the Block.
+Include a selector with paragraph and headers options on Inspector Control for the Block.
 
 ## Files path
 `'/src/components/font-level-control'`
@@ -15,13 +15,10 @@ const { registerBlockType } = wp.blocks;
 #Component
 import FontLevelControl from '../components/font-level-control';
 
-registerBlockType( 'gutenberg-extra/example-block', {
-	title: __('Example block', 'gutenberg-extra'),
+registerBlockType( 'maxi-blocks/example-block', {
+	title: __('Example block', 'maxi-blocks'),
 	icon: icon,
-	category: 'gutenberg-extra-blocks',
-	supports: { 
-        align: true,
-    },
+	category: 'maxi-blocks',
 	attributes: {
 	    titleLevel: {
             type: 'string',
@@ -32,12 +29,11 @@ registerBlockType( 'gutenberg-extra/example-block', {
 	    return (
 	        <InspectorControls>
 	            <FontLevel
-                    label={__('Title level', 'gutenberg-extra')}
-                    className="some-class"
-                    disableP
                     value={props.attributes.titleLevel}
                     onChange={value => props.setAttributes({ props.attributes.titleLevel: value })}
                     fontOptions={props.attributes.someFontOptions}
+                    fontOptionsHover={props.attributes.someFontOptionsHover}
+                    marginOptions={props.attributes.someMarginOptions}
 	            />
 	        </InspectorControls>
 	    )
@@ -51,9 +47,9 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-`label` | `string`| `''` | Y | Modifies the main label of the element
-`className` | `string` | `gx-title-level` | N | Selector input class name
-`value` | `string` | `''` | Y | Block property with saved value
-`onChange` | `function`| `''` | Y | A function that receives the value of the input on headers level
-`disableP, disableH1...` | `boolean` | `false` | N | Disable some font level from the options
-`fontOptions` | `string` | `none` | N | In case the object targeted is under the scope of TypographyControl, this option make them compatible and to don't lose the changes done
+className | `string` | `maxi-fontlevel-control` | N | Selector input class name
+value | `string` | `''` | Y | Block property with saved value
+onChange | `function`| `''` | Y | A function that receives the value of the input on headers level
+fontOptions | `string` | `none` | Y | In case the object targeted is under the scope of TypographyControl, this option make them compatible and to don't lose the changes done
+fontOptionsHover | `string` | `none` | N | In case the object targeted is under the scope of TypographyControl, this option make them compatible and to don't lose the changes done
+marginOptions | `string` | `none` | Y | As margin defaults changes with font level, is necessary to have this prop to adequate to the new font level
