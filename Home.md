@@ -52,8 +52,13 @@ Component | Status | Last update | Issues/Project | Comments
 [`ImageCropControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Crop-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/5) | -
 [`MarginPaddingControl`](https://github.com/yeahcan/maxi-blocks/wiki/MarginPaddingControl) | `Experimental` | 15/07/20 | - | -
 [`MediaUploaderControl`](https://github.com/yeahcan/maxi-blocks/wiki/MediaUploaderControl-Component) | `OK` | 15/07/20 | - | -
-[`SizeControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 24/04/20 | - | -
-[`PopoverControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Popover-Control-Component) | `OK` | 24/04/20 | - | -
+[`NumberControl`](https://github.com/yeahcan/maxi-blocks/wiki/NumberControl-Component) | `Experimental` | 15/07/20 | - | -
+[`OpacityControl`](https://github.com/yeahcan/maxi-blocks/wiki/OpacityControl-Component) | `Experimental` | 15/07/20 | - | -
+[`ResponsiveControl`](https://github.com/yeahcan/maxi-blocks/wiki/ResponsiveControl-Component) | `Experimental` | 15/07/20 | - | -
+[`ResponsiveSelector`](https://github.com/yeahcan/maxi-blocks/wiki/ResponsiveSelector-Component) | `Experimental` | 15/07/20 | - | -
+[`SettingTabsControl`](https://github.com/yeahcan/maxi-blocks/wiki/SettingTabsControl-Component) | `Experimental` | 15/07/20 | - | -
+[`SizeControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 15/07/20 | - | -
+[`TextShadowControl`](https://github.com/yeahcan/gutenberg-extra/wiki/TextShadowControl-Component) | `OK` | 15/07/20 | - | -
 [`TypographyControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/1) | -
 
 -----------------------
