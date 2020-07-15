@@ -1,4 +1,3 @@
-# DefaultStylesControl Component
 Include a serie of buttons for fast styling on Inspector Control for the Block.
 
 ## Files path
