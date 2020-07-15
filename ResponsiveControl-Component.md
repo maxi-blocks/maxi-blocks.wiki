@@ -17,7 +17,7 @@ registerBlockType( 'maxi-blocks/example-block', {
     title: __('Example block', 'maxi-blocks'),
     icon: icon,
     category: 'maxi-blocks',
-    // There are no attributes because breakpoints is a [common attribute](https://github.com/yeahcan/maxi-blocks/wiki/Blocks-and-MaxiBlock-component#common-attributes)
+    // There are no attributes because breakpoints is a common attribute
     edit: (props) => {
         return (
             <InspectorControls>
@@ -38,7 +38,7 @@ registerBlockType( 'maxi-blocks/example-block', {
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-breakpoints | `string` | `none` | Y | Block property with stringified object saved value
+breakpoints | `string` | `none` | Y | Block property with stringified object saved value. Breakpoints is a [common attribute](https://github.com/yeahcan/maxi-blocks/wiki/Blocks-and-MaxiBlock-component#common-attributes)
 className | `string` | `maxi-opacity-control` | N | Retrieve a class for the component
 onChange | `function` | `undefined` | Y | Retrieve input value to be saved
 breakpoint | `string` | `none` | Y | [Responsive stage](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints#devicetype)
