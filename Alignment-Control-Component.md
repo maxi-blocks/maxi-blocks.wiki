@@ -14,17 +14,36 @@ const { registerBlockType } = wp.blocks;
 #Component
 import AlignmentControl from '../components/alignment-control';
 
-registerBlockType( 'gutenberg-extra/example-block', {
-    title: __('Example block', 'gutenberg-extra'),
+registerBlockType( 'maxi-blocks/example-block', {
+    title: __('Example block', 'maxi-blocks'),
     icon: icon,
-    category: 'gutenberg-extra-blocks',
-    supports: { 
-        align: true,
-    },
+    category: 'maxi-blocks',
     attributes: {
         alignmentExample: {
             type: 'string',
-            default: 'left'
+            default: JSON.stringify(
+                {
+                    "label": "Alignment",
+                    "general": {
+                        "alignment": "left"
+                    },
+                    "xl": {
+                        "alignment": ""
+                    },
+                    "l": {
+                        "alignment": ""
+                    },
+                    "m": {
+                        "alignment": ""
+                    },
+                    "s": {
+                        "alignment": ""
+                    },
+                    "xs": {
+                        "alignment": ""
+                    }
+                }
+            )
         }
     },
     edit: (props) => {
@@ -33,6 +52,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
                 <AlignmentControl
                     value={prop.attributes.alignmentExample}
                     onChange={value => prop.setAttributes({alignmentExample: value})
+                    breakpoint={props.attributes.deviceType}
                 />
             </InspectorControls>
         )
@@ -47,9 +67,11 @@ registerBlockType( 'gutenberg-extra/example-block', {
 
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-`value` | `string` | `none` | Y | Block property with saved value. Values are: left, center, right and justify
+`alignment` | `string` | `none` | Y | Block property with saved value
 `onChange` | `function` | `none` | Y | A function that receives the value of the input on headers level
+`label` | `string` | `''` | N | Label to show in case is required
 `disableLeft` | `boolean` | `false` | N | Disables left button
 `disableCenter` | `boolean` | `false` | N | Disables center button
 `disableRight` | `boolean` | `false` | N | Disables right button
 `disableJustify` | `boolean` | `false` | N | Disables justify button
+`brakpoint` | `string` | `none` | Y | [Responsive stage](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints#devicetype)
