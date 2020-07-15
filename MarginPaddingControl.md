@@ -11,7 +11,7 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import AxisControl from '../components/margin-padding-control/';
+import MarginPaddingControl from '../components/margin-padding-control/';
 
 registerBlockType( 'maxi-blocks/example-block', {
     title: __('Example block', 'maxi-blocks'),
