@@ -40,10 +40,8 @@ Component | Status | Last update | Issues/Project | Comments
 [`BorderControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Border-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/10) | -
 [`BoxShadowControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/7) | -
 [`Breadcrumbs`](https://github.com/yeahcan/maxi-blocks/wiki/Breadcrumbs-component) | `OK` | 15/07/20 | - | -
-[`CheckBoxControl`](https://github.com/yeahcan/gutenberg-extra/wiki/CheckBox-Control-Component) | `OK` | 24/04/20 | - | -
-[`ColorControl`](https://github.com/yeahcan/gutenberg-extra/wiki/ColorControl-Component) | `OK` | 24/04/20 | - | -
-[`CustomCSSControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Custom-CSS-Control-Component) | `Not functionally` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/9) | -
-[`DimensionsControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Dimensions-Control-Component) | `OK` | 24/04/20 | - | -
+[`CheckBoxControl`](https://github.com/yeahcan/gutenberg-extra/wiki/CheckBox-Control-Component) | `OK` | 15/07/20 | - | -
+[`ColorControl`](https://github.com/yeahcan/gutenberg-extra/wiki/ColorControl-Component) | `OK` | 15/07/20 | - | -
 [`FontFamilySelector`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Family-Selector-Component) | `OK` |  24/04/20 | - | -
 [`FontLevelControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Level-Control-Component) | `OK` | 24/04/20 | - | -
 [`FullSizeControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Full-Size-Control-Component) | `OK` | 24/04/20 | - | -
