@@ -1,8 +1,8 @@
-# Placeholder Control
+# BlockPlaceholder
 Include a placeholder inviting user to add a block for blocks like Container Maxi or Column Maxi.
 
 ## Files path
-`'/src/components/placeholder-control'`
+`'/src/components/block-placeholder'`
 
 ## Usage
 Please refer to Container Maxi or Column Maxi to see how to implement.
