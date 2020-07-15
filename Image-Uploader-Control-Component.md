@@ -14,13 +14,10 @@ const { registerBlockType } = wp.blocks;
 #Component
 import ImageUploaderControl from '../components/image-uploader-control';
 
-registerBlockType( 'gutenberg-extra/example-block', {
-    title: __('Example block', 'gutenberg-extra'),
+registerBlockType( 'maxi-blocks/example-block', {
+    title: __('Example block', 'maxi-blocks'),
     icon: icon,
-    category: 'gutenberg-extra-blocks',
-    supports: { 
-        align: true,
-    },
+    category: 'maxi-blocks',
     attributes: {
         mediaID: {
             type: 'number'
@@ -30,8 +27,6 @@ registerBlockType( 'gutenberg-extra/example-block', {
         return (
             <InspectorControls>
                 <ImageControl
-                    label={__('Some label', 'gutenberg-extra')}
-                    className="some-class"
                     mediaID={props.attributes.mediaID}
                     onSelectImage={value => props.setAttributes({ props.attributes.mediaID: value.id })}
                     onRemoveImage{() => props.setAttributes({ props.attributes.mediaID: '' })}
@@ -48,15 +43,15 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-`label` | `string` | `none` | N | Retrieve a label for the component
-`className` | `string` | `gx-mediauploader-control` | N | Retrieve a class for the component
-`mediaID` | `number` | `none` | Y | Selected image ID
-`onSelect` | `function` | `undefined` | Y | Retrieve input value to be saved as object with different values
-`onRemove` | `function` | `undefined` | Y | Retrieve removing action
-`onOpen` | `function` | `undefined` | Y | Retrieve an action on opening the modal for uploading an image
-`onClose` | `function` | `undefined` | Y | Retrieve and action on closing the modal for uploading an image
-`placeholder` | `string` | `'Set image'` | N | Placeholder text to show on the component
-`extendSelector` | `object` | `none` | N | Extends content on uploader
-
-
-... needs to be finish
+className | `string` | `maxi-mediauploader-control` | N | Retrieve a class for the component
+mediaID | `number` | `none` | Y | Selected image ID
+onSelect | `function` | `undefined` | Y | Retrieve input value to be saved as object with different values
+onRemove | `function` | `undefined` | Y | Retrieve removing action
+onOpen | `function` | `undefined` | Y | Retrieve an action on opening the modal for uploading an image
+onClose | `function` | `undefined` | Y | Retrieve and action on closing the modal for uploading an image
+placeholder | `string` | `'Set image'` | N | Placeholder text to show on the component
+extendSelector | `object` | `none` | N | Extends content on uploader
+replaceButton | `string` | `Replace image` | N | Changes replace button text
+removeButton | `string` | `Remove image` | N | Changes remove button text
+alternativeImage | `string` | `none` | N | In case of cropping or wanting to show another image than the one has been selected
+allowedTypes | `string` | `image` | N | In case is needed to be use with other media type
