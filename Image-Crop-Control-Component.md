@@ -14,20 +14,17 @@ const { registerBlockType } = wp.blocks;
 #Component
 import ImageCropControl from '../components/image-crop-control';
 
-registerBlockType( 'gutenberg-extra/example-block', {
-    title: __('Example block', 'gutenberg-extra'),
+registerBlockType( 'maxi-blocks/example-block', {
+    title: __('Example block', 'maxi-blocks'),
     icon: icon,
-    category: 'gutenberg-extra-blocks',
-    supports: { 
-        align: true,
-    },
+    category: 'maxi-blocks',
     attributes: {
         mediaID: {
             type: 'number'
         },
         cropOptions: {
             type: 'string',
-            default: JSON.stringify(/* See main props: cropOptions */)
+            default: JSON.stringify(mainObject)
         }
     },
     edit: (props) => {
@@ -47,7 +44,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
 } );
 ```
 
-## Main prop: cropOptions
+## Main object
 ```jsx
 {
     "image": {
