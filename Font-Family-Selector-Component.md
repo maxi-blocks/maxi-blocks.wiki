@@ -5,6 +5,7 @@ Include a selector with GFonts options on Inspector Control for the Block.
 `'/src/components/font-family-selector'`
 
 ## Usage
+Please, refer to TypographyControl to have an example of how implement this component.
 Renders font family selector on Inspector Control:
 ```jsx
 const {
@@ -13,15 +14,12 @@ const {
 const { registerBlockType } = wp.blocks;
 
 #Component
-import { FontFamilySelector } from '../components/font-family-selector/index';
+import FontFamilySelector from '../components/font-family-selector/index';
 
-registerBlockType( 'gutenberg-extra/example-block', {
-	title: __('Example block', 'gutenberg-extra'),
+registerBlockType( 'maxi-blocks/example-block', {
+	title: __('Example block', 'maxi-blocks'),
 	icon: icon,
-	category: 'gutenberg-extra-blocks',
-	supports: { 
-        align: true,
-    },
+	category: 'maxi-blocks',
 	attributes: {
 	    ...
 	},
@@ -29,9 +27,8 @@ registerBlockType( 'gutenberg-extra/example-block', {
 	    return (
 	        <InspectorControls>
 	            <FontFamilySelector
-	                className={'gx-font-family-selector'}
-                        font={props.font}
-                        onChange={(value) => props.setAttributes({ props.font: value })}
+                    font={props.font}
+                    onChange={(value) => props.setAttributes({ props.font: value })}
 	            />
 	        </InspectorControls>
 	    )
@@ -48,4 +45,3 @@ Name | Type | Default | Description
 `className` | `string`| `` | Modifies the main class of the element
 `font` | `string`| `inherit` | Main font for the element
 `onClick` | `function`| `''` | A function that receives the value of the input.
-
