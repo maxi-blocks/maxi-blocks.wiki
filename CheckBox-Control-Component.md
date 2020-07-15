@@ -14,13 +14,10 @@ const { registerBlockType } = wp.blocks;
 #Component
 import CheckBoxControl from '../components/checkbox-control';
 
-registerBlockType( 'gutenberg-extra/example-block', {
-    title: __('Example block', 'gutenberg-extra'),
+registerBlockType( 'maxi-blocks/example-block', {
+    title: __('Example block', 'maxi-blocks'),
     icon: icon,
-    category: 'gutenberg-extra-blocks',
-    supports: { 
-        align: true,
-    },
+    category: 'mxi-blocks',
     attributes: {
         someAttribute: {
             type: 'boolean',
@@ -46,13 +43,12 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ```
 
 ## Props
-For `<LinkOptions>`:
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 `id` | `string` | `''` | N | Defines the id to show on the element
 `title` | `string` | `''` | N | Defines the title to show on the element
 `help` | `string` | `''` | N | Defines the help to show on the element
-`className` | `string` | `"gutenberg-extra-checkbox-container"` | N | Defines the class to show on the element
+`className` | `string` | `"maxi-checkbox-control"` | N | Defines the class to show on the element
 `checked` | `boolean` | `none` | Y | Defines the state of the element
 `label` | `string` | `none` | Y | Defines the label to show on the element
 `value` | `string` | `''` | Y | Defines the URL to use on the element
