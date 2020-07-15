@@ -70,11 +70,11 @@ registerBlockType( 'maxi-blocks/example-block', {
 
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-`alignment` | `string` | `none` | Y | Block property with saved value
-`onChange` | `function` | `none` | Y | A function that receives the value of the input on headers level
-`label` | `string` | `''` | N | Label to show in case is required
-`disableLeft` | `boolean` | `false` | N | Disables left button
-`disableCenter` | `boolean` | `false` | N | Disables center button
-`disableRight` | `boolean` | `false` | N | Disables right button
-`disableJustify` | `boolean` | `false` | N | Disables justify button
-`breakpoint` | `string` | `none` | Y | [Responsive stage](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints#devicetype)
+alignment | `string` | `none` | Y | Block property with saved value
+onChange | `function` | `none` | Y | A function that receives the value of the input on headers level
+label | `string` | `''` | N | Label to show in case is required
+disableLeft | `boolean` | `false` | N | Disables left button
+disableCenter | `boolean` | `false` | N | Disables center button
+disableRight | `boolean` | `false` | N | Disables right button
+disableJustify | `boolean` | `false` | N | Disables justify button
+breakpoint | `string` | `none` | Y | [Responsive stage](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints#devicetype)
