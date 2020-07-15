@@ -14,13 +14,10 @@ const { registerBlockType } = wp.blocks;
 #Component
 import SizeControl from '../components/size-control/';
 
-registerBlockType( 'gutenberg-extra/example-block', {
-    title: __('Example block', 'gutenberg-extra'),
+registerBlockType( 'maxi-blocks/example-block', {
+    title: __('Example block', 'maxi-blocks'),
     icon: icon,
-    category: 'gutenberg-extra-blocks',
-    supports: { 
-        align: true,
-    },
+    category: 'maxi-blocks',
     attributes: {
         sizeExampleUnit: {
             type: 'string',
