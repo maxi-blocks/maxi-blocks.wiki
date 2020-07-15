@@ -28,7 +28,7 @@ registerBlockType( 'maxi-blocks/example-block', {
             <InspectorControls>
                 <MarginPaddingControl
                     values={props.attributes.marginExample}
-                    onChange={value => props.setAttributes({ props.attributes.backgroundControlExample: value })}
+                    onChange={value => props.setAttributes({ props.attributes.numberExample: value })}
                     breakpoint={deviceType}
                 />
             </InspectorControls>
