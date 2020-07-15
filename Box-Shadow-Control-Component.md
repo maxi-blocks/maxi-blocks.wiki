@@ -101,5 +101,5 @@ Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 boxShadow | `string` | `none` | Y | Block property with stringified object saved value
 onChange | `function` | `undefined` | Y | Retrieve input value to be saved
-`className` | `string` | `maxi-shadow-control` | N | Classes for the component
+className | `string` | `maxi-shadow-control` | N | Classes for the component
 breakpoint | `string` | `none` | Y | [Responsive stage](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints#devicetype)
