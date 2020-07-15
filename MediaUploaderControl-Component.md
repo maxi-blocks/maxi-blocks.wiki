@@ -1,8 +1,7 @@
-# Image Uploader Control
 Include image uploader on Inspector Control for the Block.
 
 ## Files path
-`'/src/components/image-uploader-control'`
+`'/src/components/media-uploader-control'`
 
 ## Usage
 Renders image uploader control on Inspector Control:
@@ -12,7 +11,7 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import ImageUploaderControl from '../components/image-uploader-control';
+import ImageUploaderControl from '../components/media-uploader-control';
 
 registerBlockType( 'maxi-blocks/example-block', {
     title: __('Example block', 'maxi-blocks'),
