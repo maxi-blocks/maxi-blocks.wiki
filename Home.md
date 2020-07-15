@@ -39,10 +39,12 @@ Component | Status | Last update | Issues/Project | Comments
 [`BlockStylesControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Styles-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/17) | -
 [`BorderControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Border-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/10) | -
 [`BoxShadowControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/7) | -
-[`Breadcrumbs`](https://github.com/yeahcan/maxi-blocks/wiki/Breadcrumbs-component) | `OK` | 15/07/20 | - | -
+[`Breadcrumbs`](https://github.com/yeahcan/maxi-blocks/wiki/Breadcrumbs-component) | `Experimental` | 15/07/20 | - | -
 [`CheckBoxControl`](https://github.com/yeahcan/gutenberg-extra/wiki/CheckBox-Control-Component) | `OK` | 15/07/20 | - | -
 [`ColorControl`](https://github.com/yeahcan/gutenberg-extra/wiki/ColorControl-Component) | `OK` | 15/07/20 | - | -
-[`FontFamilySelector`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Family-Selector-Component) | `OK` |  24/04/20 | - | -
+[`DefaultStylesControl`](https://github.com/yeahcan/maxi-blocks/wiki/DefaultStylesControl-component) | `OK` | 15/07/20 | - | -
+[`DividerControl`](https://github.com/yeahcan/maxi-blocks/wiki/DividerControl-Component) | `Experimental` | 15/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/34) | -
+[`FontFamilySelector`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Family-Selector-Component) | `OK` |  15/07/20 | - | -
 [`FontLevelControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Level-Control-Component) | `OK` | 24/04/20 | - | -
 [`FullSizeControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Full-Size-Control-Component) | `OK` | 24/04/20 | - | -
 [`HoverAnimationControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `OK` | 23/03/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/8) | -
