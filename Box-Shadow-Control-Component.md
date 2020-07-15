@@ -1,4 +1,3 @@
-# Box Shadow Control
 Include box shadow options on Inspector Control for the Block.
 
 ## Files path
