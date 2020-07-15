@@ -32,9 +32,10 @@ Block | Status | Last update | Issues/Project | Comments
 
 Component | Status | Last update | Issues/Project | Comments
 --- | --- | --- | --- | ---
-[`AccordionControl`](https://github.com/yeahcan/gutenberg-extra/wiki/AccordionControl-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/14) | -
-[`AlignmentControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Alignment-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/27) | -
-[`BackgroundControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Background-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/2) | -
+[`AccordionControl`](https://github.com/yeahcan/gutenberg-extra/wiki/AccordionControl-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/14) | -
+[`AlignmentControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Alignment-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/27) | -
+[`AxisControl`](https://github.com/yeahcan/maxi-blocks/wiki/AxisControl-Component) | `Experimental` | 15/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/33) | -
+[`BackgroundControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Background-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/2) | -
 [`BlockStylesControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Styles-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/17) | -
 [`BorderControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Border-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/10) | -
 [`BoxShadowControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/7) | -
