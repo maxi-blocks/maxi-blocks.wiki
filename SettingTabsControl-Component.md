@@ -44,5 +44,5 @@ registerBlockType( 'maxi-blocks/example-block', {
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 items | `array` | `none` | Y | Array with an object for every tab the component should create. It contains: label and content.
-className | `string` | `maxi-axis-control` | N | Retrieve a class for the component
+className | `string` | `maxi-settingstab-control` | N | Retrieve a class for the component
 disablePadding | `boolean` | `false` | N | Make the interior of the tab content has no padding
