@@ -45,13 +45,13 @@ Component | Status | Last update | Issues/Project | Comments
 [`DefaultStylesControl`](https://github.com/yeahcan/maxi-blocks/wiki/DefaultStylesControl-component) | `OK` | 15/07/20 | - | -
 [`DividerControl`](https://github.com/yeahcan/maxi-blocks/wiki/DividerControl-Component) | `Experimental` | 15/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/34) | -
 [`FontFamilySelector`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Family-Selector-Component) | `OK` |  15/07/20 | - | -
-[`FontLevelControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Level-Control-Component) | `OK` | 24/04/20 | - | -
-[`FullSizeControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Full-Size-Control-Component) | `OK` | 24/04/20 | - | -
+[`FontLevelControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Level-Control-Component) | `OK` | 15/07/20 | - | -
+[`FullSizeControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Full-Size-Control-Component) | `OK` | 15/07/20 | - | -
+[`GradientControl`](https://github.com/yeahcan/maxi-blocks/wiki/GradientControl-Component) | `OK` | 15/07/20 | - | -
 [`HoverAnimationControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `OK` | 23/03/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/8) | -
-[`ImageCropControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Crop-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/5) | -
-[`ImageUploaderControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Uploader-Control-Component) | `OK` | 24/04/20 | - | -
-[`LinkOptionsControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Link-Options-Control-Component) | `OK` | 24/04/20 | - | Probably will be deprecated soon and replaced with new Toolbar
-[`LinkedButton`](https://github.com/yeahcan/gutenberg-extra/wiki/Linked-Button-Component) | `OK` | 24/04/20 | [1](https://github.com/yeahcan/gutenberg-extra/issues/39) | -
+[`ImageCropControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Crop-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/5) | -
+[`MarginPaddingControl`](https://github.com/yeahcan/maxi-blocks/wiki/MarginPaddingControl) | `Experimental` | 15/07/20 | - | -
+[`MediaUploaderControl`](https://github.com/yeahcan/maxi-blocks/wiki/MediaUploaderControl-Component) | `OK` | 15/07/20 | - | -
 [`SizeControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 24/04/20 | - | -
 [`PopoverControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Popover-Control-Component) | `OK` | 24/04/20 | - | -
 [`TypographyControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/1) | -
