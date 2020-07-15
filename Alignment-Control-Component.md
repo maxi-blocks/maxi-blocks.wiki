@@ -29,7 +29,7 @@ registerBlockType( 'maxi-blocks/example-block', {
             <InspectorControls>
                 <AlignmentControl
                     value={prop.attributes.alignmentExample}
-                    onChange={value => prop.setAttributes({alignmentExample: value})
+                    onChange={value => prop.setAttributes({alignmentExample: value})}
                     breakpoint={props.attributes.deviceType}
                 />
             </InspectorControls>
