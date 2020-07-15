@@ -21,29 +21,7 @@ registerBlockType( 'maxi-blocks/example-block', {
     attributes: {
         alignmentExample: {
             type: 'string',
-            default: JSON.stringify(
-                {
-                    "label": "Alignment",
-                    "general": {
-                        "alignment": "left"
-                    },
-                    "xl": {
-                        "alignment": ""
-                    },
-                    "l": {
-                        "alignment": ""
-                    },
-                    "m": {
-                        "alignment": ""
-                    },
-                    "s": {
-                        "alignment": ""
-                    },
-                    "xs": {
-                        "alignment": ""
-                    }
-                }
-            )
+            default: JSON.stringify(mainObject)
         }
     },
     edit: (props) => {
