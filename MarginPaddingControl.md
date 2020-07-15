@@ -4,7 +4,7 @@ Include margin/padding options on Inspector Control for the Block.
 `'/src/components/margin-padding-control'`
 
 ## Usage
-Renders axis control on Inspector Control:
+Renders MarginPaddingControl on Inspector Control:
 ```jsx
 const { __ } = wp.i18n;
 const { InspectorControls } = wp.blockEditor;
@@ -46,7 +46,7 @@ Check main object on [AxisControl](https://github.com/yeahcan/maxi-blocks/wiki/A
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-className | `string` | `maxi-axis-control` | N | Retrieve a class for the component
+className | `string` | `maxi-margin-control` | N | Retrieve a class for the component
 values | `string` | `none` | Y | Block property with stringified object saved value
 onChange | `function` | `undefined` | Y | Retrieve input value to be saved
 disableImage/disableVideo | `boolean` | `false` | N | Toggle image/video options
