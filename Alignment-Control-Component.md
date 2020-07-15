@@ -77,4 +77,4 @@ Name | Type | Default | Required | Description
 `disableCenter` | `boolean` | `false` | N | Disables center button
 `disableRight` | `boolean` | `false` | N | Disables right button
 `disableJustify` | `boolean` | `false` | N | Disables justify button
-`brakpoint` | `string` | `none` | Y | [Responsive stage](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints#devicetype)
+`breakpoint` | `string` | `none` | Y | [Responsive stage](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints#devicetype)
