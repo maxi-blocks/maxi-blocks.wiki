@@ -45,4 +45,5 @@ Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 size | `string`| `none` | Y | Stringified object with values
 onChange | `function` | `undefined` | N | Retrieve input value to be saved
+className | `string` | `maxi-fullsize-control` | N | Classes for the component
 hideWidth | `boolean` | `false` | N | Toggle between show and hide width options
