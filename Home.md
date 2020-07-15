@@ -19,7 +19,7 @@
 
 Block | Status | Last update | Issues/Project | Comments
 --- | --- | --- | --- | ---
-[`Container Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/31) | -
+[`Container Maxi`](https://github.com/yeahcan/maxi-blocks/wiki/Container-Maxi-Block) | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/31) | -
 [`Row Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/23) | -
 [`Column Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/23) | -
 [`Divider Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/21) | -
