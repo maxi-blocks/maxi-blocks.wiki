@@ -14,26 +14,23 @@ const { registerBlockType } = wp.blocks;
 #Component
 import BoxShadowControl from '../components/box-shadow-control';
 
-registerBlockType( 'gutenberg-extra/example-block', {
-    title: __('Example block', 'gutenberg-extra'),
+registerBlockType( 'maxi-block/example-block', {
+    title: __('Example block', 'maxi-blocks'),
     icon: icon,
-    category: 'gutenberg-extra-blocks',
-    supports: { 
-        align: true,
-    },
+    category: 'maxi-blocks',
     attributes: {
         boxShadowExample: {
             type: 'string',
-            default: JSON.stringify(/* Refer main object: boxShadowOptions */)
+            default: JSON.stringify(mainObject)
         }
     },
     edit: (props) => {
         return (
             <InspectorControls>
                 <BoxShadow 
-                    boxShadowOptions={boxShadowExample}
+                    boxShadow={props.attributes.boxShadowExample}
                     onChange={value => props.setAttributes({props.attributes.boxShadowExample: value})}
-                    target="some-target"
+                    breakpoint={deviceType}
                 />
             </InspectorControls>
         )
@@ -48,22 +45,61 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ```jsx
 {
     "label": "Box Shadow",
-    "shadowColor": "#ffffff",
-    "defaultShadowColor": "#ffffff",
-    "shadowHorizontal": 0,
-    "shadowVertical": 0,
-    "shadowBlur": 0,
-    "shadowSpread": 0
+    "general": {
+        "shadowColor": "#ffffff",
+        "defaultShadowColor": "#ffffff",
+        "shadowHorizontal": 0,
+        "shadowVertical": 0,
+        "shadowBlur": 0,
+        "shadowSpread": 0
+    },
+    "xl": {
+        "shadowColor": "",
+        "defaultShadowColor": "",
+        "shadowHorizontal": "",
+        "shadowVertical": "",
+        "shadowBlur": "",
+        "shadowSpread": ""
+    },
+    "l": {
+        "shadowColor": "",
+        "defaultShadowColor": "",
+        "shadowHorizontal": "",
+        "shadowVertical": "",
+        "shadowBlur": "",
+        "shadowSpread": ""
+    },
+    "m": {
+        "shadowColor": "",
+        "defaultShadowColor": "",
+        "shadowHorizontal": "",
+        "shadowVertical": "",
+        "shadowBlur": "",
+        "shadowSpread": ""
+    },
+    "s": {
+        "shadowColor": "",
+        "defaultShadowColor": "",
+        "shadowHorizontal": "",
+        "shadowVertical": "",
+        "shadowBlur": "",
+        "shadowSpread": ""
+    },
+    "xs": {
+        "shadowColor": "",
+        "defaultShadowColor": "",
+        "shadowHorizontal": "",
+        "shadowVertical": "",
+        "shadowBlur": "",
+        "shadowSpread": ""
+    }
 }
 ```
 
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-boxShadowOptions | `string` | `none` | Y | Block property with stringified object saved value
+boxShadow | `string` | `none` | Y | Block property with stringified object saved value
 onChange | `function` | `undefined` | Y | Retrieve input value to be saved
-target | `string` | `none` | N | If default, it will affect current block
-
-
-## Some considerations
-1. This component retrieve automatically its style on a <style> element.
+`className` | `string` | `maxi-shadow-control` | N | Classes for the component
+breakpoint | `string` | `none` | Y | [Responsive stage](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints#devicetype)
