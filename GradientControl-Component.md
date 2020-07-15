@@ -1,4 +1,3 @@
-# GradientControl Component
 Include gradient options on Inspector Control for the Block.
 
 ## Files path
@@ -55,6 +54,7 @@ registerBlockType( 'maxi-blocks/example-block', {
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
 label | `string` | `none` | Y | Component title to show on the block
+className | `string` | `maxi-shadow-control` | N | Classes for the component
 gradient | `string` | `none` | Y | Block property saved value (linear-gradient)
 defaultgradient | `string` | `''` | N | Gradient to retrieve in case of reseting
 onGradientChange | `function` | `undefined` | Y | Retrieve input value to be saved
