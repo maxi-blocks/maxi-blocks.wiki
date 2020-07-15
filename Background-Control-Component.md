@@ -14,17 +14,14 @@ const { registerBlockType } = wp.blocks;
 #Component
 import BackgroundControl from '../components/background-control/';
 
-registerBlockType( 'gutenberg-extra/example-block', {
-    title: __('Example block', 'gutenberg-extra'),
+registerBlockType( 'maxi-blocks/example-block', {
+    title: __('Example block', 'maxi-blocks'),
     icon: icon,
-    category: 'gutenberg-extra-blocks',
-    supports: { 
-        align: true,
-    },
+    category: 'maxi-blocks',
     attributes: {
         backgroundControlExample: {
             type: 'string',
-            default: '{"label":"Background","backgroundOptions":[{"imageOptions":{"mediaID":"","mediaURL":""},"sizeOptions":{"size":"auto","widthUnit":"%","width":100,"heightUnit":"%","height":100},"repeat":"repeat","positionOptions":{"position":"center center","widthUnit":"%","width":0,"heightUnit":"%","height":0},"origin":"padding-box","clip":"border-box","attachment":"scroll"}],"colorOptions":{"color":"","gradient":"","gradientAboveBackground":false},"blendMode":"normal"}'
+            default: JSON.stringify(mainObject)
         }
     },
     edit: (props) => {
@@ -33,7 +30,6 @@ registerBlockType( 'gutenberg-extra/example-block', {
                 <BackgroundControl
                     backgroundOptions={props.attributes.backgroundControlExample}
                     onChange={value => props.setAttributes({ props.attributes.backgroundControlExample: value })}
-                    target="some-target"
                 />
             </InspectorControls>
         )
@@ -75,6 +71,21 @@ Value should content a class with next structure:
         "attachment": "scroll"
       }
     ],
+    "videoOptions": {
+      "mediaID": "",
+      "mediaURL": "",
+      "width": "100",
+      "widthUnit": "%",
+      "height": "100",
+      "heightUnit": "%",
+      "fill": "cover",
+      "position": "unset",
+      "autoplay": 0,
+      "loop": 0,
+      "muted": 0,
+      "controls": 0,
+      "preload": "metadata"
+    },
     "colorOptions": {
       "color": "",
       "defultColor": "",
@@ -82,16 +93,17 @@ Value should content a class with next structure:
       "defaultGradient": "",
       "gradientAboveBackground": false
     }
-}
+  }
+
 ```
 
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-className | `string` | `gx-background-control` | N | Retrieve a class for the component
+className | `string` | `maxi-background-control'` | N | Retrieve a class for the component
 backgroundOptions | `string` | `none` | Y | Block property with stringified object saved value
 onChange | `function` | `undefined` | Y | Retrieve input value to be saved
-target | `string` | `none` | N | If default, it will affect current block
+disableImage/disableVideo | `boolean` | `false` | N | Toggle image/video options
 
 ## Some considerations
-1. This component retrieve automatically its style on a <style> element.
+1. This component uses a [handler](https://github.com/yeahcan/maxi-blocks/wiki/Styling-API#13-handlers) called 'getBackgroundObject' for Styling API
