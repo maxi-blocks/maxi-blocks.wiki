@@ -14,26 +14,23 @@ const { registerBlockType } = wp.blocks;
 #Component
 import BlockBorder from '../components/block-border/index';
 
-registerBlockType( 'gutenberg-extra/example-block', {
-    title: __('Example block', 'gutenberg-extra'),
+registerBlockType( 'maxi-blocks/example-block', {
+    title: __('Example block', 'maxi-blocks'),
     icon: icon,
-    category: 'gutenberg-extra-blocks',
-    supports: { 
-        align: true,
-    },
+    category: 'maxi-blocks',
     attributes: {
         border: {
             type: 'string',
-            'default': JSON.stringify(/*Refer main prop: borderOptions*/)
+            'default': JSON.stringify(mainObject)
         }
     },
     edit: (props) => {
         return (
             <InspectorControls>
                 <BlockBorder 
-                    backgroundOptions,
-                    className,
-                    onChange
+                    border={props.attributes.border},
+                    onChange={border => props.setAttributes({border})}
+                    breakpoint={deviceType}
                 />
             </InspectorControls>
         )
@@ -44,64 +41,123 @@ registerBlockType( 'gutenberg-extra/example-block', {
 } );
 ```
 
-## Main prop: borderOptions
+## Main object
 ```jsx
 {
     "label": "Border",
-    "defaultBorderColor": "#ffffff",
     "general": {
         "border-color": "#ffffff",
-        "border-style": "solid"
+        "border-style": "none"
+    },
+    "xl": {
+        "border-color": "",
+        "border-style": ""
+    },
+    "l": {
+        "border-color": "",
+        "border-style": ""
+    },
+    "m": {
+        "border-color": "",
+        "border-style": ""
+    },
+    "s": {
+        "border-color": "",
+        "border-style": ""
+    },
+    "xs": {
+        "border-color": "",
+        "border-style": ""
     },
     "borderWidth": {
         "label": "Border width",
         "unit": "px",
-        "max": 1000,
-        "desktop": {
+        "general": {
             "border-top-width": 0,
             "border-right-width": 0,
             "border-bottom-width": 0,
             "border-left-width": 0,
             "sync": true
         },
-        "tablet": {
-            "border-top-width": 0,
-            "border-right-width": 0,
-            "border-bottom-width": 0,
-            "border-left-width": 0,
+        "xl": {
+            "border-top-width": "",
+            "border-right-width": "",
+            "border-bottom-width": "",
+            "border-left-width": "",
             "sync": true
         },
-        "mobile": {
-            "border-top-width": 0,
-            "border-right-width": 0,
-            "border-bottom-width": 0,
-            "border-left-width": 0,
+        "l": {
+            "border-top-width": "",
+            "border-right-width": "",
+            "border-bottom-width": "",
+            "border-left-width": "",
+            "sync": true
+        },
+        "m": {
+            "border-top-width": "",
+            "border-right-width": "",
+            "border-bottom-width": "",
+            "border-left-width": "",
+            "sync": true
+        },
+        "s": {
+            "border-top-width": "",
+            "border-right-width": "",
+            "border-bottom-width": "",
+            "border-left-width": "",
+            "sync": true
+        },
+        "xs": {
+            "border-top-width": "",
+            "border-right-width": "",
+            "border-bottom-width": "",
+            "border-left-width": "",
             "sync": true
         }
     },
     "borderRadius": {
         "label": "Border radius",
         "unit": "px",
-        "max": 1000,
-        "desktop": {
+        "general": {
             "border-top-left-radius": 0,
             "border-top-right-radius": 0,
             "border-bottom-right-radius": 0,
             "border-bottom-left-radius": 0,
             "sync": true
         },
-        "tablet": {
-            "border-top-left-radius": 0,
-            "border-top-right-radius": 0,
-            "border-bottom-right-radius": 0,
-            "border-bottom-left-radius": 0,
+        "xl": {
+            "border-top-left-radius": "",
+            "border-top-right-radius": "",
+            "border-bottom-right-radius": "",
+            "border-bottom-left-radius": "",
             "sync": true
         },
-        "mobile": {
-            "border-top-left-radius": 0,
-            "border-top-right-radius": 0,
-            "border-bottom-right-radius": 0,
-            "border-bottom-left-radius": 0,
+        "l": {
+            "border-top-left-radius": "",
+            "border-top-right-radius": "",
+            "border-bottom-right-radius": "",
+            "border-bottom-left-radius": "",
+            "sync": true
+        },
+        "m": {
+            "border-top-left-radius": "",
+            "border-top-right-radius": "",
+            "border-bottom-right-radius": "",
+            "border-bottom-left-radius": "",
+            "sync": true
+        },
+        "s": {
+            "border-top-left-radius": "",
+            "border-top-right-radius": "",
+            "border-bottom-right-radius": "",
+            "border-bottom-left-radius": "",
+            "sync": true
+        },
+        "xs": {
+            "border-top-left-radius": "",
+            "border-top-right-radius": "",
+            "border-bottom-right-radius": "",
+            "border-bottom-left-radius": "",
             "sync": true
         }
     }
@@ -112,10 +168,7 @@ registerBlockType( 'gutenberg-extra/example-block', {
 
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-`borderOptionsp` | `string` | `none` | Y | Stringified object with values
-`className` | `string` | `gx-border-control` | N | Classes for the component
+`border` | `string` | `none` | Y | Stringified object with values
+`className` | `string` | `maxi-border-control` | N | Classes for the component
 `onChange` | `function` | `none` | Y | Retrieve element to save
-`target` | `string` | `none` | N | If default, it will affect current block
-
-## Some considerations
-1. This component retrieve automatically its style on a <style> element.
+breakpoint | `string` | `none` | Y | [Responsive stage](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints#devicetype)
