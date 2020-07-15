@@ -7,6 +7,7 @@ Here are some steps to consider on creating a Block. They are not a meticulous g
     - `./src/blocks.js`
 3. As specified on structuring, `edit.js` is where [MaxiBlock class](https://github.com/yeahcan/maxi-blocks/wiki/Blocks-and-MaxiBlock-component) should go. For a good use of [Style API](https://github.com/yeahcan/maxi-blocks/wiki/Styling-API), it should contain a getter called `getObject` with an object like [this](https://github.com/yeahcan/maxi-blocks/wiki/Styling-API#2-block-object).
 4. All blocks should include a [common attribute](https://github.com/yeahcan/maxi-blocks/wiki/Blocks-and-MaxiBlock-component#common-attributes) called 'uniqueID' as a class in both files edit.js and save.js.
+5. Mostly all blocks need to add Toolbar on `edit.js` and [ResponsiveSelector](https://github.com/yeahcan/maxi-blocks/wiki/ResponsiveSelector-Component) on `inspector.js`.
 
 ## Creating a Component
 Components doesn't use any class as MaxiBlocks does, but they still have some things to consider. Please, join this step guides with some of created components to have a full idea how to create one:
