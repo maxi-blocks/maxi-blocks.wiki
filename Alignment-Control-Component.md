@@ -63,6 +63,31 @@ registerBlockType( 'maxi-blocks/example-block', {
 } );
 ```
 
+## Main object
+````
+{
+    "label": "Alignment",
+    "general": {
+        "alignment": "left"
+    },
+    "xl": {
+        "alignment": ""
+    },
+    "l": {
+        "alignment": ""
+    },
+    "m": {
+        "alignment": ""
+    },
+    "s": {
+        "alignment": ""
+    },
+    "xs": {
+        "alignment": ""
+    }
+}
+````
+
 ## Props
 
 Name | Type | Default | Required | Description
