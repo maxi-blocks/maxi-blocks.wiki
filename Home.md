@@ -36,9 +36,10 @@ Component | Status | Last update | Issues/Project | Comments
 [`AlignmentControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Alignment-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/27) | -
 [`AxisControl`](https://github.com/yeahcan/maxi-blocks/wiki/AxisControl-Component) | `Experimental` | 15/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/33) | -
 [`BackgroundControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Background-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/2) | -
-[`BlockStylesControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Styles-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/17) | -
-[`BorderControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Border-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/10) | -
-[`BoxShadowControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/7) | -
+[`BlockStylesControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Block-Styles-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/17) | -
+[`BorderControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Border-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/10) | -
+[`BoxShadowControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Box-Shadow-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/7) | -
+[`Breadcrumbs`](https://github.com/yeahcan/maxi-blocks/wiki/Breadcrumbs-component) | `OK` | 15/07/20 | - | -
 [`CheckBoxControl`](https://github.com/yeahcan/gutenberg-extra/wiki/CheckBox-Control-Component) | `OK` | 24/04/20 | - | -
 [`ColorControl`](https://github.com/yeahcan/gutenberg-extra/wiki/ColorControl-Component) | `OK` | 24/04/20 | - | -
 [`CustomCSSControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Custom-CSS-Control-Component) | `Not functionally` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/9) | -
