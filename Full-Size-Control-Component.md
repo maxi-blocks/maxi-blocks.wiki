@@ -12,26 +12,23 @@ const { InspectorControls } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import FullSizeControl } from '../components/size-control/index';
+import FullSizeControl from '../components/size-control/index';
 
-registerBlockType( 'gutenberg-extra/example-block', {
-    title: __('Example block', 'gutenberg-extra'),
+registerBlockType( 'maxi-blocks/example-block', {
+    title: __('Example block', 'maxi-blocks'),
     icon: icon,
-    category: 'gutenberg-extra-blocks',
-    supports: { 
-        align: true,
-    },
+    category: 'maxi-blocks',
     attributes: {
         size: {
             type: 'string',
-            default: JSON.stringify(/* See main prop: sizeSettings */)
+            default: JSON.stringify(mainObject)
         }
     },
     edit: (props) => {
         return (
             <InspectorControls>
                 <FullSizeControl 
-                    sizeSettings={props.attributes.size}
+                    size={props.attributes.size}
                     onChange={value => props.setAttributes({ props.attributes.size: value })}
                 />
             </InspectorControls>
@@ -46,5 +43,6 @@ registerBlockType( 'gutenberg-extra/example-block', {
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
-`sizeSettings` | `string`| `none` | Y | Stringified object with values
-`onChange` | `function` | `undefined` | N | Retrieve input value to be saved
+size | `string`| `none` | Y | Stringified object with values
+onChange | `function` | `undefined` | N | Retrieve input value to be saved
+hideWidth | `boolean` | `false` | N | Toggle between show and hide width options
