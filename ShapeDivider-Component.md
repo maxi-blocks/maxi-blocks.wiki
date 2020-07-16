@@ -11,7 +11,7 @@ const { __experimentalBlock } = wp.blockEditor;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import ShapeDividerControl from '../components/shape-divider-control';
+import ShapeDivider from '../components/shape-divider';
 
 registerBlockType( 'maxi-blocks/example-block', {
     title: __('Example block', 'maxi-blocks'),
