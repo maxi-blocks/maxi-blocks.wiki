@@ -36,28 +36,6 @@ registerBlockType( 'maxi-blocks/example-block', {
 } );
 ```
 
-#Main prop: videoPlayerOptions
-
-```jsx
-{
-    "videoOptions": {
-        "mediaID": "",
-        "mediaURL": "",
-        "width": "100",
-        "widthUnit": "%",
-        "height": "100",
-        "heightUnit": "%",
-        "fill": "cover",
-        "position": "unset",
-        "autoplay": 0,
-        "loop": 0,
-        "muted": 0,
-        "controls": 0,
-        "preload": "metadata"
-    }
-}
-```
-
 ## Props
 Name | Type | Default | Required | Description
 --- | --- | --- | --- | ---
