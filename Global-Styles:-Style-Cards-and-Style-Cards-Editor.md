@@ -44,7 +44,7 @@ If Block Style selector is on Custom option, Default Block Style will appear. In
 
 A Style Card represents a theme. Each Style Card has two sets of settings: dark and light. Each set has 9 options (listed above).
 
-## Maxi Cloud (Style Cards)
+### Maxi Cloud (Style Cards)
 
 ![cloud-style-cards](https://storage.googleapis.com/plugin-files/wiki/cloud-style-cards.jpg)
 
@@ -96,9 +96,19 @@ An example of a json code:
   }
 }`
 
-Need to hide or grey out the Style Cards that user already saved. Need an option to remove a Style Card from the user site.
+Need to hide or grey out the Style Cards that user already saved. 
 
-======================================== DEPRECATED =====================================================
+### Style Cards on the user's site
+
+We keep the current theme in the DB table prexis_maxi_blocks_general as an option, and all the settings for the current theme - as an object in the same table. 
+
+Need an option per a saved theme to keep all settings.
+
+Need a store to GET and SET the settings for each saved Style Card. 
+
+Need a way to remove a Style Card from the user site completely.
+
+=================================== DEPRECATED =====================================
 
 ## Customizer
 Maxi Blocks have a panel on Customizer from where Global Styles can be changed.
