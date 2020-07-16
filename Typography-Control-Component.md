@@ -28,7 +28,7 @@ registerBlockType( 'maxi-blocks/example-block', {
             <InspectorControls>
                 <Typography
                     fontOptions={props.attributes.fontOptions}
-                    onChange={value => setAttributes({props.attributes.fontOptions: value})}
+                    onChange={value => setAttributes({fontOptions: value})}
                     className="some-class"
                     breakpoint={props.deviceType}
                 />
