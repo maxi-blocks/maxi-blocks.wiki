@@ -7,7 +7,7 @@ Include a videoplayer on blocks.
 Renders axis control on Inspector Control:
 ```jsx
 const { __ } = wp.i18n;
-const { InspectorControls } = wp.blockEditor;
+const { ResizableBox } = wp.components;
 const { registerBlockType } = wp.blocks;
 
 #Component
