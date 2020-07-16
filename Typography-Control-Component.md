@@ -171,6 +171,6 @@ Name | Type | Default | Required | Description
 fontOptions | `string` | `none` | Y | Stringified object that contains all the information for the attribute
 defaultColor | `string` | `'#9b9b9b'` | Default color in case font color is reset
 onChange | `function` | `none` | Y | Function that returns the new stringified input value
-className | `string` | `gx-popover-control` | N | Label and button wrapper class name
+className | `string` | `maxi-typography-control` | N | Extra class name
 hideAlignment | `boolean` | `false` | N | Toggles between show/hide aligment options
 breakpoint | `string` | `none` | Y | [Responsive stage](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints#devicetype)
