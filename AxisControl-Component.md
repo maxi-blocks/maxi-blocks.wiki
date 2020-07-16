@@ -1,4 +1,3 @@
-# Axis Control
 Include 4 boxes with a sync option and unit option on Inspector Control for the Block.
 
 ## Files path
