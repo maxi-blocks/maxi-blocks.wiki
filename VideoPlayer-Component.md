@@ -11,7 +11,7 @@ const { ResizableBox } = wp.components;
 const { registerBlockType } = wp.blocks;
 
 #Component
-import AxisControl from '../components/axis-control/';
+import VideoPlayer from '../components/video-player/';
 
 registerBlockType( 'maxi-blocks/example-block', {
     title: __('Example block', 'maxi-blocks'),
