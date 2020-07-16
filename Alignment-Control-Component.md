@@ -1,4 +1,3 @@
-# Alignment Control
 Include alignment options on Inspector Control for the Block.
 
 ## Files path
