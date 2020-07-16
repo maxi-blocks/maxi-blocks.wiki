@@ -1,4 +1,4 @@
-Include a videoplayer on blocks.
+Include a video player on blocks.
 
 ## Files path
 `'/src/components/video-control'`
