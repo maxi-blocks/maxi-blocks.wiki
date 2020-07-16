@@ -22,10 +22,10 @@ Block | Status | Last update | Issues/Project | Comments
 [`Container Maxi`](https://github.com/yeahcan/maxi-blocks/wiki/Container-Maxi-Block) | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/31) | -
 [`Row Maxi`](https://github.com/yeahcan/maxi-blocks/wiki/Row-Maxi-&-Column-Maxi-blocks) | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/23) | -
 [`Column Maxi`](https://github.com/yeahcan/maxi-blocks/wiki/Row-Maxi-&-Column-Maxi-blocks) | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/23) | -
-[`Divider Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/21) | -
-[`Button Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/20) | -
-[`Text Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/19) | -
-[`Image Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/18) | -
+[`Divider Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/21) | No documented
+[`Button Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/20) | No documented
+[`Text Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/19) | No documented
+[`Image Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/18) | No documented
 
 ---------------------------------------------------
 ### Active Components
@@ -59,16 +59,19 @@ Component | Status | Last update | Issues/Project | Comments
 [`SettingTabsControl`](https://github.com/yeahcan/maxi-blocks/wiki/SettingTabsControl-Component) | `Experimental` | 15/07/20 | - | -
 [`SizeControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 15/07/20 | - | -
 [`TextShadowControl`](https://github.com/yeahcan/gutenberg-extra/wiki/TextShadowControl-Component) | `OK` | 15/07/20 | - | -
-[`TypographyControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-Control-Component) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/1) | -
+[`Toolbar`](https://github.com/yeahcan/gutenberg-extra/wiki/Toolbar-Component) | `Experimental` | 15/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/29) | -
+[`TypographyControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/1) | -
+[`ZIndexControl`](https://github.com/yeahcan/gutenberg-extra/wiki/ZIndex-Component) | `Experimental` | 15/07/20 | - | -
 
 -----------------------
 Non-documented Components
 
-1. TextShadowControl
-2. DeviceSelectorControl
-3. NormalHoverControl
+1. HoverAnimationControl
+2. VideoPlayer
+3. ShapeDivider
+4. ShapeDividerControl
 
-In case of documentation need, ask by issue.
+In case of documentation needed, ask by issue.
 
 -----------------------
 Re-exporting Files
@@ -78,17 +81,3 @@ Refer importing from:
 - Icons: `./src/icons.js`
 
 (*) Importing on components using this re-exporting file will end on error. On components import from its native folder.
-
------------------------
-Deprecated Components
-
-Component | Status | Last update | Issues/Project | Comments
---- | --- | --- | --- | ---
-[`Font Popover`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Popover-Component) | `Deprecated` | 12/03/20 | - | Use Typography component instead
-[`Gradient Picker`](https://github.com/yeahcan/gutenberg-extra/wiki/Gradient-Picker-Popover-Component) | `Deprecated` | ? | - | Use ColorControl instead
-[`Icons`](https://github.com/yeahcan/gutenberg-extra/wiki/Icons-Component) | `?` | ? | - | -
-`Padding and Margin` | `Deprecated` | - | - | -
-[`Button components`](https://github.com/yeahcan/gutenberg-extra/wiki/Button-Components) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/4) | Uses AlignmentControl, FullSizeControl, ColorControl, PopoverControl, BoxShadowControl, TypographyControl, BorderControl, DimensionsControl and LinkedButton
-[`Divider components`](https://github.com/yeahcan/gutenberg-extra/wiki/Divider-Components) | `OK` | 24/04/20 | - | Uses CheckBoxControl, ColorControl and SizeControl
-[`ImagePositionControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Position-Control-Component) | `OK` | 24/04/20 | - | -
-[`Image components`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Components) | `OK` | 24/04/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/6)| Uses BorderControl, AlignmentControl, SizeControl, PopoverControl, ColorControl and BoxShadowControl 
