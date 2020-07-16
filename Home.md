@@ -26,6 +26,7 @@ Block | Status | Last update | Issues/Project | Comments
 [`Button Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/20) | No documented
 [`Text Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/19) | No documented
 [`Image Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/18) | No documented
+[`Icon Maxi`]() | `??` | 14/07/20 | - | No documented
 
 ---------------------------------------------------
 ### Active Components
@@ -48,7 +49,7 @@ Component | Status | Last update | Issues/Project | Comments
 [`FontLevelControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Font-Level-Control-Component) | `OK` | 15/07/20 | - | -
 [`FullSizeControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Full-Size-Control-Component) | `OK` | 15/07/20 | - | -
 [`GradientControl`](https://github.com/yeahcan/maxi-blocks/wiki/GradientControl-Component) | `OK` | 15/07/20 | - | -
-[`HoverAnimationControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `OK` | 23/03/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/8) | -
+[`HoverAnimationControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `??` | 23/03/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/8) | -
 [`ImageCropControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Crop-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/5) | -
 [`MarginPaddingControl`](https://github.com/yeahcan/maxi-blocks/wiki/MarginPaddingControl) | `Experimental` | 15/07/20 | - | -
 [`MediaUploaderControl`](https://github.com/yeahcan/maxi-blocks/wiki/MediaUploaderControl-Component) | `OK` | 15/07/20 | - | -
