@@ -1,8 +1,11 @@
 This document pretends to give more information about how Global Styles have to work on Maxi Blocks.
 
-**Terms**: 
+**Terms**:
+ 
 Theme = Style Card
+
 Customizer =  Style Cards Editor
+
 Cloud = (Cloud) maxi library
 
 ## Themes, styles and elements
