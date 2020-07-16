@@ -59,19 +59,19 @@ Component | Status | Last update | Issues/Project | Comments
 [`ResponsiveControl`](https://github.com/yeahcan/maxi-blocks/wiki/ResponsiveControl-Component) | `Experimental` | 15/07/20 | - | -
 [`ResponsiveSelector`](https://github.com/yeahcan/maxi-blocks/wiki/ResponsiveSelector-Component) | `Experimental` | 15/07/20 | - | -
 [`SettingTabsControl`](https://github.com/yeahcan/maxi-blocks/wiki/SettingTabsControl-Component) | `Experimental` | 15/07/20 | - | -
+[`ShapeDivider`](https://github.com/yeahcan/maxi-blocks/wiki/ShapeDivider-Component) | `Experimental` | 20/07/20 | - | -
+[`ShapeDividerControl`](https://github.com/yeahcan/maxi-blocks/wiki/ShapeDividerControl-Component) | `Experimental` | 20/07/20 | - | -
 [`SizeControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 15/07/20 | - | -
 [`TextShadowControl`](https://github.com/yeahcan/gutenberg-extra/wiki/TextShadowControl-Component) | `OK` | 15/07/20 | - | -
 [`Toolbar`](https://github.com/yeahcan/gutenberg-extra/wiki/Toolbar-Component) | `Experimental` | 15/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/29) | -
 [`TypographyControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/1) | -
+[`VideoPlayer`](https://github.com/yeahcan/maxi-blocks/wiki/VideoPlayer-Component) | `Experimental` | 20/07/20 | - | -
 [`ZIndexControl`](https://github.com/yeahcan/gutenberg-extra/wiki/ZIndex-Component) | `Experimental` | 15/07/20 | - | -
 
 -----------------------
 Non-documented Components
 
 1. HoverAnimationControl
-2. VideoPlayer
-3. ShapeDivider
-4. ShapeDividerControl
 
 In case of documentation needed, ask by issue.
 
