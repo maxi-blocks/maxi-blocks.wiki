@@ -16,7 +16,7 @@ Maxi Blocks will have next themes for start:
 4. Candy
 5. Bumblebee
 
-Expect us to have 100+ different Style Cards in the future.
+Expect us to have 100+ different Style Cards in the future. We provide the themes listed above by default, with the plugin.
 
 Each theme will have two different styles: dark and light. And every combination of theme > style we will have options for:
 - Background
