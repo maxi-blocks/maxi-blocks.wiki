@@ -1,17 +1,24 @@
-This documents pretends to gives more information about how Global Styles have to work on Maxi Blocks.
+This document pretends to give more information about how Global Styles have to work on Maxi Blocks.
+
+**Terms**: 
+Theme = Style Card
+Customizer =  Style Cards Editor
+Cloud = (Cloud) maxi library
 
 ## Themes, styles and elements
-Maxi Blocks will have next themes:
+Maxi Blocks will have next themes for start:
 1. Default
 2. Mint
 3. Elegance
 4. Candy
 5. Bumblebee
 
+Expect us to have 100+ different Style Cards in the future.
+
 Each theme will have two different styles: dark and light. And every combination of theme > style we will have options for:
 - Background
-- Highlight
-- Hover
+- Highlight (can also use for the a:visited)
+- Hover (+ a:active state)
 - Paragraph
 - Hyperlink (a)
 - Heading 1 (h1)
@@ -29,6 +36,66 @@ Parent blocks or wrapper blocks determines the styles of inner blocks in order t
 If Block Style selector is not on Custom option or children block is on Parent option, settings on sidebar should disappear; i.g. on Text Maxi block, if Dark style is selected, TypographyControl should disappear due to the fact that Global Styles will have control over that styling.
 
 If Block Style selector is on Custom option, Default Block Style will appear. In that case, i.g. if Dark is selected and that block doesn't contain any Background option created, Dark style will affect it.
+
+## Style Cards
+
+A Style Card represents a theme. Each Style Card has two sets of settings: dark and light. Each set has 9 options (listed above).
+
+## Maxi Cloud (Style Cards)
+
+![cloud-style-cards](https://storage.googleapis.com/plugin-files/wiki/cloud-style-cards.jpg)
+
+User can save (and apply) a theme directly from the cloud. 
+
+Each Style Card's structure kept in a json file, that is sent from the cloud to the user site and saved to the store (and, optionally, applied right away to the site).
+
+An example of a json code:
+
+`{
+  "theme": "Default",
+  "light": {
+    "p": {
+      "color": "#9b9b9b",
+      "background": "#ffffff",
+      "font-size": "16px",
+      "font-weight": "400",
+      "etc": {}
+    },
+    "a": {
+      "color": "#00ccff",
+      "font-family": "Roboto",
+      "etc": {}
+    },
+    "h1": {
+      "transform": "none",
+      "decoration": "unset",
+      "etc": {}
+    }
+  },
+  "dark": {
+    "p": {
+      "color": "#9b9b9b",
+      "background": "#000000",
+      "font-size": "16px",
+      "font-weight": "400",
+      "etc": {}
+    },
+    "a": {
+      "color": "#00ccff",
+      "font-family": "Roboto",
+      "etc": {}
+    },
+    "h1": {
+      "transform": "none",
+      "decoration": "unset",
+      "etc": {}
+    }
+  }
+}`
+
+Need to hide or grey out the Style Cards that user already saved. Need an option to remove a Style Card from the user site.
+
+======================================== DEPRECATED =====================================================
 
 ## Customizer
 Maxi Blocks have a panel on Customizer from where Global Styles can be changed.
