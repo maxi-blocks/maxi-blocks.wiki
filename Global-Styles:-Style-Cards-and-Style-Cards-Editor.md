@@ -100,6 +100,8 @@ Need to hide or grey out the Style Cards that user already saved.
 
 ### Style Cards on the user's site
 
+![style-card-editor-gutenberg](https://storage.googleapis.com/plugin-files/wiki/style-card-editor-gutenberg.jpg)
+
 We keep the current theme in the DB table prexis_maxi_blocks_general as an option, and all the settings for the current theme - as an object in the same table. 
 
 Need an option per a saved theme to keep all settings.
