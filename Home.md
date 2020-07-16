@@ -7,7 +7,7 @@
 ### Documentation
 
 - [Styling convention](https://github.com/yeahcan/maxi-blocks/wiki/Styling-convention)
-- [Global Styles](https://github.com/yeahcan/maxi-blocks/wiki/Global-Styles)
+- [Global Styles](https://github.com/yeahcan/maxi-blocks/wiki/Global-Styles:-Style-Cards-and-Style-Cards-Editor)
 - [Blocks and MaxiBlocks Component](https://github.com/yeahcan/maxi-blocks/wiki/Blocks-and-MaxiBlock-component)
 - [Responsive and Breakpoints](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints)
 - [Styling API](https://github.com/yeahcan/maxi-blocks/wiki/Styling-API)
