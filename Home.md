@@ -13,6 +13,7 @@
 - [Styling API](https://github.com/yeahcan/maxi-blocks/wiki/Styling-API)
 - [Plugin structure](https://github.com/yeahcan/maxi-blocks/wiki/Plugin-structure)
 - [Creating a Block or a Component](https://github.com/yeahcan/maxi-blocks/wiki/Creating-a-Block-or-a-Component)
+- [References](https://github.com/yeahcan/maxi-blocks/wiki/References)
 
 ---------------------------------------------------
 ### Active Blocks
