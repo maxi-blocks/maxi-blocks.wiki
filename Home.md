@@ -52,7 +52,6 @@ Component | Status | Last update | Issues/Project | Comments
 [`GradientControl`](https://github.com/yeahcan/maxi-blocks/wiki/GradientControl-Component) | `OK` | 15/07/20 | - | -
 [`HoverAnimationControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Hover-Animation-Component) | `??` | 23/03/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/8) | -
 [`ImageCropControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Image-Crop-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/5) | -
-[`MarginPaddingControl`](https://github.com/yeahcan/maxi-blocks/wiki/MarginPaddingControl) | `Experimental` | 15/07/20 | - | -
 [`MediaUploaderControl`](https://github.com/yeahcan/maxi-blocks/wiki/MediaUploaderControl-Component) | `OK` | 15/07/20 | - | -
 [`NumberControl`](https://github.com/yeahcan/maxi-blocks/wiki/NumberControl-Component) | `Experimental` | 15/07/20 | - | -
 [`OpacityControl`](https://github.com/yeahcan/maxi-blocks/wiki/OpacityControl-Component) | `Experimental` | 15/07/20 | - | -
@@ -83,3 +82,10 @@ Refer importing from:
 - Icons: `./src/icons.js`
 
 (*) Importing on components using this re-exporting file will end on error. On components import from its native folder.
+
+-----------------------
+Deprecated blocks&components
+
+Component | Status | Last update | Issues/Project | Comments
+--- | --- | --- | --- | ---
+[`MarginPaddingControl`](https://github.com/yeahcan/maxi-blocks/wiki/MarginPaddingControl) | `Experimental` | 15/07/20 | - | -
