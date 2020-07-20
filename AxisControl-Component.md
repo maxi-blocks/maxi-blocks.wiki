@@ -45,48 +45,53 @@ Value should content a class with next structure:
 ```jsx
 {
     "label": "someLabel",
-    "unit": "px",
     "general": {
         "option-top": "",
         "option-right": "",
         "option-bottom": "",
         "option-left": "",
-        "sync": true
+        "sync": true,
+        "unit": "px",
     },
     "xl": {
         "option-top": "",
         "option-right": "",
         "option-bottom": "",
         "option-left": "",
-        "sync": true
+        "sync": true,
+        "unit": "",
     },
     "l": {
         "option-top": "",
         "option-right": "",
         "option-bottom": "",
         "option-left": "",
-        "sync": true
+        "sync": true,
+        "unit": "",
     },
     "m": {
         "option-top": "",
         "option-right": "",
         "option-bottom": "",
         "option-left": "",
-        "sync": true
+        "sync": true,
+        "unit": "",
     },
     "s": {
         "option-top": "",
         "option-right": "",
         "option-bottom": "",
         "option-left": "",
-        "sync": true
+        "sync": true,
+        "unit": "",
     },
     "xs": {
         "option-top": "",
         "option-right": "",
         "option-bottom": "",
         "option-left": "",
-        "sync": true
+        "sync": true,
+        "unit": "",
     }
 }
 ```
@@ -99,3 +104,4 @@ values | `string` | `none` | Y | Block property with stringified object saved va
 onChange | `function` | `undefined` | Y | Retrieve input value to be saved
 disableImage/disableVideo | `boolean` | `false` | N | Toggle image/video options
 breakpoint | `string` | `none` | Y | [Responsive stage](https://github.com/yeahcan/maxi-blocks/wiki/Responsive-and-breakpoints#devicetype)
+disabeAuto | `boolean` | `false` | N | Disable checkbox with 'auto' options
