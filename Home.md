@@ -57,7 +57,7 @@ Component | Status | Last update | Issues/Project | Comments
 [`OpacityControl`](https://github.com/yeahcan/maxi-blocks/wiki/OpacityControl-Component) | `Experimental` | 15/07/20 | - | -
 [`ResponsiveControl`](https://github.com/yeahcan/maxi-blocks/wiki/ResponsiveControl-Component) | `Experimental` | 15/07/20 | - | -
 [`ResponsiveSelector`](https://github.com/yeahcan/maxi-blocks/wiki/ResponsiveSelector-Component) | `Experimental` | 15/07/20 | - | -
-[`SettingTabsControl`](https://github.com/yeahcan/maxi-blocks/wiki/SettingTabsControl-Component) | `Experimental` | 15/07/20 | - | -
+[`SettingTabsControl`](https://github.com/yeahcan/maxi-blocks/wiki/SettingTabsControl-Component) | `OK` | 15/07/20 | - | -
 [`ShapeDivider`](https://github.com/yeahcan/maxi-blocks/wiki/ShapeDivider-Component) | `Experimental` | 20/07/20 | - | -
 [`ShapeDividerControl`](https://github.com/yeahcan/maxi-blocks/wiki/ShapeDividerControl-Component) | `Experimental` | 20/07/20 | - | -
 [`SizeControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Size-Control-Component) | `OK` | 15/07/20 | - | -
