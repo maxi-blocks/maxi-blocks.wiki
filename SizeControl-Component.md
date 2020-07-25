@@ -1,4 +1,3 @@
-# Size Control
 Include options for size on Inspector Control for the Block.
 
 ## Files path
