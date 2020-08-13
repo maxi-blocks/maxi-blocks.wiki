@@ -1,3 +1,6 @@
+## WordPress
+- [WordPress roadmap](https://wordpress.org/about/roadmap/)
+
 ## Gutenberg
 - [Block Editor Handbook](https://developer.wordpress.org/block-editor/)
 - [Github](https://github.com/WordPress/gutenberg)
