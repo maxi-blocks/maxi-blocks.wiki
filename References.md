@@ -1,6 +1,7 @@
 ## Gutenberg
 - [Block Editor Handbook](https://developer.wordpress.org/block-editor/)
 - [Github](https://github.com/WordPress/gutenberg)
+- [Version in WordPress](https://developer.wordpress.org/block-editor/principles/versions-in-wordpress/)
 
 ## Other Gutenberg plugins
 - [Kadence blocks](https://github.com/kadencewp/kadence-blocks)
