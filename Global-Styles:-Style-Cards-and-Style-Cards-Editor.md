@@ -70,6 +70,27 @@ API routers are in the API/class-maxi-blocks-api.php
 
 Store is in src/extensions/store-global
 
+### prefix_maxi_blocks_general table structure
+
+Note: the table is created on Maxi activation. To re-create it, please DROP current prefix_maxi_blocks_general table, then deactivate and activate the plugin. The table set up is in the main plugin.php file.
+
+Note: we agreed to ship our plugin with 2 themes by default, so user could use them without going to the cloud. So options for the dropdown by default are No Style Card, Default (rename to Maxi - the orange one), Mint
+
+| id                                            | object                                                             |
+|-----------------------------------------------|--------------------------------------------------------------------|
+| style_cards_current_global_style_name         | none                                                               |
+| style_cards_current_global_style              | Current styles object name ( style_cards_saved_cards_default_card) |
+| style_cards_saved_cards                       | none, default, mint, elegance...                                   |
+| style_cards_saved_cards_default_card_defaut   | Default styles object for Default                                  |
+| style_cards_saved_cards_mint_card_default     | Default styles object for Mint                                     |
+| style_cards_saved_cards_elegance_card_default | Default styles object for Elegance                                 |
+| ...                                           | ...                                                                |
+| style_cards_saved_cards_default_card          | Current styles object for Default                                  |
+| style_cards_saved_cards_mint_card             | Current styles object for Mint                                     |
+| style_cards_saved_cards_elegance_card         | Current styles object for Elegance                                 |
+| ...                                           | ...                                                                |
+
+
 =================================== DEPRECATED =====================================
 
 ## Customizer
