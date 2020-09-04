@@ -19,10 +19,11 @@ Maxi Blocks will have next themes for start:
 Expect us to have 100+ different Style Cards in the future. We provide the themes listed above by default, with the plugin.
 
 Each theme will have two different styles: dark and light. And every combination of theme > style we will have options for:
-- Background
+- Background 1
+- Background 2
 - Highlight (can also use for the a:visited)
 - Hover (+ a:active state)
-- Paragraph
+- Paragraph, li
 - Hyperlink (a)
 - Heading 1 (h1)
 - Heading 2 (h2)
@@ -30,6 +31,9 @@ Each theme will have two different styles: dark and light. And every combination
 - Heading 4 (h4)
 - Heading 5 (h5)
 - Heading 6 (h6)
+- Icon color 1
+- Icon color 2
+- Icon color 3
 
 ## Blocks
 Blocks normally have BlockStylesControl that contains two selectors: Block Styles and Default Block Styles. Block Styles selector, in case of single block or first hierarchy block, will have three options: Dark, Light and Custom. Just in Custom selected option on Block Styles selector, Default Block Styles selector will appear. Default Block Styles have two options: Dark and Light.
@@ -42,73 +46,29 @@ If Block Style selector is on Custom option, Default Block Style will appear. In
 
 ## Style Cards
 
-A Style Card represents a theme. Each Style Card has two sets of settings: dark and light. Each set has 9 options (listed above).
+A Style Card represents a theme. Each Style Card has two sets of settings: dark and light. Each set has 15 options (listed above).
 
 ### Maxi Cloud (Style Cards)
-
+https://ge-library.dev700.com/style-cards-search/
 ![cloud-style-cards](https://storage.googleapis.com/plugin-files/wiki/cloud-style-cards.jpg)
 
 User can save (and apply) a theme directly from the cloud. 
 
 Each Style Card's structure kept in a json file, that is sent from the cloud to the user site and saved to the store (and, optionally, applied right away to the site).
 
-An example of a json code:
+An example of a json code: https://storage.googleapis.com/plugin-files/maxi-blocks/mint.json
 
-`{
-  "theme": "Default",
-  "light": {
-    "p": {
-      "color": "#9b9b9b",
-      "background": "#ffffff",
-      "font-size": "16px",
-      "font-weight": "400",
-      "etc": {}
-    },
-    "a": {
-      "color": "#00ccff",
-      "font-family": "Roboto",
-      "etc": {}
-    },
-    "h1": {
-      "transform": "none",
-      "decoration": "unset",
-      "etc": {}
-    }
-  },
-  "dark": {
-    "p": {
-      "color": "#9b9b9b",
-      "background": "#000000",
-      "font-size": "16px",
-      "font-weight": "400",
-      "etc": {}
-    },
-    "a": {
-      "color": "#00ccff",
-      "font-family": "Roboto",
-      "etc": {}
-    },
-    "h1": {
-      "transform": "none",
-      "decoration": "unset",
-      "etc": {}
-    }
-  }
-}`
-
-Need to hide or grey out the Style Cards that user already saved. 
+Need to hide or gray out the Style Cards in the Cloud that user already saved. 
 
 ### Style Cards on the user's site
 
-![style-card-editor-gutenberg](https://storage.googleapis.com/plugin-files/wiki/style-card-editor-gutenberg.jpg)
+PSD: https://drive.google.com/file/d/1c_wJDOVB2lPqOT8vRU2fZ4eEoe9Rq3uY/view?usp=sharing
 
-We keep the current theme in the DB table prexis_maxi_blocks_general as an option, and all the settings for the current theme - as an object in the same table. 
+Main js files for the sidebar: src/global/customizer-maxi
 
-Need an option per a saved theme to keep all settings.
+API routers are in the API/class-maxi-blocks-api.php
 
-Need a store to GET and SET the settings for each saved Style Card. 
-
-Need a way to remove a Style Card from the user site completely.
+Store is in src/extensions/store-global
 
 =================================== DEPRECATED =====================================
 
