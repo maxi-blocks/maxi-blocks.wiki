@@ -30,6 +30,8 @@ Block | Status | Last update | Issues/Project | Comments
 [`Text Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/19) | No documented
 [`Image Maxi`]() | `OK` | 14/07/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/18) | No documented
 [`Icon Maxi`]() | `??` | 14/07/20 | - | No documented
+[`Font Icon Maxi`]() | `??` | 14/07/20 | - | No documented
+[`SVG Icon Maxi`]() | `??` | 14/07/20 | - | No documented
 
 ---------------------------------------------------
 ### Active Components
