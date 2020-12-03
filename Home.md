@@ -77,7 +77,7 @@ Component | Status | Last update | Issues/Project | Comments
 [`ParallaxControl`](https://github.com/yeahcan/maxi-blocks/wiki/ParallaxControl-Component) | `??` | 02/12/20 | - | No documented
 [`PositionControl`](https://github.com/yeahcan/maxi-blocks/wiki/PositionControl-Component) | `??` | 02/12/20 | - | No documented
 [`ResponsiveControl`](https://github.com/yeahcan/maxi-blocks/wiki/ResponsiveControl-Component) | `OK` | 02/12/20 | - | -
-[`ResponsiveSelector`](https://github.com/yeahcan/maxi-blocks/wiki/ResponsiveSelector-Component) | `Experimental` | 15/07/20 | - | -
+[`ResponsiveSelector`](https://github.com/yeahcan/maxi-blocks/wiki/ResponsiveSelector-Component) | `OK` | 15/07/20 | - | -
 [`SettingTabsControl`](https://github.com/yeahcan/maxi-blocks/wiki/SettingTabsControl-Component) | `OK` | 15/07/20 | - | -
 [`ShapeDivider`](https://github.com/yeahcan/maxi-blocks/wiki/ShapeDivider-Component) | `OK` | 02/12/20 | - | -
 [`ShapeDividerControl`](https://github.com/yeahcan/maxi-blocks/wiki/ShapeDividerControl-Component) | `OK` | 02/12/20 | - | -
@@ -93,7 +93,6 @@ Component | Status | Last update | Issues/Project | Comments
 [`TransformControl`](https://github.com/yeahcan/maxi-blocks/wiki/TransformControl-Component) | `??` | 02/12/20 | - | No documented
 [`Toolbar`](https://github.com/yeahcan/gutenberg-extra/wiki/Toolbar-Component) | `OK` | 02/12/20 | [Project](https://github.com/yeahcan/maxi-blocks/projects/29) | -
 [`TypographyControl`](https://github.com/yeahcan/gutenberg-extra/wiki/Typography-Control-Component) | `OK` | 15/07/20 | [Project](https://github.com/yeahcan/gutenberg-extra/projects/1) | -
-[`VideoPlayer`](https://github.com/yeahcan/maxi-blocks/wiki/VideoPlayer-Component) | `Experimental` | 20/07/20 | - | -
 [`ZIndexControl`](https://github.com/yeahcan/maxi-blocks/wiki/ZIndexControl-Component) | `OK` | 02/12/20 | - | -
 
 -----------------------
