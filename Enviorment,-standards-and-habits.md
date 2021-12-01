@@ -28,6 +28,17 @@ Extracted from [this issue](https://github.com/yeahcan/maxi-blocks/issues/371)
 11. Path intellisense
 12. SCSS formatter
 
+## Docker and localhost
+The easiest way to create a localhost environment for WP/Gutenberg/Maxi is to use Docker containers. For it is necessary to have Docker installed and use [`wp-env` dependency](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/). Apart of Docker, no need to install anything else, just follow next steps:
+1. Open VSCode and ensure all node modules are installed on Maxi workspace
+2. Write on console `npm run wp-env start` and wait to have a confirm message.
+3. Open `localhost:8888` to see the WP environment or `localhost:8888/wp-admin` to enter backend
+4. To stop, use on console `npm run wp-env stop`; to restart `npm run wp-env restart` and to remove everything `npm run wp-end destroy`.
+Some comments:
+1. Working with this method ensure everyone is working on same conditions as the environment is configured from Maxi plugin.
+2. To work with E2E tests is necessary to use this method as tests are running on `localhost:8889` (parallel to `8888`).
+3. User is `admin` and password is `password`.
+
 ## Standards
 (is necessary to config '.eslintrc.json' and ESLint, Prettier and Airbnb)
 - Order of imports: 
