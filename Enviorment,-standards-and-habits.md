@@ -1,14 +1,32 @@
 Extracted from [this issue](https://github.com/yeahcan/maxi-blocks/issues/371)
 
 ## Enviorment
-- WordPress: min. version 5.5.3
-- Gutenberg: min. version 7.6 (included on WP 5.5)
+- WordPress: min. version 5.8
+- Gutenberg: min. version 9.9 (included on WP 5.8)
 - React Developer Tools
 - 'wp-config.php': enable [script debuggin](https://wordpress.org/support/article/debugging-in-wordpress/#script_debug)
-- VSCode
 - Git: min. version 2.20.1
 - NPM: min.version 6.14.6
 - PHP (local): min.version 7.3
+- VSCode
+- VSCode mandatory extensions:
+1. Beautify
+2. ESLint
+3. Prettier
+4. Editor config for VS Code
+- VSCode recommended extensions:
+1. Alphabetical sorter
+2. Auto rename tag
+3. Bracket pair colorizer
+4. Code spell checker
+5. VS Code ES7 React/Redux/React-Native/JS snippets
+6. GitLens
+7. Live share
+8. Nest comments
+9. npm
+10. npm intellisense
+11. Path intellisense
+12. SCSS formatter
 
 ## Standards
 (is necessary to config '.eslintrc.json' and ESLint, Prettier and Airbnb)
