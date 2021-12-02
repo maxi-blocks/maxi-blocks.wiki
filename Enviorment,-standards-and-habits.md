@@ -4,7 +4,7 @@ Extracted from [this issue](https://github.com/yeahcan/maxi-blocks/issues/371)
 - WordPress: min. version 5.8
 - Gutenberg: min. version 9.9 (included on WP 5.8)
 - React Developer Tools
-- 'wp-config.php': enable [script debuggin](https://wordpress.org/support/article/debugging-in-wordpress/#script_debug)
+- 'wp-config.php': enable [script debugging](https://wordpress.org/support/article/debugging-in-wordpress/#script_debug)
 - Git: min. version 2.20.1
 - NPM: min.version 6.14.6
 - PHP (local): min.version 7.3
@@ -29,18 +29,18 @@ Extracted from [this issue](https://github.com/yeahcan/maxi-blocks/issues/371)
 12. SCSS formatter
 
 ## Docker and localhost
-The easiest way to create a localhost environment for WP/Gutenberg/Maxi is to use Docker containers. For it is necessary to have Docker installed and use [`wp-env` dependency](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/). Apart of Docker, no need to install anything else, just follow next steps:
+The easiest way to create a localhost environment for WP/Gutenberg/Maxi is to use Docker containers. For that, it is necessary to have Docker installed first. Then use [`wp-env` dependency](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/). Apart from Docker, no need to install anything else, just follow next steps:
 1. Open VSCode and ensure all node modules are installed on Maxi workspace
-2. Write on console `npm run wp-env start` and wait to have a confirm message.
-3. Open `localhost:8888` to see the WP environment or `localhost:8888/wp-admin` to enter backend
-4. To stop, use on console `npm run wp-env stop`; to restart `npm run wp-env restart` and to remove everything `npm run wp-end destroy`.
+2. In console, write `npm run wp-env start` and wait for the confirmation message.
+3. Open `localhost:8888` to see the WP environment, or `localhost:8888/wp-admin` to enter backend
+4. To stop, use the following console command: `npm run wp-env stop`; to restart: `npm run wp-env restart` and to remove everything: `npm run wp-end destroy`.
 Some comments:
-1. Working with this method ensure everyone is working on same conditions as the environment is configured from Maxi plugin.
-2. To work with E2E tests is necessary to use this method as tests are running on `localhost:8889` (parallel to `8888`).
+1. Working with this method ensures everyone is working with the same conditions as the environment is configured from the Maxi plugin.
+2. To work with E2E tests, it is necessary to use this method as tests are running on `localhost:8889` (parallel to `8888`).
 3. User is `admin` and password is `password`.
 
 ## Standards
-(is necessary to config '.eslintrc.json' and ESLint, Prettier and Airbnb)
+(It is necessary to config '.eslintrc.json' and ESLint, Prettier and Airbnb)
 - Order of imports: 
 1. WordPress dependencies 
 2. Internal dependencies 
@@ -50,11 +50,11 @@ Some comments:
 - [Styling conventions](https://github.com/yeahcan/maxi-blocks/wiki/Styling-convention)
 
 ## Habits
-- Update documentation (@javadsamiee commented to do every Friday)
-- On branching: one issue, one branch. Is easier and helpful if every branch just works one issue: that way is easier to merge and somebody can start working that branch and after somebody can follow it without mixing code.
-- PR to be update: doing Pull Request is not just for reviewing and fixing errors, is a good way to understand others code and to understand the plugin better and holistic.
-- PR description: on Pull Request would be good to have a little description about what we expect from it and to comment status.
-- Remove console.log() after finish the work
+- Update documentation
+- On branching: one issue, one branch. This is easier, and helpful if every branch works as a single issue; that way it's easier to merge, and one can start working on the branch, and after somebody else can follow it without mixing the code.
+- PR to be updated: doing Pull Request is not just for reviewing and fixing errors, but a good way to understand others' code, and to understand the plugin better and holistic.
+- PR description: on Pull Request it would be good to have a  description about what we expect from it and to comment the status.
+- Remove console.log() after finishing the work
 - it's better to use ` instead of ' 
 ```
 'hover-animation-'+hoverAnimation
