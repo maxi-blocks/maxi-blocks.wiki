@@ -50,10 +50,19 @@ Some comments:
 - [Styling conventions](https://github.com/yeahcan/maxi-blocks/wiki/Styling-convention)
 
 ## Habits
-- Update documentation
+- Update documentation regularly
+
+### Branches
 - On branching: one issue, one branch. This is easier, and helpful if every branch works as a single issue; that way it's easier to merge, and one can start working on the branch, and after somebody else can follow it without mixing the code.
-- PR to be updated: doing Pull Request is not just for reviewing and fixing errors, but a good way to understand others' code, and to understand the plugin better and holistic.
-- PR description: on Pull Request it would be good to have a  description about what we expect from it and to comment the status.
+### PRs
+- When creating a PR, it is important to write a proper description. If something was fixed for an issue, describe it clearly. Also, if necessary, explain how to test the implementation, and if it needs any special actions taken (npm install, clean the SC from the db, etc...)
+- In case the PR is not ready to be reviewed, make it a draft
+- When reviewing a PR, it is recommended to check both the code itself and the frontend functionality
+- At least 2 approves are necessary before merging; one has to be from Svitlana or Josh.
+- PR must pass the tests, and branch must not conflict with the main branch
+- Doing Pull Request is not just for reviewing and fixing errors, but a good way to understand others' code, and to understand the plugin better.
+
+### Other
 - Remove console.log() after finishing the work
 - it's better to use ` instead of ' 
 ```
