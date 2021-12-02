@@ -58,7 +58,7 @@ Some comments:
 - When creating a PR, it is important to write a proper description. If something was fixed for an issue, describe it clearly. Also, if necessary, explain how to test the implementation, and if it needs any special actions taken (npm install, clean the SC from the db, etc...)
 - In case the PR is not ready to be reviewed, make it a draft
 - When reviewing a PR, it is recommended to check both the code itself and the frontend functionality
-- At least 2 approves are necessary before merging; one has to be from Svitlana or Josh.
+- At least 2 approvals are necessary before merging; one has to be from Svitlana or Josh.
 - PR must pass the tests, and branch must not conflict with the main branch
 - Doing Pull Request is not just for reviewing and fixing errors, but a good way to understand others' code, and to understand the plugin better.
 
