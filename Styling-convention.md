@@ -35,3 +35,13 @@ All common styles are set on './src/css' and follow this organization:
 - library-button-modal.scss: styles for library button
 - native-components.scss: styles that affect to Gutenberg native components inside MaxiBlocks components
 - style.scss: common styles that affect frontend
+
+## Order
+Following this [declaration order](https://github.com/necolas/idiomatic-css#declaration-order) for CSS, we have agreed on following next order to make easier the read of styling code:
+1. Positioning 
+2. display / box model  
+3. colors (including bg)  
+4. typography 
+5. border 
+6. transitions / animations  
+7. specific/others
