@@ -44,7 +44,7 @@
 
 The review of PRs is done in 4 phases relative to its state, and represented in the corresponding tags:
 1. Back/front testing: first round of testing where front and back/editor are tested. No code is tested. 
-2. Pre-code test: first round of code testing before an intensive review. Please read the code carefully to see if you can spot any possible bugs/problems.
+2. Pre-code Testing: first round of code testing before an intensive review. Please read the code carefully to see if you can spot any possible bugs/problems.
 3. Final code testing: the last and detailed review of the code done by Svitlana or Josh.
 4. Test review (optional): when tests haven't been updated yet, and PR needs one last look before updating.
 
