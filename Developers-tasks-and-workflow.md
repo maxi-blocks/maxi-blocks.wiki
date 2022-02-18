@@ -32,13 +32,14 @@
 
 ## How to make a PR:
 
-1. Add a corresponding title following this structure: `Issue ${number of the issue} - ${short title about the PR}`
-2. Description must start with: `fixes`. Example `Fixes ${number of one issue} and fixes ${number of other issue}`. This way, GitHub will automatically link the PR to the issue/s, and will automatically change the state of the issue (ie close it).
-3. Description must contain all the actions taken. It is easy to do it if the commits were organised and were done in order.
-4. Write steps we must follow to test, and the changes we should find in the backend/frontend.
-5. If necessary, instruct on any additional actions needed to be taken (for example to reset DB or SC), or future issues that could be caused from the current implementation.
-6. If you figure out that the implementation will need new e2e tests or to modify any, add it into the description and tag Alejandro to have it in mind. 
-7. Add reviewers and assign it. Also add the necessary tags.
+1. Ensure the branch is updated with `master`.
+2. Add a corresponding title following this structure: `Issue ${number of the issue} - ${short title about the PR}`
+3. Description must start with: `fixes`. Example `Fixes ${number of one issue} and fixes ${number of other issue}`. This way, GitHub will automatically link the PR to the issue/s, and will automatically change the state of the issue (ie close it).
+4. Description must contain all the actions taken. It is easy to do it if the commits were organised and were done in order.
+5. Write steps we must follow to test, and the changes we should find in the backend/frontend.
+6. If necessary, instruct on any additional actions needed to be taken (for example to reset DB or SC), or future issues that could be caused from the current implementation.
+7. If you figure out that the implementation will need new e2e tests or to modify any, add it into the description and tag Alejandro to have it in mind. 
+8. Add reviewers and assign it. Also add the necessary tags.
 
 ## How to review a PR:
 
