@@ -8,6 +8,7 @@
 ---------------------------------------------------
 ### Documentation
 
+- [Developers tasks and workflows](https://github.com/yeahcan/maxi-blocks/wiki/Developers-tasks-and-workflow)
 - [Styling convention](https://github.com/yeahcan/maxi-blocks/wiki/Styling-convention)
 - [Global Styles](https://github.com/yeahcan/maxi-blocks/wiki/Global-Styles:-Style-Cards-and-Style-Cards-Editor)
 - [Blocks and MaxiBlocks Component](https://github.com/yeahcan/maxi-blocks/wiki/Blocks-and-MaxiBlock-component)
