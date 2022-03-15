@@ -1,8 +1,8 @@
 Extracted from [this issue](https://github.com/yeahcan/maxi-blocks/issues/371)
 
 ## Enviorment
-- WordPress: min. version 5.8
-- Gutenberg: min. version 9.9 (included on WP 5.8)
+- WordPress: min. version 5.9
+- Gutenberg: min. version 9.9 (included on WP 5.9)
 - React Developer Tools
 - 'wp-config.php': enable [script debugging](https://wordpress.org/support/article/debugging-in-wordpress/#script_debug)
 - Git: min. version 2.20.1
