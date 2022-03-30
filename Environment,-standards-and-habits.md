@@ -1,6 +1,6 @@
 Extracted from [this issue](https://github.com/yeahcan/maxi-blocks/issues/371)
 
-## Enviorment
+## Environment
 - WordPress: min. version 5.9
 - Gutenberg: min. version 9.9 (included on WP 5.9)
 - React Developer Tools
