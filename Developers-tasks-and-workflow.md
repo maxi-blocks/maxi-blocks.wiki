@@ -1,4 +1,4 @@
-### Communication 
+# ### Communication 
 
 Please at the start of each new task, ping in the Maxi Chatty chat group so everyone knows what you are working on. Also please give Kyra or Svits/Josh a daily update on your current progress. This will ensure we are all working on the correct issues and we are all rowing in the same boat.
 
