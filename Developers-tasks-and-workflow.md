@@ -10,7 +10,7 @@ Please at the start of each new task, ping in the Maxi Chatty chat group so ever
 4. Comment and share information about the tasks' status on GitHub or the chat.
 5. Ensure clean code and healthy tests.
 6. Follow the requested actions on the chat.
-6. Keep an understandable environment using the proper tags and projects.
+7. Keep an understandable environment using the proper tags and projects.
 
 # Workflows
 ## How to report an issue:
@@ -24,6 +24,7 @@ Please at the start of each new task, ping in the Maxi Chatty chat group so ever
 7. Tag and assign the issue; if not sure about the correct tag, or to whom to assign it, comment it in the chat.
 8. Add `code editor` if it can help in identifying the bug.
 9. Add a brief of how to fix it in case we've got any idea.
+10. Make sure you have NO stuck PR's. Always fix current PR's before starting new ones. No PR wants to be left alone in unapproved-ville.
 
 ## How to fix an issue:
 
