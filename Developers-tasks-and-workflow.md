@@ -1,3 +1,7 @@
+### Communication 
+
+Please at the start of each new task, ping in the Maxi Chatty chat group so everyone knows what you are working on. Also please give Kyra or Svits/Josh a daily update on your current progress. This will ensure we are all working on the correct issues and we are all rowing in the same boat.
+
 # Developers tasks
 
 1. Fix the assigned issues by priority.
@@ -54,5 +58,7 @@ Some notes about reviewing a PR:
 2. Read and understand the issue the PR is aiming to fix and the comments of the issue/PR. Understanding the context will help to know what to test and what we should be expecting from the fix.
 3. Hummer style: test deep, break and look for every combination of situations.
 4. Once finished, ensure the correct tag related to the PR state is set.
+
+
 
 
