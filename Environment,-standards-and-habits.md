@@ -39,6 +39,26 @@ Some comments:
 2. To work with E2E tests, it is necessary to use this method as tests are running on `localhost:8889` (parallel to `8888`).
 3. User is `admin` and password is `password`.
 
+## PHP linter
+In order to keep same code standards on PHP, we decided to follow the `PSR2` standard. For it, we use [PHP-CS-Fixer](https://github.com/junstyle/vscode-php-cs-fixer) that requires some manual implementations. One is the extension of our `settings.json` file with these properties:
+```json
+    "php-cs-fixer.executablePath": "",
+    "php-cs-fixer.rules": "@PSR2",
+    "php-cs-fixer.allowRisky": false,
+    "php-cs-fixer.pathMode": "override",
+    "php-cs-fixer.exclude": [],
+    "php-cs-fixer.autoFixByBracket": true,
+    "php-cs-fixer.autoFixBySemicolon": false,
+    "php-cs-fixer.formatHtml": false,
+    "php-cs-fixer.documentFormattingProvider": true,
+    "php-cs-fixer.onsave": true,
+    "[php]": {
+        "editor.defaultFormatter": "junstyle.php-cs-fixer",
+        "editor.formatOnSave": true
+    }
+```
+And also download the [`phar` file](https://cs.symfony.com/doc/installation.html), paste it on `./.vscode` folder and update `executablePath` setting on `settings.json` with the path to that file. With it, the PHP linter should work and ensure we all save with same format.
+
 ## Standards
 (It is necessary to config '.eslintrc.json' and ESLint, Prettier and Airbnb)
 - Order of imports: 
