@@ -10,3 +10,4 @@
 - [Kadence blocks](https://github.com/kadencewp/kadence-blocks)
 - [Qubely](https://github.com/themeum/qubely)
 - [Coblocks](https://github.com/godaddy-wordpress/coblocks)
+- [Otter blocks](https://github.com/Codeinwp/otter-blocks)
