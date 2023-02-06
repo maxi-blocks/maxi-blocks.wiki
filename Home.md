@@ -21,6 +21,10 @@
 - [References](https://github.com/yeahcan/maxi-blocks/wiki/References)
 
 ---------------------------------------------------
+### Video resources
+
+- [Creating patterns](https://user-images.githubusercontent.com/19425503/216984282-dbc6bd31-5638-42a6-beae-630260ccf801.mp4)
+
 ### Active Blocks
 
 Block | Status | Last update | Issues/Project | Comments
