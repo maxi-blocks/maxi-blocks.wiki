@@ -1,11 +1,5 @@
 ## Welcome to the Maxi Blocks wiki for developers!
 
-- [All PSD for development](https://drive.google.com/drive/u/2/folders/1MRfGqsLtkflmnSttY4eFmfmq6D_ty2aS)
-- [Decomposed sidebar on components](https://drive.google.com/open?id=1MZ5tWBfno9_Xn0DqPEu5a6ApWj3kgUAh)
-- [Free plugin patterns](https://drive.google.com/drive/folders/1TrbGyDf1GyXJPlPmGACuZ0cbmu2JdT_J)
-- [Free starter websites](https://drive.google.com/drive/folders/194zmdFJxsQWXv8ckOueLW8I9TKAjln2M)
-
----------------------------------------------------
 ### Documentation
 
 - [Developers tasks and workflows](https://github.com/yeahcan/maxi-blocks/wiki/Developers-tasks-and-workflow)
