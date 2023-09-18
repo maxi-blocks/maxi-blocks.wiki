@@ -1,4 +1,5 @@
 For everyone who struggles with master rebase: you have 2 ways:
+
 **First one** is easier if you can move new code manually - create a new branch from the new master and move your code there + make a new PR.
 
 **Second one**, if you can't move the code manually with ease: 
