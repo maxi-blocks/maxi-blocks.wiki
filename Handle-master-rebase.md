@@ -48,6 +48,6 @@ done
 - ```npm i --legacy-peer-deps```
 - ```npm start```
 - check the plugin is working
-- you may want doubled imports in some files from the merge - resolve them by removing the second import
+- you may see doubled imports in some files from the merge - resolve them by removing the second import
 - commit and push my-branch
-- the history now should be ok, no 5000+ commits, just the your new code
+- the history now should be ok, no 5000+ commits, just your new code
