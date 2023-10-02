@@ -41,7 +41,7 @@ while true; do
 done
 ```
 
-- If the script shows something after execution (like "No changes - did you forget to use 'git add'?") do ```git rebase --skip```, then execute the script again. It may show something several times, just do this point again until it silently finishes
+- If the script shows something after execution (something like "No changes - did you forget to use 'git add'?") do ```git rebase --skip```, then execute the script again. It may show something several times, just do this point again until it silently finishes
 - ```git status```, commit if you have something to commit 
 - git merge my-branch
 - resolve the conflicts
