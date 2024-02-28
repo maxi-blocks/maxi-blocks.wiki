@@ -1,4 +1,4 @@
-## Welcome to the Maxi Blocks wiki for developers!
+## Welcome to the MaxiBlocks wiki for developers!
 
 ### Documentation
 
