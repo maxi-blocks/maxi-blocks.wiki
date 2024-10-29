@@ -1,5 +1,3 @@
-## Repositories
-Maxi will have one public repo.
 ## Versioning releases
 The versioning format will come with at least 3 numbers (`x.x.x`) and possibly some letters to determine the version. For the private beta, we'll use the `0.x.x`; for the public beta released on wp.org will use from `1.0.0`, the `1.5.0` will be the official launch version. Also, for the pre-release versions, we are going to use RC (Release Candidate) nomenclature.
 #### Release and update strategy
