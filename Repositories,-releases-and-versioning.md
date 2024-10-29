@@ -1,5 +1,5 @@
 ## Repositories
-Maxi will have 2 repositories: a private one and a public one. Maxi dev team will work on the private repository, and once a release version will be ready, it will be merged into the public repository, either creating a PR or directly merging it.
+Maxi will have one and a public repo.
 ## Versioning releases
 The versioning format will come with at least 3 numbers (`x.x.x`) and possibly some letters to determine the version. For the private beta, we'll use the `0.x.x`; for the public beta released on wp.org will use from `1.0.0`, the `1.5.0` will be the official launch version. Also, for the pre-release versions, we are going to use RC (Release Candidate) nomenclature.
 #### Release and update strategy
@@ -19,6 +19,6 @@ So, the steps for a new release will be:
 (In case some of these steps fail, we are going to fix the issues and start the cycle again with a new RC version)
 
 ## Planning versions
-In order to plan the future releases, we are going to use Github Milestones to create achievements we want for every version. We can plan on long term using this method. For the moment, we are not going to set deadlines on it. These milestones are related with the [MaxiBlocks roadmap](https://maxiblocks.nolt.io/roadmap). Also, will help on creating the *version changelog*.
+In order to plan the future releases, we are going to use Github Milestones to create achievements we want for every version. We can plan on long term using this method. For the moment, we are not going to set deadlines on it. These milestones are related with the. Also, will help on creating the *version changelog*.
 ## Changelog
 Every version will come with a changelog on the release; for it, we can split the implementations in different categories.
